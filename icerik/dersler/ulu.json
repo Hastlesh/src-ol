@@ -1,0 +1,67 @@
+{"id": "ulu", "ad": "Uluslararası Taşımacılık", "bolum": "ulus", "konular": [
+ {"id": "ulu-belge", "ad": "Uluslararası Belgeler",
+  "hap": [
+   {"b": "CMR", "m": "• **CMR**, uluslararası karayolu eşya taşıma sözleşmesi ve bu sözleşmeye göre düzenlenen **taşıma belgesidir (hamule senedi)**.\n• Gönderen, taşıyıcı ve alıcının bilgileri ile yükün tanımını içerir."},
+   {"b": "TIR karnesi", "m": "• **TIR karnesi**, gümrük **transit** belgesidir.\n• Gümrük mühürlü araç, transit ülkelerin sınırlarında yük kontrolü için açılmadan geçebilir.\n• Mühür bozulursa durum hemen yetkililere bildirilir."},
+   {"b": "Diğer belgeler", "m": "• **Yeşil Kart**: uluslararası motorlu taşıt sigortası.\n• **ATA karnesi**: fuar, sergi gibi amaçlarla eşyanın **geçici** olarak yurt dışına çıkarılması.\n• **ADR**: tehlikeli madde taşımacılığı anlaşması (turuncu plaka)."}
+  ],
+  "kart": [
+   {"o": "CMR nedir?", "a": "Uluslararası karayolu **eşya taşıma sözleşmesi / belgesi**"},
+   {"o": "Gümrük transit belgesi?", "a": "**TIR karnesi**"},
+   {"o": "Uluslararası trafik sigortası?", "a": "**Yeşil Kart**"},
+   {"o": "Fuar için geçici çıkış belgesi?", "a": "**ATA karnesi**"},
+   {"o": "Tehlikeli madde anlaşması?", "a": "**ADR**"}
+  ]},
+ {"id": "ulu-sinir", "ad": "Sınır ve Gümrük İşlemleri",
+  "hap": [
+   {"b": "Sınır kapısında", "m": "• Sürücü pasaportu, gerekiyorsa **vizesi**, araç ve yük belgeleri eksiksiz olmalıdır.\n• Başkasının paketini/eşyasını **kontrol etmeden** araca almamak gerekir (kaçakçılık riski).\n• Gümrük mühürleri ve araç kapıları sınırdan önce kontrol edilir."},
+   {"b": "Kaçak yolcu ve güvenlik", "m": "• Park ve molalarda aracı **kilitli** bırak; dorse ve brandayı kontrol et.\n• Araca saklanmış kişi fark edilirse kendini tehlikeye atmadan **polise/yetkililere** bildir."}
+  ],
+  "kart": [
+   {"o": "Başkasının paketini araca almak?", "a": "**Kontrol etmeden alınmaz** — kaçakçılık riski"},
+   {"o": "Araçta saklanmış kişi fark edilirse?", "a": "**Yetkililere bildirilir**"}
+  ]},
+ {"id": "ulu-izin", "ad": "Geçiş Belgeleri, Kabotaj ve Menşe",
+  "hap": [
+   {"b": "Geçiş izinleri", "m": "• Ülkeler arası taşımada çoğu zaman **ikili geçiş belgesi** (iki ülke arasında anlaşmayla verilen izin) gerekir.\n• **CEMT (ECMT) belgesi**, üye ülkeler arasında **çok taraflı** kota ile verilen taşıma iznidir."},
+   {"b": "Kabotaj", "m": "• **Kabotaj**: yabancı bir ülkenin **kendi içindeki iki nokta arasında** yük ya da yolcu taşımaktır.\n• Genellikle **yasaktır** ya da özel izne bağlıdır."},
+   {"b": "Menşe ve gümrük belgeleri", "m": "• **A.TR dolaşım belgesi**: Türkiye–AB gümrük birliği kapsamındaki sanayi ürünlerinde serbest dolaşım için.\n• **EUR.1**: tercihli ticarette ürünün **menşeini** gösterir.\n• TIR karnesini uluslararası düzeyde **IRU** düzenler; Türkiye'de kefil kuruluş **TOBB**'dur.\n• CMR belgesi en az **üç asıl nüsha** düzenlenir (gönderen, alıcı, taşıyıcı)."}
+  ],
+  "kart": [
+   {"o": "Kabotaj nedir?", "a": "Yabancı ülkenin **kendi içinde** iki nokta arası taşıma"},
+   {"o": "Çok taraflı kota ile verilen taşıma izni?", "a": "**CEMT (ECMT) belgesi**"},
+   {"o": "Türkiye–AB sanayi ürünleri dolaşım belgesi?", "a": "**A.TR**"},
+   {"o": "Türkiye'de TIR karnesi kefil kuruluşu?", "a": "**TOBB**"},
+   {"o": "CMR kaç asıl nüsha?", "a": "En az **üç** (gönderen, alıcı, taşıyıcı)"}
+  ]},
+ {"id": "ulu-gumruk", "ad": "Gümrük İşlemleri ve Sorumluluk",
+  "hap": [
+   {"b": "Gümrükte", "m": "• Eşya, ülkeye giriş-çıkışta **gümrük beyannamesi** ile beyan edilir; transit geçişte **transit beyanı** (TIR karnesi ya da elektronik transit sistemi) kullanılır.\n• Gümrük memurunun talimatlarına uyulur; istenen belgeler eksiksiz sunulur.\n• Gümrük mühürlü araçta mühür yalnızca **gümrük yetkilisi** tarafından açılır."},
+   {"b": "Sürücünün sorumluluğu", "m": "• Araçta bulunan **kaçak eşya, uyuşturucu, silah** ya da **kaçak göçmen** için sürücü de sorumlu tutulabilir; ağır cezalar uygulanabilir.\n• Kişisel eşyalar ve ilaçlar dışında beyan edilmemiş eşya taşınmaz; **reçeteli ilaçlar reçetesiyle** taşınır.\n• Belirli bir tutarın üzerindeki **nakit para**, giriş-çıkışta **beyan edilir**."}
+  ],
+  "kart": [
+   {"o": "Gümrük mührünü kim açar?", "a": "**Gümrük yetkilisi**"},
+   {"o": "Araçta bulunan kaçak eşyadan sürücü sorumlu mu?", "a": "**Evet**, sorumlu tutulabilir"},
+   {"o": "Reçeteli ilaç nasıl taşınır?", "a": "**Reçetesiyle**"}
+  ]},
+ {"id": "ulu-yabanci", "ad": "Yabancı Ülkede Sürüş",
+  "hap": [
+   {"b": "Farklı kurallar", "m": "• Her ülkenin **trafik kuralları, hız sınırları ve cezaları** farklıdır; gidilecek ülkenin kuralları önceden öğrenilir.\n• Birleşik Krallık gibi bazı ülkelerde trafik **soldan** akar ve hız **mil/saat** ile gösterilir.\n• Bazı ülkelerde ağır taşıtlar için **hafta sonu ve tatil günü sürüş yasakları** bulunur."},
+   {"b": "Yol ücretleri ve çevre bölgeleri", "m": "• Birçok ülkede otoyollar için **kilometreye göre ücret** ya da **vinyet** sistemi uygulanır.\n• Bazı şehirlerde **düşük emisyon bölgeleri** vardır; uygun olmayan araç giremez.\n• Kış koşullarında bazı ülkelerde **kış lastiği ya da zincir** zorunluluğu vardır."},
+   {"b": "Vize", "m": "• **Schengen** vizesiyle kısa süreli kalışta, herhangi bir **180 günlük dönemde en fazla 90 gün** kalınabilir.\n• Vize süresi ve giriş hakları sefer planlanırken kontrol edilir."}
+  ],
+  "kart": [
+   {"o": "Birleşik Krallık'ta trafik hangi taraftan?", "a": "**Soldan**"},
+   {"o": "Schengen kısa kalış kuralı?", "a": "**180 günde en fazla 90 gün**"},
+   {"o": "Otoyol kullanımı için yapıştırılan ücret etiketi?", "a": "**Vinyet**"}
+  ]},
+ {"id": "ulu-yolcu", "ad": "Uluslararası Yolcu Taşımacılığı",
+  "hap": [
+   {"b": "Sınırda yolcular", "m": "• Uluslararası seferde **yolcu listesi** eksiksiz bulunur; yolcuların pasaport ve vizeleri sınır öncesi kontrol edilir.\n• Sınırda yolcular pasaport kontrolünden geçer; bagajlar gümrük kontrolüne açılabilir.\n• Sürücü, yolcuların bagajındaki eşyalar hakkında **bilgisi olmadan** sorumluluk üstlenmemek için bagajların sahipleriyle eşleşmesine dikkat eder."},
+   {"b": "Yolcu güvenliği", "m": "• Uzun seferlerde **çift sürücü** ile süre kurallarına uyulur.\n• Sefer öncesi güzergâh, mola yerleri ve sınır geçiş saatleri planlanır.\n• Yolculara yabancı ülkede uymaları gereken kurallar (ör. sınırda araçtan inme talimatları) anlatılır."}
+  ],
+  "kart": [
+   {"o": "Uluslararası seferde yolcuların hangi belgeleri kontrol edilir?", "a": "**Pasaport ve vize**"},
+   {"o": "Sahibi belli olmayan bagaj?", "a": "**Araca alınmaz**, sorulur ve bildirilir"}
+  ]}
+]}

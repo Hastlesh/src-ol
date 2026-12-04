@@ -1,0 +1,464 @@
+[
+ {
+  "k": "sur-plan",
+  "s": "Sefer planlanırken aşağıdakilerden hangisi hesaba katılmalıdır?",
+  "c": [
+   "Mesafe, trafik, hava, yükleme ve mola süreleri",
+   "Yalnızca mesafe ve ortalama hız",
+   "Yalnızca yakıt fiyatları ve yol ücretleri",
+   "Yalnızca teslim saati ve yükün değeri"
+  ],
+  "a": "Gerçekçi plan; **mesafe, trafik, hava, yükleme ve mola/dinlenme** sürelerini içerir."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Trafik nedeniyle teslimata yetişemeyeceğini anlayan sürücünün doğru davranışı hangisidir?",
+  "c": [
+   "Firmayı bilgilendirip süre kurallarına uymaya devam etmek",
+   "Molaları atlayarak yetişmeye çalışmak",
+   "Takografı kapatıp sürmek",
+   "Hız sınırlarını aşmak"
+  ],
+  "a": "Gecikmede **firma bilgilendirilir**; süre ve hız kuralları çiğnenmez."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Firma sürücüden süre sınırlarını aşmasını isterse hangisi doğrudur?",
+  "c": [
+   "Firma sürücüyü kuralları çiğnemeye zorlayamaz; sürücü kurallara uymalıdır",
+   "Sürücü itiraz etmeden firmanın talimatına uymalıdır",
+   "Takograf kapatılırsa süre aşımı sorun olmaz",
+   "Gece saatlerinde süre sınırları aşılabilir"
+  ],
+  "a": "Süre kurallarına uyum **hem sürücünün hem firmanın** sorumluluğudur; firma ihlale zorlayamaz."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Takograf verilerinin firma tarafından düzenli indirilmesinin amacı nedir?",
+  "c": [
+   "Kayıtları saklamak ve süre kurallarına uyumu izlemek",
+   "Sürücünün maaşını kayıtlara göre düşürmek",
+   "Aracın yakıt tüketimini ölçmek",
+   "Aracın konumunu anlık izlemek"
+  ],
+  "a": "Firma verileri **saklar ve uyumu izler**; denetimde bu kayıtlar istenebilir."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Uzun bir seferde mola ve dinlenme yerleri ne zaman belirlenmelidir?",
+  "c": [
+   "Sefer başlamadan önce, planlama aşamasında",
+   "Sürücü yorulduğunda rastgele",
+   "Yalnızca gece",
+   "Hiç belirlenmez"
+  ],
+  "a": "Mola ve dinlenme yerleri **önceden planlanır**; güvenli ve uygun yerler seçilir."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Planlanan mola yeri dolu çıktığında sürücü ne yapmalıdır?",
+  "c": [
+   "Önceden düşünülen güvenli başka bir yerde mola vermelidir",
+   "Molayı atlayıp sürmeye devam etmelidir",
+   "Yol kenarında emniyet şeridinde durmalıdır",
+   "Molayı ertesi güne bırakmalıdır"
+  ],
+  "a": "Alternatif mola yerleri **önceden düşünülür**; mola atlanmaz."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Süre kurallarına uymaktan kim sorumludur?",
+  "c": [
+   "Hem sürücü hem firma",
+   "Yalnızca yolcular",
+   "Yalnızca alıcı",
+   "Hiç kimse"
+  ],
+  "a": "Sürücü kurallara **uymakla**, firma da uyumu **sağlamakla** sorumludur."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Sürücünün çalışma süresi aşımını teşvik edecek şekilde (ör. yalnızca gidilen kilometreye göre) ödeme yapılması neden sakıncalıdır?",
+  "c": [
+   "Sürücüyü hız ve süre ihlaline yönlendirerek güvenliği tehlikeye atar",
+   "Sürücüyü daha az yorduğu için güvenliği artırır",
+   "Yakıt tasarrufunu teşvik ettiği için faydalıdır",
+   "Ödeme şeklinin sürüş güvenliğine hiçbir etkisi yoktur"
+  ],
+  "a": "Bu tür ödeme sürücüyü **hız ve süre ihlaline** iter; güvenliği tehlikeye atar."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Yükleme noktasında uzun bekleme olacağı biliniyorsa planlamada ne yapılmalıdır?",
+  "c": [
+   "Bekleme süresi takvime eklenip dinlenme/mola buna göre ayarlanmalıdır",
+   "Bekleme süresi görmezden gelinmelidir",
+   "Sonrasında hız artırılarak telafi edilmelidir",
+   "Takograf kapatılmalıdır"
+  ],
+  "a": "Bekleme süreleri **plana eklenir**; kaybedilen zaman hızla telafi edilmez."
+ },
+ {
+  "k": "sur-plan",
+  "s": "Kötü hava nedeniyle yol kapandığında sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli bir yerde beklemeli, firmayı bilgilendirmeli, kayıtlarını doğru tutmalıdır",
+   "Kapalı yola başka araçların peşinden girmeye çalışmalıdır",
+   "Beklerken takografı kapatıp süre kazanmalıdır",
+   "Beklemeyi sürüş olarak kaydedip sonra düzeltmelidir"
+  ],
+  "a": "Sürücü **güvenli yerde bekler**, firmayı bilgilendirir ve takograf kayıtlarını doğru tutar."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Mola süresince sürücünün yapamayacağı şey hangisidir?",
+  "c": [
+   "Araç kullanmak ya da başka bir iş yapmak",
+   "Yemek yemek ve dinlenmek",
+   "Araçtan inip yürüyüş yapmak",
+   "Telefonla ailesiyle konuşmak"
+  ],
+  "a": "Molada sürücü **araç kullanmaz ve iş yapmaz**; yalnızca dinlenir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Kesintisiz sürüş süresinin hesaplanmasında hangisi doğrudur?",
+  "c": [
+   "Trafikte durup kalkmalar da sürüş süresine dahildir",
+   "Trafik ışıklarında beklenen süre mola sayılır",
+   "Yavaş giderken geçen süre sayılmaz",
+   "Yalnızca otoyolda geçen süre sayılır"
+  ],
+  "a": "Trafikte kısa duruşlar **sürüş süresine** dahildir; mola değildir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "4,5 saatlik sürüş sınırına ulaşmadan 45 dakikalık tam mola verilirse ne olur?",
+  "c": [
+   "Kesintisiz sürüş sayacı sıfırlanır",
+   "Mola sayılmaz",
+   "Günlük sürüş süresi sıfırlanır",
+   "Haftalık süre sıfırlanır"
+  ],
+  "a": "45 dakikalık mola verildiğinde **kesintisiz sürüş süresi yeniden başlar**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Günlük sürüş süresi nedir?",
+  "c": [
+   "İki günlük dinlenme arasındaki toplam sürüş süresi",
+   "Bir takvim gününde işte geçen toplam süre",
+   "Yalnızca gündüz sürüş süresi",
+   "Mola dâhil toplam süre"
+  ],
+  "a": "Günlük sürüş süresi, **iki günlük dinlenme arasındaki** toplam sürüş süresidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Haftalık sürüş süresi hesaplanırken 'hafta' nasıl tanımlanır?",
+  "c": [
+   "Pazartesi 00:00 ile Pazar 24:00 arası",
+   "Sürücünün çalışmaya başladığı günden itibaren 7 gün",
+   "Sürücünün seçtiği herhangi 7 gün",
+   "Ayın ilk günüyle başlayan 7 gün"
+  ],
+  "a": "Hafta, **Pazartesi 00:00 ile Pazar 24:00** arasındaki süredir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Aşağıdakilerden hangisi sürüş süresine dahildir?",
+  "c": [
+   "Trafik sıkışıklığında yavaş ilerlerken geçen süre",
+   "Mola yerinde yemek yerken geçen süre",
+   "Yükleme sırasında geçen süre",
+   "Uyurken geçen süre"
+  ],
+  "a": "Araç hareket hâlindeyken trafikte geçen süre **sürüş süresidir**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Aşırı uzun sürüş süresinin en tehlikeli sonucu hangisidir?",
+  "c": [
+   "Dikkat ve tepki süresinin bozulmasıyla kaza riski",
+   "Yakıt tüketiminin bir miktar artması",
+   "Lastiklerin daha çabuk aşınması",
+   "Teslimatların gecikmesi"
+  ],
+  "a": "Yorgunluk **dikkati azaltır, tepki süresini uzatır**; kaza riski artar."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Günlük dinlenmenin araçta yapılabilmesi için hangi koşul gerekir?",
+  "c": [
+   "Araçta uygun yatak (kuşet) bulunması ve aracın park hâlinde olması",
+   "Aracın hareket hâlinde ve sürücünün koltukta olması",
+   "Sürücünün direksiyonda oturup uyuması",
+   "Herhangi bir koşul gerekmez, her yerde yapılabilir"
+  ],
+  "a": "Günlük dinlenme, araç **park hâlindeyken** ve **uygun yatak** varsa araçta yapılabilir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Haftalık dinlenmenin amacı nedir?",
+  "c": [
+   "Sürücünün uzun süreli olarak dinlenip toparlanması",
+   "Aracın haftalık bakımının yapılması",
+   "Takograf kayıtlarının sıfırlanması",
+   "Yükün boşaltılıp yeni yük alınması"
+  ],
+  "a": "Haftalık dinlenme, sürücünün **uzun süreli dinlenip toparlanması** içindir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Günlük dinlenmenin bölünerek kullanılmasında ilk parça en az kaç saat olmalıdır?",
+  "c": [
+   "3 saat",
+   "1 saat",
+   "6 saat",
+   "9 saat"
+  ],
+  "a": "Bölünmüş günlük dinlenmede ilk parça en az **3 saat**, ikinci parça en az **9 saattir**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Günlük dinlenmenin bölünerek kullanılmasında ikinci parça en az kaç saat olmalıdır?",
+  "c": [
+   "9 saat",
+   "3 saat",
+   "11 saat",
+   "6 saat"
+  ],
+  "a": "İkinci parça en az **9 saattir**; toplam en az 12 saat olur."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Dinlenme sırasında sürücünün firma için telefonla iş yürütmesi hakkında hangisi doğrudur?",
+  "c": [
+   "Dinlenme, sürücünün iş yapmadığı süredir; iş yürütmek dinlenmeyi bozar",
+   "Dinlenme sırasında kısa iş görüşmeleri serbesttir ve dinlenme sayılır",
+   "Telefonla iş yürütmek dinlenme süresini uzatır",
+   "Telefonla iş yürütmek sürüş süresi olarak kaydedilir"
+  ],
+  "a": "Dinlenme **iş yapılmayan** süredir; iş yürütmek dinlenmenin amacını bozar."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Uyku ve dinlenme kalitesini artırmak için hangisi doğrudur?",
+  "c": [
+   "Sessiz, karanlık ve havalandırılmış ortam",
+   "Kabinde motor ve ışıklar açıkken uyumak",
+   "Dinlenmeden önce ağır yemek yemek",
+   "Dinlenme süresini bölmek"
+  ],
+  "a": "**Sessiz, karanlık ve havadar** ortam dinlenme kalitesini artırır."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Sürücü kartı takografa ne zaman takılmalıdır?",
+  "c": [
+   "Araç kullanılmaya başlanmadan önce",
+   "Yalnızca yol kenarı denetimlerinde",
+   "Sefer bittikten sonra",
+   "Yalnızca uluslararası seferlerde"
+  ],
+  "a": "Kart **araç kullanılmadan önce** takılır, iş günü boyunca takılı kalır."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Sürücü araç değiştirdiğinde sürücü kartını ne yapmalıdır?",
+  "c": [
+   "Yanında götürüp yeni aracın takografına takmalıdır",
+   "Eski araçtaki takografta bırakmalıdır",
+   "Firmaya teslim edip yeni kart almalıdır",
+   "Her iki araçta ayrı kart kullanmalıdır"
+  ],
+  "a": "Kart **sürücüye** aittir; araç değiştirince yeni aracın takografına takılır."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takograftan alınan çıktı (döküm) ne işe yarar?",
+  "c": [
+   "Kayıtların kâğıt üzerinde gösterilmesine ve denetimde sunulmasına",
+   "Yakıt fişinin yerine geçer",
+   "Gümrük beyannamesi olarak kullanılır",
+   "Yolcu listesinin yerine geçer"
+  ],
+  "a": "Takograf çıktısı kayıtları **kâğıda döker**; denetimde ve arıza durumunda kullanılır."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takograf kayıtlarının doğru tutulmasının sürücüye faydası nedir?",
+  "c": [
+   "Kurallara uyduğunu kanıtlar, haksız cezaları önler",
+   "Sürücünün ücretini otomatik olarak artırır",
+   "Yakıt tasarrufu sağlar",
+   "Doğru kaydın sürücüye bir faydası yoktur"
+  ],
+  "a": "Doğru kayıtlar sürücünün **kurallara uyduğunu kanıtlar**."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Sürücü kartı bozulduğunda ya da arızalandığında sürücü ne yapmalıdır?",
+  "c": [
+   "Durumu bildirmeli, kayıtlarını elle tutmalı ve yeni kart için başvurmalıdır",
+   "Kartı kendisi onarmaya çalışmalıdır",
+   "Aynı firmadaki başka sürücünün kartını kullanmalıdır",
+   "Yeni kart gelene kadar kayıt tutmadan çalışmalıdır"
+  ],
+  "a": "Bozuk kart **bildirilir**, süreler **elle** kayıt altına alınır ve yeni kart istenir."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takografın zaman ayarı ve kalibrasyonu kim tarafından yapılır?",
+  "c": [
+   "Yetkili takograf servisi",
+   "Sürücü",
+   "Yolcular",
+   "Alıcı firma"
+  ],
+  "a": "Kalibrasyon **yetkili servis** tarafından atölye kartıyla yapılır."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takograf denetiminde sürücüden istenebilecek bilgi hangisidir?",
+  "c": [
+   "Belirli bir geriye dönük süreye ait sürüş ve dinlenme kayıtları",
+   "Sürücünün banka hesap bilgileri",
+   "Sürücünün aile ve adres bilgileri",
+   "Aracın satış ve alış fiyatı"
+  ],
+  "a": "Denetimde **geriye dönük sürüş ve dinlenme kayıtları** istenebilir; kart ve çıktılar hazır tutulur."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Analog takograf diski kirlenirse ya da yıpranırsa ne yapılmalıdır?",
+  "c": [
+   "Yeni disk takılmalı, eski disk saklanmalıdır",
+   "Disk atılmalıdır",
+   "Disk silinip yeniden kullanılmalıdır",
+   "Diski olmadan devam edilmelidir"
+  ],
+  "a": "Hasarlı disk **saklanır** ve yeni disk takılır; kayıt bütünlüğü korunur."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Analog takograf diskine sürücünün elle yazması gereken bilgiler hangileridir?",
+  "c": [
+   "Adı soyadı, tarih, araç plakası, kilometre bilgileri ve yer",
+   "Yükün değeri ve gönderen firma",
+   "Alıcının telefon numarası",
+   "Yakıt fiyatı ve alınan yakıt miktarı"
+  ],
+  "a": "Diske **ad-soyad, tarih, plaka, kilometre ve yer** bilgileri yazılır."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "İki sürücülü (ekip) çalışmada sürüş yapmayan ikinci sürücünün araçta yanında oturarak geçirdiği süre nasıl kaydedilir?",
+  "c": [
+   "Hazır bulunma",
+   "Sürüş",
+   "Diğer iş",
+   "Haftalık dinlenme"
+  ],
+  "a": "Ekip çalışmasında yanda oturan sürücünün süresi genellikle **hazır bulunma** olarak kaydedilir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Ekip çalışmasında sürücü kartı nasıl takılır?",
+  "c": [
+   "Sürüş yapan sürücünün kartı 1. yuvaya, diğerininki 2. yuvaya",
+   "İki kart da aynı yuvaya",
+   "Yalnızca bir kart takılır",
+   "Kartlar araçta bırakılmaz, hiç takılmaz"
+  ],
+  "a": "Sürüş yapanın kartı **1. yuvaya**, ikinci sürücününki **2. yuvaya** takılır; yer değiştirince kartlar da değişir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Ekip çalışmasında sürücüler yer değiştirdiğinde takograf kartları ne yapılır?",
+  "c": [
+   "Kartların yuvaları da değiştirilir",
+   "Kartlar değiştirilmez",
+   "Kartlar çıkarılıp bırakılır",
+   "Kartlar firma kartıyla değiştirilir"
+  ],
+  "a": "Sürüş yapan değişince **kartların yuvaları** da değiştirilir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Hazır bulunma süresi ile dinlenme süresinin farkı nedir?",
+  "c": [
+   "Hazır bulunmada sürücü işe çağrılmayı bekler; dinlenmede zamanını serbestçe kullanır",
+   "İkisi aynıdır, yalnızca simgeleri farklıdır",
+   "Dinlenmede sürücü yükleme yapabilir, hazır bulunmada yapamaz",
+   "Hazır bulunmada sürücü araç kullanabilir"
+  ],
+  "a": "**Hazır bulunma** beklemedir; **dinlenme** ise sürücünün tamamen serbest olduğu süredir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Sürücünün evrak işleriyle uğraştığı süre takografta hangi etkinlik olarak kaydedilir?",
+  "c": [
+   "Diğer iş",
+   "Dinlenme",
+   "Sürüş",
+   "Mola"
+  ],
+  "a": "Evrak işleri **diğer iş** olarak kaydedilir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Aracın temizliği ve günlük bakımı için geçen süre hangi etkinliktir?",
+  "c": [
+   "Diğer iş",
+   "Dinlenme",
+   "Mola",
+   "Sürüş"
+  ],
+  "a": "Temizlik ve bakım **diğer iş**tir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "İşletme kartı (şirket kartı) hangi renktedir?",
+  "c": [
+   "Sarı",
+   "Beyaz",
+   "Mavi",
+   "Kırmızı"
+  ],
+  "a": "İşletme kartı **sarı**, sürücü kartı beyaz, denetim kartı mavi, atölye kartı kırmızıdır."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Atölye kartı hangi renktedir?",
+  "c": [
+   "Kırmızı",
+   "Sarı",
+   "Mavi",
+   "Beyaz"
+  ],
+  "a": "Atölye kartı **kırmızıdır**."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Takograf kartlarının verildiği kurum Türkiye'de hangisidir?",
+  "c": [
+   "TOBB",
+   "MEB",
+   "TÜİK",
+   "Emniyet Genel Müdürlüğü"
+  ],
+  "a": "Türkiye'de takograf kartları **TOBB** (Türkiye Odalar ve Borsalar Birliği) aracılığıyla verilir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Sürücü kartının süresi dolmak üzereyse ne yapılmalıdır?",
+  "c": [
+   "Süresi dolmadan yenileme başvurusu yapılmalıdır",
+   "Süresi dolduktan sonra kullanılmaya devam edilmelidir",
+   "Kart atılıp kartsız çalışılmalıdır",
+   "Başkasının kartı kullanılmalıdır"
+  ],
+  "a": "Kart **süresi dolmadan yenilenir**; kartsız çalışılmaz."
+ }
+]

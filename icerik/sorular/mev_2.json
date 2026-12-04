@@ -1,0 +1,618 @@
+[
+ {
+  "k": "mev-kaza",
+  "s": "Yaralanmalı bir trafik kazasına karışan sürücünün ilk yükümlülüklerinden biri hangisidir?",
+  "c": [
+   "Olay yerinde durup 112'ye ve polis/jandarmaya bildirmek",
+   "Hasarı fotoğraflayıp yoluna devam etmek",
+   "Yalnızca firmasına haber verip ayrılmak",
+   "Yaralıları kendi aracıyla hemen dağıtmak"
+  ],
+  "a": "Kazaya karışan sürücü **olay yerinde durur**; yaralı varsa **112** ve **polis/jandarma** aranır."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Yalnızca maddi hasarlı bir kazada taraflar anlaşırsa ne yapabilir?",
+  "c": [
+   "Kaza tespit tutanağını birlikte doldurup imzalayabilir",
+   "Hiçbir belge düzenlemeden ayrılabilir",
+   "Mutlaka mahkemeye başvurmak zorundadır",
+   "Araçları olay yerinde bırakıp ayrılabilir"
+  ],
+  "a": "Yalnızca maddi hasarlı kazada sürücüler **kaza tespit tutanağını** birlikte doldurabilir."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Maddi hasarlı kazada aşağıdaki durumlardan hangisinde polis ya da jandarma çağrılmalıdır?",
+  "c": [
+   "Sürücülerden birinin alkollü olduğundan şüphelenilirse",
+   "Tarafların tutanak üzerinde anlaştığı her durumda",
+   "Araçlarda yalnızca çizik olduğunda",
+   "Kaza gündüz olduğunda"
+  ],
+  "a": "Taraflar anlaşamazsa, sürücülerden biri **alkollü ya da ehliyetsizse** veya kamu malı zarar gördüyse **polis/jandarma** çağrılır."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kaza yapan araçlar trafiği engelliyorsa ve yalnızca maddi hasar varsa ne yapılmalıdır?",
+  "c": [
+   "Fotoğraf çekildikten sonra araçlar yol kenarına alınmalıdır",
+   "Araçlar polis gelene kadar kesinlikle oynatılmamalıdır",
+   "Araçlar hemen başka bir şehre götürülmelidir",
+   "Trafiğin kendiliğinden açılması beklenmelidir"
+  ],
+  "a": "Maddi hasarlı kazada, durum **fotoğraflandıktan sonra** araçlar trafiği engellemeyecek şekilde **kenara alınır**."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kazaya karışan ticari araç sürücüsü kazayı kime de hemen bildirmelidir?",
+  "c": [
+   "Çalıştığı firmaya",
+   "Yalnızca ailesine",
+   "Aracın eski sahibine",
+   "Kimseye bildirmesi gerekmez"
+  ],
+  "a": "Ticari sürücü kazayı resmî makamlar yanında **firmasına** da hemen bildirir."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kaza yerindeki iz ve delillerle ilgili hangisi doğrudur?",
+  "c": [
+   "Yetkililer gelene kadar gereksiz yere değiştirilmemelidir",
+   "Trafik açılsın diye hemen temizlenmelidir",
+   "Sürücü kendi lehine olacak şekilde düzenleyebilir",
+   "Delillerin hiçbir önemi yoktur"
+  ],
+  "a": "Yaralılı kazalarda **iz ve deliller** yetkililer gelene kadar korunur; yalnızca can güvenliği için gerekli müdahale yapılır."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kazada yaralanan kişiyi başka araç bulunamadığı için hastaneye götüren sürücü için hangisi doğrudur?",
+  "c": [
+   "Zorunlu hâl olduğundan durumu en kısa sürede yetkililere bildirir",
+   "Olay yerini terk ettiği için hiçbir şey bildirmez",
+   "Yaralıyı hastaneye bırakıp kimliğini gizler",
+   "Aracını başka bir yere park edip kaybolur"
+  ],
+  "a": "Yaralıyı hastaneye götürmek **zorunlu bir hâldir**; sürücü durumu en kısa sürede **yetkililere bildirir**."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kaza tespit tutanağı ve kaza fotoğrafları neden saklanmalıdır?",
+  "c": [
+   "Sigorta ve hasar işlemleri için gerekir",
+   "Aracın muayenesi için gerekir",
+   "Takograf kaydı için gerekir",
+   "SRC belgesinin yenilenmesi için gerekir"
+  ],
+  "a": "Tutanak ve fotoğraflar **sigorta ve hasar işlemlerinde** kullanılır."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Kaza sonrası aracı güvenceye alırken aşağıdakilerden hangisi yapılır?",
+  "c": [
+   "Dörtlü ikaz lambaları yakılır ve reflektör konur",
+   "Farlar kapatılıp araç karanlıkta bırakılır",
+   "Araç şeridin ortasında çalışır bırakılır",
+   "Kapılar açık bırakılıp araçtan uzaklaşılır"
+  ],
+  "a": "Kaza sonrası **dörtlüler yakılır, reflektör konur**, mümkünse motor durdurulur."
+ },
+ {
+  "k": "mev-kaza",
+  "s": "Bir kazada ölü ya da yaralı varsa sürücülerin kendi aralarında tutanak düzenleyip ayrılması mümkün müdür?",
+  "c": [
+   "Hayır, polis veya jandarma çağrılmalıdır",
+   "Evet, tutanak düzenlenmesi yeterlidir",
+   "Evet, firma yazılı onay verirse",
+   "Evet, yaralı hastaneye kendisi gidebiliyorsa"
+  ],
+  "a": "Ölümlü ya da yaralanmalı kazalarda **polis/jandarma** mutlaka çağrılır; tutanakla ayrılınmaz."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Gereksiz yere uzun süre rölantide beklemenin sonucu hangisidir?",
+  "c": [
+   "Yakıt israfı ve hava kirliliği",
+   "Motorun daha hızlı ısınıp ömrünün uzaması",
+   "Egzoz emisyonunun azalması",
+   "Akünün tam dolması"
+  ],
+  "a": "Gereksiz rölanti **yakıt harcar ve havayı kirletir**."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Atık motor yağı ne yapılmalıdır?",
+  "c": [
+   "Yetkili toplama noktasına teslim edilmelidir",
+   "Toprağa dökülmelidir",
+   "Kanalizasyona dökülmelidir",
+   "Yakıt deposuna karıştırılmalıdır"
+  ],
+  "a": "Atık yağ toprağı ve suyu kirletir; **yetkili toplama noktalarına** verilir."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Ömrünü tamamlamış akü ve lastikler için hangisi doğrudur?",
+  "c": [
+   "Geri dönüşüm için yetkili noktalara verilmelidir",
+   "Yol kenarındaki çöp konteynerine bırakılmalıdır",
+   "Yakılarak yok edilmelidir",
+   "Araçta yedek olarak saklanmalıdır"
+  ],
+  "a": "Akü ve lastikler tehlikeli/kalıcı atıktır; **yetkili geri dönüşüm noktalarına** verilir."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Ekonomik sürüşün çevreye katkısı hangisidir?",
+  "c": [
+   "Yakıtla birlikte egzoz emisyonunu da azaltır",
+   "Gürültüyü artırır",
+   "Lastik atığını artırır",
+   "Çevreye hiçbir etkisi yoktur"
+  ],
+  "a": "Daha az yakıt = daha az **egzoz emisyonu**."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Gürültü kirliliğini azaltmak için sürücü ne yapmalıdır?",
+  "c": [
+   "Gereksiz korna çalmamalı, yüksek devirden kaçınmalıdır",
+   "Yerleşim yerlerinde sık korna çalmalıdır",
+   "Motoru sürekli yüksek devirde tutmalıdır",
+   "Egzoz susturucusunu söktürmelidir"
+  ],
+  "a": "**Gereksiz korna ve yüksek devir** gürültü kirliliğinin başlıca nedenlerindendir."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Bakımı aksatılmış bir dizel motor için hangisi beklenir?",
+  "c": [
+   "Daha fazla is ve zararlı gaz çıkarması",
+   "Daha az yakıt harcaması",
+   "Egzozunun tamamen temiz olması",
+   "Gürültüsünün azalması"
+  ],
+  "a": "Bakımsız motor daha çok **is ve zararlı gaz** çıkarır, yakıt tüketimi de artar."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Aracın egzoz emisyon ölçümü için hangisi doğrudur?",
+  "c": [
+   "Zamanında yaptırılmalı ve belgesi bulundurulmalıdır",
+   "Yalnızca araç satılırken yapılır",
+   "Ticari araçlarda gerekmez",
+   "Sürücünün isteğine bağlıdır"
+  ],
+  "a": "Egzoz emisyon ölçümü **zamanında yaptırılır**; çevre ve trafik denetimlerinde istenir."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Sıvı yük taşıyan araçtan yola sızıntı olduğunu fark eden sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli yerde durup sızıntıyı durdurmaya çalışmalı ve yetkililere bildirmelidir",
+   "Sızıntı bitene kadar hızlanıp varışa yetişmelidir",
+   "Sızıntı az ise yoluna devam edip varışta bildirmelidir",
+   "Sızıntının üzerine su dökerek dağıtmalıdır"
+  ],
+  "a": "Sızıntı hem **trafik hem çevre** için tehlikelidir: güvenli yerde durulur, mümkünse durdurulur ve **yetkililere bildirilir**."
+ },
+ {
+  "k": "mev-cevre",
+  "s": "Aşağıdakilerden hangisi çevreye duyarlı sürücü davranışıdır?",
+  "c": [
+   "Araç uzun süre beklerken motoru kapatmak",
+   "Aracı yıkarken deterjanlı suyu dereye akıtmak",
+   "Atık yağı yol kenarına dökmek",
+   "Boş ambalajları camdan atmak"
+  ],
+  "a": "Uzun beklemelerde **motoru kapatmak** yakıt ve emisyon tasarrufu sağlar."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Ticari taşımacılık yapan işletmelerin aldığı belgeye ne ad verilir?",
+  "c": [
+   "Yetki belgesi",
+   "SRC belgesi",
+   "Sürücü belgesi",
+   "Takograf kartı"
+  ],
+  "a": "İşletmeler, Ulaştırma ve Altyapı Bakanlığından **yetki belgesi** alır; SRC ise sürücüye aittir."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Yetki belgesi ile SRC belgesi arasındaki fark nedir?",
+  "c": [
+   "Yetki belgesi işletmeye, SRC sürücüye aittir",
+   "İkisi de yalnızca sürücüye verilir",
+   "Yetki belgesi sürücüye, SRC araca verilir",
+   "İkisi aynı belgenin farklı adlarıdır"
+  ],
+  "a": "**Yetki belgesi firmaya**, **SRC belgesi sürücüye** aittir."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Yetki belgesine kayıtlı araçlar için düzenlenen ve araçta bulundurulan belge hangisidir?",
+  "c": [
+   "Taşıt kartı",
+   "Yeşil Kart",
+   "ATA karnesi",
+   "Sürücü kartı"
+  ],
+  "a": "Yetki belgesine kayıtlı her taşıt için **taşıt kartı** düzenlenir."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Taşıma sözleşmesinde yükü teslim alacak olan tarafa ne ad verilir?",
+  "c": [
+   "Alıcı",
+   "Gönderen",
+   "Taşıyıcı",
+   "Organizatör"
+  ],
+  "a": "Yükü teslim alan taraf **alıcı**dır."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Taşıma sözleşmesinde yükü taşıtan, yani taşıma işini veren tarafa ne ad verilir?",
+  "c": [
+   "Gönderen",
+   "Alıcı",
+   "Taşıyıcı",
+   "Sürücü"
+  ],
+  "a": "Yükü taşıtan taraf **gönderen**dir."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Kendi aracı olmasa da taşıma işini düzenleyen işletmeye ne ad verilir?",
+  "c": [
+   "Taşıma işleri organizatörü",
+   "Gönderen",
+   "Alıcı",
+   "Yolcu"
+  ],
+  "a": "**Taşıma işleri organizatörü**, taşımayı organize eden işletmedir."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Taşıyıcının yükten sorumluluğu genel olarak ne zaman başlar?",
+  "c": [
+   "Yükü teslim aldığı andan itibaren",
+   "Yük alıcıya ulaştıktan sonra",
+   "Fatura kesildikten sonra",
+   "Araç sınırı geçtikten sonra"
+  ],
+  "a": "Taşıyıcı yükü **teslim aldığı andan teslim edinceye kadar** yükün kaybı ve hasarından sorumludur."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Taşıyıcının yük sorumluluğu genel olarak ne zaman sona erer?",
+  "c": [
+   "Yükü alıcıya teslim ettiğinde",
+   "Yolculuğun yarısında",
+   "Yük araca yüklendiğinde",
+   "Sürücü dinlenmeye başladığında"
+  ],
+  "a": "Sorumluluk yük **alıcıya teslim edildiğinde** sona erer."
+ },
+ {
+  "k": "mev-isletme",
+  "s": "Ticari taşımacılık yetki belgelerini hangi bakanlık verir?",
+  "c": [
+   "Ulaştırma ve Altyapı Bakanlığı",
+   "Millî Eğitim Bakanlığı",
+   "Sağlık Bakanlığı",
+   "Kültür ve Turizm Bakanlığı"
+  ],
+  "a": "Yetki belgeleri **Ulaştırma ve Altyapı Bakanlığı** tarafından verilir; SRC sınavını ise MEB yapar."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Sürücünün yükün cinsini ve miktarını bilmesi neden önemlidir?",
+  "c": [
+   "Doğru yükleme, bağlama ve evrak uyumu için",
+   "Yalnızca yakıt hesabı için",
+   "Takograf kaydı için",
+   "Aracın rengini belirlemek için"
+  ],
+  "a": "Yükün cinsi ve miktarı; **yükleme, bağlama, ağırlık sınırı ve evrak uyumu** için bilinmelidir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Aracın izin verilen ağırlıkları aşıp aşmadığı yolda nasıl denetlenir?",
+  "c": [
+   "Kantar ve tartı istasyonlarında",
+   "Takograf ekranında",
+   "Sürücünün beyanıyla",
+   "Yakıt göstergesinden"
+  ],
+  "a": "Ağırlık denetimi **kantar ve tartı istasyonlarında** yapılır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Dingil ağırlığının sınırı aşmasının yola etkisi nedir?",
+  "c": [
+   "Yol kaplamasının daha hızlı bozulması",
+   "Yolun daha dayanıklı olması",
+   "Hiçbir etkisi olmaması",
+   "Yolun daha kaygan olması"
+  ],
+  "a": "Aşırı dingil yükü **yol kaplamasını hızla bozar**; bu yüzden dingil başına sınır vardır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Yolcu taşımacılığında sürücünün yolcu sayısıyla ilgili sorumluluğu nedir?",
+  "c": [
+   "Ruhsattaki oturma kapasitesini aşmamak",
+   "Talep olduğu kadar yolcu almak",
+   "Kısa yolda kapasiteyi aşmak",
+   "Yolcu sayısını hiç kontrol etmemek"
+  ],
+  "a": "Sürücü, araca **ruhsattaki kapasitenin** üzerinde yolcu almaz."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC belgesi hangi tür sürücüler için gereklidir?",
+  "c": [
+   "Ticari amaçla yük ya da yolcu taşıyan sürücüler",
+   "Yalnızca hususi otomobil kullananlar",
+   "Yalnızca motosiklet kullananlar",
+   "Yalnızca tarım aracı kullananlar"
+  ],
+  "a": "SRC, **ticari amaçla** yük veya yolcu taşıyan sürücülerin mesleki yeterlilik belgesidir."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC 2 belgesine sahip sürücü aşağıdakilerden hangisini yapamaz?",
+  "c": [
+   "Uluslararası yolcu taşımacılığı",
+   "Şehirlerarası yolcu taşımacılığı",
+   "Yurt içi tarifeli otobüs seferi",
+   "Yurt içi tur otobüsü seferi"
+  ],
+  "a": "SRC 2 **yalnızca yurt içi** yolcu taşımacılığını kapsar; uluslararası için **SRC 1** gerekir."
+ },
+ {
+  "k": "mev-src",
+  "s": "Hem yurt içi yük hem de yurt içi yolcu taşıyacak bir sürücü için hangisi doğrudur?",
+  "c": [
+   "SRC 4 ve SRC 2 belgelerinin ikisine de ihtiyaç vardır",
+   "Yalnızca SRC 4 yeterlidir, yolcuyu da kapsar",
+   "Yalnızca SRC 2 yeterlidir, yükü de kapsar",
+   "SRC 5 belgesi tüm taşımaları kapsar"
+  ],
+  "a": "Yük ve yolcu belgeleri birbirini kapsamaz: **SRC 4 ve SRC 2** ayrı ayrı gerekir."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC 3 belgesine sahip bir sürücü otobüsle yurt içinde yolcu taşıyabilir mi?",
+  "c": [
+   "Hayır, yolcu taşımacılığı için SRC 1 ya da SRC 2 gerekir",
+   "Evet, SRC 3 tüm ticari taşımaları kapsar",
+   "Evet, yurt içinde olduğu sürece taşıyabilir",
+   "Evet, yalnızca kısa mesafeli seferlerde taşıyabilir"
+  ],
+  "a": "SRC 3 **eşya** taşımacılığı içindir; yolcu taşımak için **SRC 1 veya SRC 2** gerekir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtla yokuş aşağı inerken hangi vites kullanılmalıdır?",
+  "c": [
+   "Aynı yokuşu çıkarken kullanılacak kadar küçük vites",
+   "Yakıt tasarrufu için mümkün olan en büyük vites",
+   "Frenleri soğutmak için boş vites",
+   "Hızı sabit tutmak için bir üst vites"
+  ],
+  "a": "İnişte **küçük vites** motor frenini devreye sokar; boş vites tehlikelidir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Kavşağa yaklaşırken ağır taşıt sürücüsü neden daha erken yavaşlamalıdır?",
+  "c": [
+   "Fren mesafesi uzun olduğu için",
+   "Motoru soğutmak için",
+   "Takografı ayarlamak için",
+   "Yakıt doldurmak için"
+  ],
+  "a": "Ağır taşıtın **fren mesafesi uzun** olduğundan kavşağa erken yavaşlanarak yaklaşılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Uzun bir ağır taşıtla sağa dönüş yaparken hangisi doğrudur?",
+  "c": [
+   "Arka tekerleklerin içeriden keseceği hesaba katılarak geniş dönülmelidir",
+   "Kaldırıma yakın ve en dar şekilde dönülmelidir",
+   "Dönüş süresini kısaltmak için hızlanılmalıdır",
+   "Arkadaki araçlar beklesin diye sinyal verilmeden dönülmelidir"
+  ],
+  "a": "Uzun araçlarda arka tekerlekler dönüşün **içinden** geçer; kaldırım ve yayalara çarpmamak için dönüş buna göre yapılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Gece uzun yolda karşıdan gelen aracın uzun farları gözünüzü alıyorsa ne yapmalısınız?",
+  "c": [
+   "Bakışı yolun sağ kenarına çevirip hızı azaltmak",
+   "Siz de uzun fara geçerek karşı sürücüyü uyarmak",
+   "Gözleri kısa süre kapatıp hızınızı korumak",
+   "Hızlanarak karşı aracın yanından çabuk geçmek"
+  ],
+  "a": "Göz kamaşmasında bakış **yolun sağ kenarına** çevrilir ve **hız azaltılır**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Buzlu yolda kalkış ve sürüşte hangisi doğrudur?",
+  "c": [
+   "Gaz yumuşak verilmeli, ani fren ve direksiyon hareketlerinden kaçınılmalıdır",
+   "Tekerlekler patinaj yapacak kadar gaz verilmelidir",
+   "Sert fren yapılmalıdır",
+   "Takip mesafesi azaltılmalıdır"
+  ],
+  "a": "Buzda **yumuşak gaz, yumuşak fren** ve geniş takip mesafesi esastır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtın geçiş (sollama) yaparken dikkat etmesi gereken özel durum hangisidir?",
+  "c": [
+   "Aracı uzun olduğu için geçişin daha fazla mesafe ve süre gerektirmesi",
+   "Ağır taşıtın geçişi otomobilden daha kısa sürer",
+   "Ağır taşıt geçişte sinyal vermek zorunda değildir",
+   "Virajda geçiş, düz yoldakinden daha güvenlidir"
+  ],
+  "a": "Uzun ve ağır araçla geçiş **daha uzun mesafe ve süre** gerektirir; görüş yeterli değilse yapılmaz."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Yağmurun ilk dakikalarında yolun daha kaygan olmasının nedeni nedir?",
+  "c": [
+   "Yoldaki toz, yağ ve kirin suyla karışması",
+   "Asfaltın yağmurla birden soğuyup büzülmesi",
+   "Lastiklerin ıslanınca ısınıp yumuşaması",
+   "Yağmurla birlikte rüzgârın aniden artması"
+  ],
+  "a": "Yağmur başlarken **toz, yağ ve kir** suyla karışıp kaygan bir tabaka oluşturur."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Tünele girerken sürücünün yapması gereken hangisidir?",
+  "c": [
+   "Farları yakmak ve hızı ayarlamak",
+   "Güneş gözlüğü takmak",
+   "Tünelde durup dinlenmek",
+   "Tünelde geçiş yapmak"
+  ],
+  "a": "Tünelde **farlar yakılır**, hız ve takip mesafesi kurallara uygun tutulur."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtla demiryolu hemzemin geçidine yaklaşırken hangisi doğrudur?",
+  "c": [
+   "Yavaşlamalı, gerekiyorsa durup trenin gelmediğinden emin olmalıdır",
+   "Bariyer kalkmadan, tren görünmüyorsa geçmelidir",
+   "Geçidin üzerinde vites küçültmelidir",
+   "Hızlanarak geçidi bir an önce terk etmelidir"
+  ],
+  "a": "Hemzemin geçitte **yavaşlanır**, gerekiyorsa **durulur**; geçit üzerinde vites değiştirilmez."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtın arkasında yazan uyarılarda sıkça geçen 'uzun araç' ifadesi diğer sürücülere neyi hatırlatır?",
+  "c": [
+   "Geçişin ve dönüşlerin daha fazla alan gerektirdiğini",
+   "Aracın yavaş olduğunu",
+   "Aracın yolcu taşıdığını",
+   "Aracın tehlikeli madde taşıdığını"
+  ],
+  "a": "'Uzun araç' uyarısı, aracın **geçiş ve dönüşte daha fazla alan** gerektirdiğini hatırlatır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Sis lambası için hangisi doğrudur?",
+  "c": [
+   "Yalnızca görüşü azaltan koşullarda kullanılır",
+   "Gece her zaman yakılır",
+   "Şehir içinde her zaman yakılır",
+   "Uzun far yerine sürekli kullanılır"
+  ],
+  "a": "Sis lambası **sis, yoğun yağış** gibi görüşü azaltan koşullarda kullanılır; açık havada diğer sürücülerin gözünü alır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Otoyolda aracı arıza nedeniyle emniyet şeridinde durduran sürücü ne yapmalıdır?",
+  "c": [
+   "Dörtlüleri yakmalı, reflektörü yeterli mesafeye koyup bariyerin arkasında beklemelidir",
+   "Araçta oturup emniyet kemeri takılı beklemelidir",
+   "Yolun ortasına çıkıp yardım istemelidir",
+   "Aracı emniyet şeridinin dışına itmeye çalışmalıdır"
+  ],
+  "a": "Dörtlüler yakılır, **reflektör** konur ve sürücü/yolcular **bariyerin arkasında** güvenli yerde bekler."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Yükü teslim ederken alıcı imza vermek istemiyorsa sürücü ne yapmalıdır?",
+  "c": [
+   "Durumu firmasına bildirip talimat almalıdır",
+   "Yükü kapının önüne bırakıp gitmelidir",
+   "İmzayı kendisi atmalıdır",
+   "Yükü geri götürüp satmalıdır"
+  ],
+  "a": "Teslimde sorun çıkarsa sürücü **firmasına bildirir** ve talimata göre hareket eder."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Sürücünün teslim saatine yetişemeyeceğini anladığında yapması gereken hangisidir?",
+  "c": [
+   "Firmayı ve gerekiyorsa alıcıyı önceden bilgilendirmek",
+   "Hız sınırlarını aşarak yetişmeye çalışmak",
+   "Molaları atlamak",
+   "Hiç haber vermemek"
+  ],
+  "a": "Gecikme **önceden bildirilir**; yetişmek için hız ya da süre kuralları çiğnenmez."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Sürücünün kişisel bakımı ve kabin düzeni hangi açıdan önemlidir?",
+  "c": [
+   "Hem sağlık hem firma imajı açısından",
+   "Yalnızca yakıt tasarrufu açısından",
+   "Yalnızca takograf açısından",
+   "Hiçbir önemi yoktur"
+  ],
+  "a": "Temiz ve düzenli sürücü ve kabin hem **sağlık** hem **firma imajı** açısından önemlidir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Yolcunun eşyasını araçta unuttuğu fark edilirse sürücü ne yapmalıdır?",
+  "c": [
+   "Eşyayı firmaya teslim edip kayıt altına almalıdır",
+   "Eşyayı kendine almalıdır",
+   "Eşyayı çöpe atmalıdır",
+   "Eşyayı başka yolcuya vermelidir"
+  ],
+  "a": "Unutulan eşya **firmaya teslim edilir** ve kayda geçirilir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Müşterinin yük hakkında sorduğu ve sürücünün bilmediği bir konuda en doğru davranış hangisidir?",
+  "c": [
+   "Bilmediğini söyleyip firmadan bilgi alacağını belirtmek",
+   "Tahmini bir cevap verip konuyu kapatmak",
+   "Soruyu duymamış gibi yapıp işine devam etmek",
+   "Müşteriye bunun kendi işi olmadığını söylemek"
+  ],
+  "a": "Bilinmeyen konuda **dürüst olunur**, bilgi firmadan alınır; uydurma bilgi güveni zedeler."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Diğer yol kullanıcılarına karşı profesyonel sürücü davranışı hangisidir?",
+  "c": [
+   "Öngörülü, sabırlı ve kurallara uyan bir sürüş",
+   "Büyük araç olduğu için yol hakkını zorla almak",
+   "Küçük araçları korna ile uyarmak",
+   "Yavaş araçları yakından takip etmek"
+  ],
+  "a": "Profesyonel sürücü **sabırlı, öngörülü ve kurallara uyan** sürüşüyle örnek olur."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Taşınan yükle ilgili bilgilerin (alıcı, içerik, değer) üçüncü kişilerle paylaşılması hakkında hangisi doğrudur?",
+  "c": [
+   "Gizli tutulmalı, yalnızca yetkililerle paylaşılmalıdır",
+   "Sosyal medyada paylaşılabilir",
+   "Mola yerlerinde herkese anlatılabilir",
+   "Paylaşılması güvenliği artırır"
+  ],
+  "a": "Yük bilgileri **hırsızlık** riskine karşı gizli tutulur; yalnızca yetkililerle paylaşılır."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Firmasının araçta yasaklı bir yük taşımasını isteyen sürücü ne yapmalıdır?",
+  "c": [
+   "Yasaya aykırı taşımayı reddetmeli, gerekirse yetkililere bildirmelidir",
+   "Ek ücret karşılığında taşımayı kabul etmelidir",
+   "Yükü kabinde gizleyerek taşımalıdır",
+   "Yükü yolda başka bir araca aktarıp sorumluluktan kurtulmalıdır"
+  ],
+  "a": "Yasaya aykırı taşımada **sürücü de sorumludur**; reddedilir."
+ }
+]

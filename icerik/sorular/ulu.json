@@ -1,0 +1,310 @@
+[
+ {
+  "k": "ulu-belge",
+  "s": "Uluslararası karayolu eşya taşımacılığında düzenlenen taşıma belgesi (hamule senedi) hangisidir?",
+  "c": [
+   "CMR",
+   "ATA karnesi",
+   "Yeşil Kart",
+   "ADR"
+  ],
+  "a": "**CMR**, uluslararası karayolu eşya taşıma sözleşmesi ve belgesidir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Gümrük mühürlü aracın transit ülkelerin sınırlarında yükü açılmadan geçmesini sağlayan belge hangisidir?",
+  "c": [
+   "TIR karnesi",
+   "CMR",
+   "EUR.1",
+   "Yeşil Kart"
+  ],
+  "a": "**TIR karnesi** bir gümrük transit belgesidir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Yeşil Kart aşağıdakilerden hangisidir?",
+  "c": [
+   "Uluslararası motorlu taşıt sigorta belgesi",
+   "Tehlikeli madde taşıma izin belgesi",
+   "Gümrük transit izin belgesi",
+   "Uluslararası sürücü belgesi"
+  ],
+  "a": "**Yeşil Kart**, aracın yurt dışında geçerli zorunlu trafik sigortasını gösterir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Fuar ve sergi amacıyla eşyanın geçici olarak yurt dışına götürülmesinde kullanılan belge hangisidir?",
+  "c": [
+   "ATA karnesi",
+   "TIR karnesi",
+   "CMR",
+   "ADR"
+  ],
+  "a": "**ATA karnesi**, eşyanın geçici ithalat/ihracatı için kullanılır."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Tehlikeli maddelerin karayoluyla uluslararası taşınmasına ilişkin anlaşma hangisidir?",
+  "c": [
+   "ADR",
+   "CMR",
+   "AETR",
+   "TIR"
+  ],
+  "a": "**ADR** tehlikeli madde taşımacılığı anlaşmasıdır. AETR ise sürücülerin çalışma ve dinlenme sürelerine ilişkindir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Uluslararası taşımacılıkta sürücülerin çalışma ve dinlenme sürelerini düzenleyen anlaşma hangisidir?",
+  "c": [
+   "AETR",
+   "ADR",
+   "CMR",
+   "ATA"
+  ],
+  "a": "**AETR**, uluslararası karayolu taşımacılığında araç ekiplerinin çalışma ve dinlenme sürelerini düzenler."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Sınıra giden sürücüye bir yabancı, kendisine ait bir paketi götürmesini rica ediyor. Doğru davranış hangisidir?",
+  "c": [
+   "İçeriğini bilmediği paketi araca almamak",
+   "Paketi teslim alıp gümrükte beyan etmek",
+   "Gönderenin kimliğini alıp paketi taşımak",
+   "Paketi yükün arasına koyup mühürlemek"
+  ],
+  "a": "İçeriği bilinmeyen paket **kaçakçılık** riski taşır; sürücü sorumlu tutulur. Alınmamalıdır."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Molada dorsede saklanmış kişiler fark eden sürücü ne yapmalıdır?",
+  "c": [
+   "Kendini tehlikeye atmadan yetkililere bildirmek",
+   "Kişileri ilk park yerinde kendisi indirmek",
+   "Firmaya bildirip sınıra kadar devam etmek",
+   "Kişilerin yardım istemesini beklemek"
+  ],
+  "a": "Durum **polise/yetkililere** bildirilir; sürücü kendini tehlikeye atmamalıdır."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "CMR belgesinde aşağıdakilerden hangisi yer almaz?",
+  "c": [
+   "Sürücünün kan grubu",
+   "Gönderenin bilgileri",
+   "Alıcının bilgileri",
+   "Yükün tanımı"
+  ],
+  "a": "CMR; **gönderen, taşıyıcı, alıcı** ve **yükün tanımı** gibi taşıma bilgilerini içerir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "CMR belgesi en az kaç asıl nüsha olarak düzenlenir?",
+  "c": [
+   "3",
+   "1",
+   "2",
+   "6"
+  ],
+  "a": "CMR en az **üç asıl nüsha** düzenlenir: gönderen, alıcı (yükle birlikte gider) ve taşıyıcı için."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "TIR karnesiyle taşıma yapan aracın gümrük mührü yolda bozulursa sürücü ne yapmalıdır?",
+  "c": [
+   "Durumu hemen yetkililere bildirmelidir",
+   "Mührü kendisi yeniden takmalıdır",
+   "Hiçbir şey yapmadan devam etmelidir",
+   "Yükü boşaltmalıdır"
+  ],
+  "a": "Mühür bozulması **hemen yetkililere (gümrük/polis) bildirilir** ve tutanak tutulur."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "TIR karnesini uluslararası düzeyde hangi kuruluş düzenler?",
+  "c": [
+   "IRU (Uluslararası Karayolu Taşımacılığı Birliği)",
+   "Dünya Gümrük Örgütü (WCO)",
+   "Uluslararası Ticaret Odası (ICC)",
+   "Avrupa Ekonomik Komisyonu (UNECE)"
+  ],
+  "a": "TIR karnelerini **IRU** düzenler; ülkelerde kefil kuruluşlar aracılığıyla verilir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Türkiye'de TIR karnesinin kefil kuruluşu hangisidir?",
+  "c": [
+   "TOBB",
+   "TÜİK",
+   "TCDD",
+   "TRT"
+  ],
+  "a": "Türkiye'de TIR karnesi kefil kuruluşu **TOBB**'dur (Türkiye Odalar ve Borsalar Birliği)."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "TIR karnesinin taşımacıya sağladığı temel kolaylık nedir?",
+  "c": [
+   "Transit ülkelerde yükün sınırda açılmadan geçebilmesi",
+   "Sürücünün transit ülkelerde vizesiz geçebilmesi",
+   "Aracın transit ülkelerde yol ücreti ödememesi",
+   "Yükün transit ülkelerde vergiden muaf satılabilmesi"
+  ],
+  "a": "TIR sistemi, mühürlü aracın transit ülkelerde **yük kontrolü için açılmadan** geçmesini sağlar."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Aracın yurt dışında da geçerli zorunlu trafik sigortasını gösteren belge hangisidir?",
+  "c": [
+   "Yeşil Kart",
+   "CMR",
+   "TIR karnesi",
+   "ATA karnesi"
+  ],
+  "a": "**Yeşil Kart**, uluslararası motorlu taşıt sigorta belgesidir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Tehlikeli madde taşıyan araçlarda bulunan turuncu plakalar hangi kurallar kapsamındadır?",
+  "c": [
+   "ADR",
+   "CMR",
+   "TIR",
+   "AETR"
+  ],
+  "a": "Turuncu plakalar ve tehlikeli madde kuralları **ADR** kapsamındadır."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "AETR anlaşması neyi düzenler?",
+  "c": [
+   "Araç ekiplerinin çalışma ve dinlenme sürelerini",
+   "Tehlikeli maddelerin karayoluyla taşınmasını",
+   "Uluslararası eşya taşıma sözleşmesini",
+   "Gümrük transit işlemlerini"
+  ],
+  "a": "**AETR**, uluslararası karayolu taşımacılığında sürücülerin çalışma ve dinlenme sürelerini düzenler."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Kabotaj nedir?",
+  "c": [
+   "Yabancı bir ülkenin kendi içindeki iki nokta arasında taşıma yapmak",
+   "Bir ülkeden geçerek üçüncü bir ülkeye yük götürmek",
+   "Kendi ülkesinden yabancı bir ülkeye yük götürmek",
+   "Yabancı ülkeden kendi ülkesine dönüş yükü almak"
+  ],
+  "a": "**Kabotaj**, yabancı bir ülkenin **iç taşımasını** yapmaktır; genellikle yasak ya da izne bağlıdır."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Kabotaj taşımacılığı için hangisi genel olarak doğrudur?",
+  "c": [
+   "Yasaktır ya da özel izne bağlıdır",
+   "AB ülkelerinde izinsiz serbesttir",
+   "Yalnızca boş dönüşlerde serbesttir",
+   "CMR belgesiyle serbestçe yapılır"
+  ],
+  "a": "Ülkeler kendi iç taşımalarını korur; kabotaj **yasak ya da izne bağlıdır**."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Üye ülkeler arasında çok taraflı kota ile verilen uluslararası taşıma izni hangisidir?",
+  "c": [
+   "CEMT (ECMT) belgesi",
+   "İkili geçiş belgesi",
+   "TIR karnesi",
+   "ATA karnesi"
+  ],
+  "a": "**CEMT (ECMT) belgesi**, üye ülkeler arasında çok taraflı kota ile verilir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "İki ülke arasındaki anlaşmaya dayanarak verilen taşıma izin belgesine ne ad verilir?",
+  "c": [
+   "İkili geçiş belgesi",
+   "CEMT belgesi",
+   "TIR karnesi",
+   "A.TR belgesi"
+  ],
+  "a": "İki ülke arasındaki anlaşmayla verilen izin **ikili geçiş belgesi**dir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Türkiye ile AB arasında gümrük birliği kapsamındaki sanayi ürünlerinin serbest dolaşımı için kullanılan belge hangisidir?",
+  "c": [
+   "A.TR dolaşım belgesi",
+   "EUR.1 belgesi",
+   "ATA karnesi",
+   "TIR karnesi"
+  ],
+  "a": "**A.TR dolaşım belgesi**, Türkiye–AB gümrük birliği kapsamındaki sanayi ürünleri içindir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Ürünün menşeini (nerede üretildiğini) gösteren ve tercihli ticarette kullanılan belge hangisidir?",
+  "c": [
+   "EUR.1",
+   "CMR",
+   "TIR karnesi",
+   "Yeşil Kart"
+  ],
+  "a": "**EUR.1**, tercihli ticarette ürünün menşeini gösterir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Uluslararası sefere çıkan sürücünün yanında bulundurması gereken kişisel belge hangisidir?",
+  "c": [
+   "Pasaport (ve gerekiyorsa vize)",
+   "Yalnızca nüfus cüzdanı",
+   "SRC belgesinin noter onaylı sureti",
+   "Uluslararası öğrenim belgesi"
+  ],
+  "a": "Sürücü **pasaportunu** ve gidilecek ülke istiyorsa **vizesini** yanında bulundurur."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Sınır kapısına gelmeden önce sürücünün kontrol etmesi gereken şeylerden biri hangisidir?",
+  "c": [
+   "Gümrük mühürlerinin ve araç kapılarının sağlam olduğu",
+   "Takograf kartının süresinin bir yıldan uzun olduğu",
+   "Yakıt deposunun tamamen dolu olduğu",
+   "Araçtaki yolcu sayısının belgeyle uyduğu"
+  ],
+  "a": "Sınırdan önce **mühürler, kapılar ve evrak** kontrol edilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Yurt dışında uzun molalarda aracın güvenliği için hangisi doğrudur?",
+  "c": [
+   "Araç kilitlenmeli, güvenli ve aydınlık park yeri seçilmelidir",
+   "Kontrol kolaylığı için branda ve kapılar açık bırakılmalıdır",
+   "Uzun molalar ıssız ve karanlık yerlerde verilmelidir",
+   "Araç çalışır durumda bırakılıp kabinde dinlenilmelidir"
+  ],
+  "a": "Hırsızlık ve kaçak yolcu riskine karşı araç **kilitlenir**, **güvenli park yerleri** tercih edilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Gümrük memurunun yükü kontrol etmek istemesi durumunda sürücünün tutumu nasıl olmalıdır?",
+  "c": [
+   "İşbirliği yapmalı ve istenen belgeleri sunmalıdır",
+   "Yükü yalnızca firma temsilcisi gelince göstermelidir",
+   "Mühürlü yük için kontrol hakkı olmadığını söylemelidir",
+   "Belgeleri verip yükü göstermeyi reddetmelidir"
+  ],
+  "a": "Sürücü gümrük kontrolünde **işbirliği yapar** ve belgeleri eksiksiz sunar."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Yurt dışında kaza yapan sürücünün yapması gerekenlerden biri hangisidir?",
+  "c": [
+   "Yerel yetkililere ve firmaya bildirip Yeşil Kart bilgilerini paylaşmak",
+   "Ülkeye dönünce Türkiye'deki sigorta şirketine bildirmek",
+   "Karşı tarafla anlaşıp yetkililere haber vermemek",
+   "Yalnızca firmaya haber verip yoluna devam etmek"
+  ],
+  "a": "Kazada **yerel yetkililere ve firmaya** bildirim yapılır, **Yeşil Kart** bilgileri paylaşılır."
+ }
+]

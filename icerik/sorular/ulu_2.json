@@ -1,0 +1,618 @@
+[
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrük mühürlü bir aracın mühürü kim tarafından açılabilir?",
+  "c": [
+   "Gümrük yetkilisi",
+   "Sürücü",
+   "Alıcı firma çalışanı",
+   "Mola yerindeki görevli"
+  ],
+  "a": "Gümrük mührünü yalnızca **gümrük yetkilisi** açar; sürücü mühre dokunmaz."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Eşyanın bir ülkeden geçerek başka bir ülkeye taşınmasında kullanılan gümrük işlemi hangisidir?",
+  "c": [
+   "Transit rejimi",
+   "Kabotaj",
+   "İthalat",
+   "Geçici ihracat"
+  ],
+  "a": "Bir ülkeden **geçerek** taşıma **transit** rejimiyle yapılır (TIR karnesi ya da elektronik transit beyanı)."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Araçta sürücünün bilgisi dışında uyuşturucu bulunursa hangisi doğrudur?",
+  "c": [
+   "Sürücü de soruşturmaya ve ağır yaptırımlara muhatap olabilir",
+   "Sürücü hiçbir şekilde sorumlu tutulmaz",
+   "Yalnızca gönderen sorumludur",
+   "Yük mühürlüyse kimse sorumlu değildir"
+  ],
+  "a": "Araçta bulunan kaçak eşya ve uyuşturucu için **sürücü de sorumlu tutulabilir**; dikkatli olunmalıdır."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Sürücünün yurt dışına götürdüğü reçeteli ilaçları için hangisi doğrudur?",
+  "c": [
+   "Reçetesi ya da raporu yanında bulundurulmalıdır",
+   "Ambalajından çıkarılıp torbaya konmalıdır",
+   "Gümrükte saklanmalıdır",
+   "Başkasının adına alınmış olabilir"
+  ],
+  "a": "Reçeteli ilaçlar **reçetesi ya da raporuyla** ve orijinal ambalajında taşınır."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrük kapısında belirli bir tutarın üzerinde nakit para taşıyan sürücü ne yapmalıdır?",
+  "c": [
+   "Parayı beyan etmelidir",
+   "Parayı gizlemelidir",
+   "Parayı yük arasına koymalıdır",
+   "Parayı başkasına taşıtmalıdır"
+  ],
+  "a": "Belirli tutarın üzerindeki nakit **beyan edilir**; beyan edilmeyen paraya el konulabilir."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrük memurunun yükü kontrol için aracın açılmasını istemesi karşısında sürücünün yapması gereken hangisidir?",
+  "c": [
+   "Talimata uyup işbirliği yapmak",
+   "Firmasının izni olmadan açmamak",
+   "Kontrolü geciktirmek için bekletmek",
+   "Mührü kendisi koparıp açmak"
+  ],
+  "a": "Gümrük denetiminde **işbirliği yapılır**; mühür gerekiyorsa yetkili tarafından açılır."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrükte eşyanın beyan edildiği temel belge hangisidir?",
+  "c": [
+   "Gümrük beyannamesi",
+   "Yeşil Kart",
+   "Pasaport",
+   "SRC belgesi"
+  ],
+  "a": "Eşya **gümrük beyannamesi** ile beyan edilir."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Yükteki eşyanın beyan edilenden farklı olduğu anlaşılırsa ne olur?",
+  "c": [
+   "Gümrük kaçakçılığı şüphesiyle işlem başlatılabilir",
+   "Hiçbir işlem yapılmaz, yalnızca beyan düzeltilir",
+   "Yalnızca sürücü sözlü olarak uyarılır",
+   "Yük ücretsiz geçer, fark firmaya bildirilir"
+  ],
+  "a": "Beyan ile yük uyuşmazsa **kaçakçılık** şüphesiyle işlem yapılabilir; sürücü yükü evrakla kontrol etmelidir."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrük işlemleri sırasında sınır kapısında bekleme süresi uzarsa sürücü ne yapmalıdır?",
+  "c": [
+   "Çalışma ve dinlenme sürelerini takografa doğru şekilde kaydetmeye devam etmelidir",
+   "Takografı kapatmalıdır",
+   "Beklemeyi sürüş olarak kaydetmelidir",
+   "Bekleme sırasında aracı başkasına bırakıp ayrılmalıdır"
+  ],
+  "a": "Sınırda bekleme süreleri de **takografta doğru etkinlikle** kaydedilir."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Yabancı bir kişinin araçta saklanarak sınırı geçmeye çalışması durumunda sürücüye ne olabilir?",
+  "c": [
+   "Gidilen ülkenin kurallarına göre sürücü ve taşımacıya ağır yaptırım uygulanabilir",
+   "Sürücü durumu fark etmediyse hiçbir yaptırım uygulanmaz",
+   "Yalnızca saklanan kişiye yaptırım uygulanır",
+   "Yaptırım yalnızca alıcı firmaya uygulanır"
+  ],
+  "a": "Birçok ülke **kaçak göçmen** taşıyan araçların sürücü ve taşımacısına ağır yaptırım uygular; kontroller dikkatle yapılmalıdır."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Sınırdan önce dorsenin iç kontrolü neden yapılır?",
+  "c": [
+   "Araca gizlenmiş kişi ya da eşya olup olmadığını anlamak için",
+   "Yükü yeniden düzenleyip dengelemek için",
+   "Takograf kayıtlarını kontrol etmek için",
+   "Dorsenin temizliğini kontrol etmek için"
+  ],
+  "a": "Sınırdan önce **gizlenmiş kişi ya da eşya** olup olmadığı kontrol edilir."
+ },
+ {
+  "k": "ulu-gumruk",
+  "s": "Gümrük ve sınır kapılarında sürücünün tutumu nasıl olmalıdır?",
+  "c": [
+   "Sakin, kurallara uyan ve belgeleri hazır",
+   "Acele ettiren ve tartışan",
+   "Sırayı atlamaya çalışan",
+   "Belgeleri sonradan getiren"
+  ],
+  "a": "Sınırda **sakin, düzenli ve belgeleri hazır** olmak işlemleri hızlandırır."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "CMR belgesinin asıl nüshalarından biri neden yükle birlikte gider?",
+  "c": [
+   "Alıcının yükü teslim alırken taşıma koşullarını görebilmesi için",
+   "Alıcı ülkede gümrük vergisinin ödenmesi için",
+   "Takograf kayıtlarıyla eşleştirilmesi için",
+   "Sürücünün pasaportunun yerine geçmesi için"
+  ],
+  "a": "CMR'nin bir nüshası **yükle birlikte** gider ve alıcıya teslim edilir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "TIR karnesiyle taşıma yapan araçların ön ve arkasında hangi işaret bulunur?",
+  "c": [
+   "Mavi zemin üzerine beyaz 'TIR' yazılı levha",
+   "Turuncu tehlikeli madde levhası",
+   "Kırmızı üçgen",
+   "Yeşil 'E' işareti"
+  ],
+  "a": "TIR karnesiyle çalışan araçlarda **mavi zemin üzerinde beyaz 'TIR'** yazılı levha bulunur."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Teslimatta alıcı CMR belgesine çekince (hasar notu) yazarsa bu ne anlama gelir?",
+  "c": [
+   "Yükün teslimde eksik ya da hasarlı olduğu kayda geçmiştir",
+   "Yükün eksiksiz ve hasarsız teslim edildiği onaylanmıştır",
+   "Taşıma ücretinin ödendiği kayda geçmiştir",
+   "Gümrük işlemlerinin tamamlandığı yazılmıştır"
+  ],
+  "a": "CMR'ye yazılan çekince, **hasar veya eksikliğin** kayda geçtiğini gösterir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Yükleme sırasında yükte görünür hasar fark eden sürücü ne yapmalıdır?",
+  "c": [
+   "Durumu CMR belgesine çekince olarak yazdırmalıdır",
+   "Hiçbir şey söylemeden yükü almalıdır",
+   "Hasarlı kısmı kendisi onarmalıdır",
+   "Hasarı teslimde alıcıya sözlü olarak söylemelidir"
+  ],
+  "a": "Yükleme sırasındaki hasar **CMR'ye çekince** olarak yazılır; aksi hâlde sorumluluk taşıyıcıya kalabilir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "ATA karnesiyle yurt dışına götürülen fuar malzemesi için hangisi doğrudur?",
+  "c": [
+   "Belirli süre içinde geri getirilmesi gerekir",
+   "Yurt dışında satılabilir, geri getirilmesi gerekmez",
+   "Vergisi her durumda gidilen ülkede ödenir",
+   "Süresiz olarak yurt dışında kalabilir"
+  ],
+  "a": "ATA karnesi **geçici** çıkış içindir; eşya süresi içinde geri getirilir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Yeşil Kart'ın kapsadığı ülkeler için hangisi doğrudur?",
+  "c": [
+   "Kartın üzerinde geçerli olduğu ülkeler belirtilir",
+   "Dünyanın her yerinde geçerlidir",
+   "Yalnızca Türkiye'de geçerlidir",
+   "Hiçbir ülkede geçerli değildir"
+  ],
+  "a": "Yeşil Kart'ın **geçerli olduğu ülkeler** kart üzerinde gösterilir; sefer öncesi kontrol edilir."
+ },
+ {
+  "k": "ulu-belge",
+  "s": "Uluslararası sefere çıkmadan önce araç belgelerinde kontrol edilmesi gereken hangisidir?",
+  "c": [
+   "Belgelerin geçerlilik süreleri ve gidilecek ülkeleri kapsayıp kapsamadığı",
+   "Belgelerin renk ve boyutlarının standart olup olmadığı",
+   "Belgelerin kaç sayfa olduğu",
+   "Belgelerin plastik kaplı olup olmadığı"
+  ],
+  "a": "Belgelerin **geçerlilik süresi** ve **gidilecek ülkeleri kapsaması** kontrol edilir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Geçiş belgesi gereken bir ülkeye belgesiz giren aracın sürücüsü ne ile karşılaşabilir?",
+  "c": [
+   "Para cezası ve aracın geri çevrilmesi gibi yaptırımlarla",
+   "Hiçbir yaptırımla karşılaşmaz, belge sonra gönderilir",
+   "Yalnızca sözlü uyarı alır",
+   "Belgeyi sınırda ücretsiz alıp devam eder"
+  ],
+  "a": "Geçiş belgesi olmadan giriş **ceza ve geri çevrilme** gibi yaptırımlara yol açar."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Türk tescilli bir tırın Almanya'da iki Alman şehri arasında yük taşıması ne olarak adlandırılır?",
+  "c": [
+   "Kabotaj",
+   "Transit",
+   "İkili taşıma",
+   "Üçüncü ülke taşıması"
+  ],
+  "a": "Yabancı ülkenin **kendi içindeki** iki nokta arasında taşıma **kabotajdır**."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Türk tescilli bir tırın Bulgaristan üzerinden Almanya'ya yük götürmesinde Bulgaristan için durum nedir?",
+  "c": [
+   "Transit geçiş",
+   "Kabotaj",
+   "İthalat",
+   "Varış ülkesi"
+  ],
+  "a": "Yükün indirilip bindirilmediği, yalnızca **geçilen** ülke için durum **transit**tir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Bir aracın kendi ülkesi dışındaki iki farklı ülke arasında yük taşımasına ne ad verilir?",
+  "c": [
+   "Üçüncü ülke taşımacılığı",
+   "Kabotaj",
+   "İkili taşımacılık",
+   "Transit"
+  ],
+  "a": "Kendi ülkesi dışındaki iki ülke arası taşımaya **üçüncü ülke taşımacılığı** denir; genellikle özel izin gerektirir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "CEMT belgesi ile ilgili hangisi doğrudur?",
+  "c": [
+   "Üye ülkeler arasında geçerli, kota ile dağıtılan çok taraflı izindir",
+   "Yalnızca iki ülke arasında geçerli ikili bir izindir",
+   "Yolcuların vizesi yerine geçen bir belgedir",
+   "Sınırsız sayıda ve kota olmadan verilir"
+  ],
+  "a": "CEMT, **çok taraflı** ve **kota ile** verilen bir taşıma iznidir."
+ },
+ {
+  "k": "ulu-izin",
+  "s": "Menşe belgeleri (EUR.1, A.TR) taşımacılıkta neden önemlidir?",
+  "c": [
+   "Alıcı ülkede gümrük vergisi indirimi/muafiyeti için gerekir",
+   "Sürücünün kimliğini ve mesleğini gösterdiği için",
+   "Aracın sigortalı olduğunu gösterdiği için",
+   "Yolcu listesinin yerine geçtiği için"
+  ],
+  "a": "Menşe ve dolaşım belgeleri **vergi avantajı** için gümrükte istenir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Birleşik Krallık'ta trafik hangi taraftan akar?",
+  "c": [
+   "Soldan",
+   "Sağdan",
+   "Ortadan",
+   "Günün saatine göre değişir"
+  ],
+  "a": "Birleşik Krallık'ta trafik **soldan** akar; sollama sağdan yapılır."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Birleşik Krallık'ta hız sınırları hangi birimle gösterilir?",
+  "c": [
+   "Mil/saat",
+   "Kilometre/saat",
+   "Metre/saniye",
+   "Deniz mili/saat"
+  ],
+  "a": "Birleşik Krallık'ta hız **mil/saat** ile gösterilir (1 mil ≈ 1,6 km)."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Soldan akan trafikte sağdan direksiyonlu olmayan bir tırın sürücüsü için en büyük risk hangisidir?",
+  "c": [
+   "Sollamada ve kavşaklarda karşı yönü görmenin zorlaşması",
+   "Yakıt tüketiminin belirgin şekilde azalması",
+   "Takografın soldan trafikte kayıt yapmaması",
+   "Lastiklerin soldan trafikte daha hızlı aşınması"
+  ],
+  "a": "Soldan akan trafikte sürücü yolun kenar tarafında oturur; **sollamada görüş** azalır, ekstra dikkat gerekir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Vinyet nedir?",
+  "c": [
+   "Belirli süre otoyol kullanımı için alınan ücret belgesi/etiketi",
+   "Gümrükte kullanılan transit beyan belgesi",
+   "Uluslararası motorlu taşıt sigortası belgesi",
+   "Sürücüler için verilen çalışma vizesi"
+  ],
+  "a": "**Vinyet**, belirli süre otoyol kullanım hakkı veren ücret etiketi ya da kaydıdır."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Bazı Avrupa ülkelerinde ağır taşıtlar için otoyol ücreti nasıl alınır?",
+  "c": [
+   "Gidilen kilometreye göre (elektronik sistemle)",
+   "Hiç ücret alınmaz",
+   "Yalnızca sınır kapısında bir kez",
+   "Yakıt istasyonlarında rastgele"
+  ],
+  "a": "Birçok ülkede ağır taşıtlardan **kilometreye göre** elektronik otoyol ücreti alınır."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Düşük emisyon bölgesi nedir?",
+  "c": [
+   "Belirli emisyon standardını karşılamayan araçların giremediği şehir bölgesi",
+   "Yakıt istasyonu bulunmayan bölge",
+   "Hız sınırı uygulanmayan otoyol kesimi",
+   "Gümrük işlemlerinin yapıldığı serbest bölge"
+  ],
+  "a": "Düşük emisyon bölgelerine **standartları karşılamayan** araçlar giremez ya da ücret öder."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Bazı Avrupa ülkelerinde ağır taşıtlar için hafta sonu ve tatil günlerinde ne uygulanır?",
+  "c": [
+   "Belirli saatlerde sürüş yasağı",
+   "Ücretsiz yakıt",
+   "Hız sınırının kaldırılması",
+   "Gümrüğün kapanmaması"
+  ],
+  "a": "Bazı ülkelerde ağır taşıtlara **hafta sonu ve tatil günü sürüş yasakları** vardır; sefer planı buna göre yapılır."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Yabancı bir ülkeye sefer öncesinde sürücünün öğrenmesi gerekenler hangileridir?",
+  "c": [
+   "O ülkenin trafik kuralları, hız sınırları, yasakları ve yol ücretleri",
+   "O ülkenin yalnızca döviz kuru ve yakıt fiyatı",
+   "O ülkenin turistik yerleri ve yemek kültürü",
+   "Yalnızca o ülkedeki firmanın adresi"
+  ],
+  "a": "Gidilecek ülkenin **trafik kuralları, sınırları, yasakları ve ücretleri** önceden öğrenilir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Schengen vizesiyle kısa süreli kalışta genel kural hangisidir?",
+  "c": [
+   "Herhangi bir 180 günlük dönemde en fazla 90 gün",
+   "Yılda en fazla 30 gün",
+   "Her girişte en fazla 7 gün",
+   "Vize süresince sınırsız kalış"
+  ],
+  "a": "Schengen kısa kalış kuralı: **herhangi 180 günde en fazla 90 gün**."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Vizesinin süresi dolmak üzere olan sürücü için hangisi doğrudur?",
+  "c": [
+   "Sefer planlanırken vize süresi kontrol edilmeli, süre aşılmamalıdır",
+   "Vize süresi birkaç gün aşılabilir, sorun olmaz",
+   "Vize yalnızca sınırda, giriş sırasında yenilenir",
+   "Ticari sürücüler vize kurallarından muaftır"
+  ],
+  "a": "Vize süresinin aşılması **giriş yasağı ve ceza** getirebilir; sefer buna göre planlanır."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Kış aylarında yurt dışına sefere çıkan sürücü için hangisi doğrudur?",
+  "c": [
+   "Gidilecek ülkelerin kış lastiği ve zincir kuralları öğrenilip uyulmalıdır",
+   "Kış kuralları yalnızca Türkiye'de uygulanır",
+   "Zincir yalnızca otomobiller için zorunludur",
+   "Kış lastiği yalnızca yolcu otobüsleri için gereklidir"
+  ],
+  "a": "Birçok ülkede **kış lastiği ya da zincir** zorunluluğu vardır; kurallar ülkeden ülkeye değişir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Yurt dışında trafik cezası yazılan sürücü için hangisi doğrudur?",
+  "c": [
+   "Ceza o ülkenin kurallarına göre uygulanır ve ödenmesi gerekir",
+   "Türk ehliyeti olduğu için ceza uygulanamaz",
+   "Ceza Türkiye'de iptal edilir",
+   "Ceza yalnızca firmaya yazılır, sürücüyü ilgilendirmez"
+  ],
+  "a": "Yabancı ülkede o ülkenin **kuralları ve cezaları** geçerlidir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Feribotla geçiş yapan tır sürücüsü için hangisi doğrudur?",
+  "c": [
+   "Aracını güvenli şekilde park edip görevlilerin talimatlarına uymalıdır",
+   "Yolculuk boyunca motoru çalışır bırakmalıdır",
+   "Araçta kalıp park freni çekmemelidir",
+   "Aracı kilitlememelidir"
+  ],
+  "a": "Feribotta araç **park freniyle sabitlenir** ve görevlilerin talimatlarına uyulur."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Yabancı ülkede yakıt alırken sürücünün dikkat etmesi gereken hangisidir?",
+  "c": [
+   "Doğru yakıt türünü ve ödeme sistemini kontrol etmek",
+   "Her zaman en pahalı yakıtı almak",
+   "Yakıt fişini almamak",
+   "Depoyu taşana kadar doldurmak"
+  ],
+  "a": "Yabancı istasyonlarda **yakıt türü** (dizel) ve ödeme yöntemi dikkatle kontrol edilir."
+ },
+ {
+  "k": "ulu-yabanci",
+  "s": "Yurt dışında tehlike anında aranacak Avrupa genel acil numarası hangisidir?",
+  "c": [
+   "112",
+   "911",
+   "155",
+   "999"
+  ],
+  "a": "Avrupa'da genel acil numara **112**'dir."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası yolcu seferinde sınır kapısına gelmeden önce sürücü yolcularla ilgili neyi kontrol etmelidir?",
+  "c": [
+   "Yolcuların pasaport ve vize gibi belgelerinin tam olduğunu",
+   "Yolcuların yaşlarını ve mesleklerini",
+   "Yolcuların bilet ücretini ödeyip ödemediğini",
+   "Yolcuların yemek ve koltuk tercihlerini"
+  ],
+  "a": "Sınırda sorun yaşamamak için yolcuların **pasaport ve vizeleri** önceden kontrol edilir."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası yolcu seferinde yolcu listesi neden eksiksiz olmalıdır?",
+  "c": [
+   "Sınır ve gümrük işlemleri ile acil durumlar için",
+   "Bilet ücretlerinin hesaplanması için",
+   "Yolcuların koltuk tercihleri için",
+   "Yalnızca firma arşivi için"
+  ],
+  "a": "Yolcu listesi **sınır işlemlerinde ve acil durumda** kullanılır."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Sahibi belirlenemeyen bir bagaj araçta bulunursa sürücü ne yapmalıdır?",
+  "c": [
+   "Bagajı araca almamalı ya da sahibini bulmalı, gerekirse yetkililere bildirmelidir",
+   "Bagajı açıp içindekileri yolculara göstermelidir",
+   "Bagajı sınır kapısında bırakıp devam etmelidir",
+   "Bagajı kendi kabinine alıp saklamalıdır"
+  ],
+  "a": "Sahipsiz bagaj **güvenlik riskidir**; sahibi bulunur ya da yetkililere bildirilir."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası uzun yolcu seferinde süre kurallarına uymak için sıklıkla hangi yöntem kullanılır?",
+  "c": [
+   "Çift sürücü ile çalışma",
+   "Molaları atlama",
+   "Takografı kapatma",
+   "Hızı artırma"
+  ],
+  "a": "Uzun seferlerde **çift sürücü** ile çalışılarak süre kurallarına uyulur."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası yolcu seferi öncesinde planlanması gerekenler hangileridir?",
+  "c": [
+   "Güzergâh, mola yerleri ve sınır geçiş saatleri",
+   "Yalnızca bilet satışı ve fiyatlandırma",
+   "Yalnızca yakıt alınacak istasyonlar",
+   "Yalnızca varış saati"
+  ],
+  "a": "**Güzergâh, molalar ve sınır geçişleri** önceden planlanır."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Sınırda pasaport kontrolünde vizesi olmadığı anlaşılan yolcu için ne olur?",
+  "c": [
+   "Sınırdan geçişine izin verilmeyebilir ve sefer gecikebilir",
+   "Sürücü yolcunun yerine imza atarak geçişi sağlar",
+   "Vize sınırda başvuru yapılınca kesin olarak verilir",
+   "Yolcu listede olduğu için sorun olmaz"
+  ],
+  "a": "Vizesi olmayan yolcu **geri çevrilebilir**; bu yüzden belgeler önceden kontrol edilir."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Yolcuların gümrükte bagaj kontrolü için ne yapması gerekebilir?",
+  "c": [
+   "Bagajlarını açıp gümrük memurlarına göstermek",
+   "Bagajlarını araçta saklamak",
+   "Bagajlarını sürücüye emanet etmek",
+   "Bagajlarını sınırda bırakmak"
+  ],
+  "a": "Gümrükte bagajlar **kontrol için açılabilir**; yolcular buna hazır olmalıdır."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Bir yolcunun sürücüden, kendi adına bir paketi sınırdan geçirmesini istemesi durumunda sürücü ne yapmalıdır?",
+  "c": [
+   "Kabul etmemelidir",
+   "Paketi kendi bagajına koymalıdır",
+   "Ücret karşılığında kabul etmelidir",
+   "Paketi koltuk altına saklamalıdır"
+  ],
+  "a": "Başkasının paketini taşımak **kaçakçılık riskidir**; kabul edilmez."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası seferde yolcuların sınır kapısında araçtan inmesi gerektiğinde sürücünün görevi nedir?",
+  "c": [
+   "Yolculara talimatları açıkça anlatıp düzenli inip binmelerini sağlamak",
+   "Yolcuları araçta kilitleyip kendisi işlem yaptırmak",
+   "Yolcuları sınırda bırakıp karşı tarafta beklemek",
+   "Yolculara talimat vermeden kendi hâllerine bırakmak"
+  ],
+  "a": "Sürücü yolculara **sınır talimatlarını** anlatır ve düzeni sağlar."
+ },
+ {
+  "k": "ulu-yolcu",
+  "s": "Uluslararası yolcu taşımacılığında sefer sırasında yolcuların sigara içme isteğine karşı tutum hangisidir?",
+  "c": [
+   "Araç içinde izin verilmez, uygun molalarda dışarıda içilebilir",
+   "Araçta pencere açılarak içilmesi serbesttir",
+   "Gece seferlerinde araç içinde serbesttir",
+   "Sürücü izin verirse araç içinde serbesttir"
+  ],
+  "a": "Yolcu araçlarında **sigara yasaktır**; molalarda araç dışında içilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Uzun süreli sınır beklemelerinde sürücü ve araç güvenliği için hangisi doğrudur?",
+  "c": [
+   "Araç kilitli tutulmalı, kapılar ve mühürler düzenli kontrol edilmelidir",
+   "Araç açık bırakılıp sürücü dinlenmeye gitmelidir",
+   "Kontrol kolaylığı için branda açık bırakılmalıdır",
+   "Anahtar kontakta bırakılmalıdır"
+  ],
+  "a": "Sınır beklemelerinde de **araç kilitli** tutulur, **mühürler** kontrol edilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Sınır kapısında yasaklı ya da şüpheli bir eşya bulunduğunda sürücünün tutumu nasıl olmalıdır?",
+  "c": [
+   "Sakin kalıp yetkililerle işbirliği yapmalıdır",
+   "Kaçmaya çalışmalıdır",
+   "Eşyayı yok etmeye çalışmalıdır",
+   "Yetkililere rüşvet teklif etmelidir"
+  ],
+  "a": "Sürücü **yetkililerle işbirliği** yapar; kaçma ve rüşvet çok ağır suçlardır."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Gümrük yetkilisine rüşvet teklif etmek hakkında hangisi doğrudur?",
+  "c": [
+   "Ağır bir suçtur",
+   "İşlemleri hızlandırmak için normaldir",
+   "Yalnızca küçük miktarda serbesttir",
+   "Firmanın izniyle serbesttir"
+  ],
+  "a": "Rüşvet **ağır bir suçtur**; ceza ve uluslararası yasaklarla sonuçlanabilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Sınır öncesinde sürücünün kendi kabininde kontrol etmesi gereken hangisidir?",
+  "c": [
+   "Kabinde kendisine ait olmayan eşya bulunmadığını",
+   "Radyo istasyonlarının ülkeye göre ayarlanmasını",
+   "Kabin ışıklarının renginin yönetmeliğe uygunluğunu",
+   "Koltuk kılıflarının temizliğini"
+  ],
+  "a": "Kabinde **başkasına ait ya da bilinmeyen** eşya bulunmamalıdır."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Sınır kapısında kuyrukta beklerken sürücünün takografı için hangisi doğrudur?",
+  "c": [
+   "Takograf kart takılı olarak çalışmaya devam eder, etkinlik doğru seçilir",
+   "Takograf kartı çıkarılıp beklemenin sonunda takılır",
+   "Takograf kapatılır, bekleme kaydedilmez",
+   "Bekleme sürüş olarak kaydedilir"
+  ],
+  "a": "Sınırda beklerken kart takılı kalır ve **doğru etkinlik** seçilir."
+ },
+ {
+  "k": "ulu-sinir",
+  "s": "Uluslararası taşımada dijital takografa günün başında ve sonunda girilmesi gereken bilgi hangisidir?",
+  "c": [
+   "Bulunulan ülke",
+   "Yükün ağırlığı",
+   "Aracın rengi",
+   "Alıcının adı"
+  ],
+  "a": "Dijital takografa günün başında ve sonunda **bulunulan ülke** bilgisi girilir."
+ }
+]

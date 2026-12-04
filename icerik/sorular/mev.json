@@ -1,0 +1,398 @@
+[
+ {
+  "k": "mev-src",
+  "s": "Yurt içinde ticari amaçla eşya taşıyan kamyon sürücüsünün alması gereken mesleki yeterlilik belgesi hangisidir?",
+  "c": [
+   "SRC 4",
+   "SRC 1",
+   "SRC 2",
+   "SRC 5"
+  ],
+  "a": "Yurt içi eşya/kargo taşımacılığı için **SRC 4** gerekir. SRC 1 ve 2 yolcu, SRC 5 tehlikeli madde içindir."
+ },
+ {
+  "k": "mev-src",
+  "s": "Uluslararası yolcu taşımacılığı yapacak otobüs sürücüsü hangi belgeyi almalıdır?",
+  "c": [
+   "SRC 1",
+   "SRC 2",
+   "SRC 3",
+   "SRC 4"
+  ],
+  "a": "**SRC 1** uluslararası yolcu taşımacılığı belgesidir."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC 3 belgesine sahip bir sürücü aşağıdaki taşımalardan hangisini yapabilir?",
+  "c": [
+   "Yurt içi eşya taşımacılığı",
+   "Yurt içi yolcu taşımacılığı",
+   "Uluslararası yolcu taşımacılığı",
+   "Tehlikeli madde taşımacılığı"
+  ],
+  "a": "Uluslararası belge aynı türün yurt içini de kapsar: **SRC 3, SRC 4'ü kapsar.** Yolcu taşımacılığını ve ADR'yi kapsamaz."
+ },
+ {
+  "k": "mev-src",
+  "s": "Tehlikeli madde taşıyacak sürücü için aşağıdakilerden hangisi doğrudur?",
+  "c": [
+   "Ayrıca tehlikeli madde (ADR / SRC 5) eğitimi ve belgesi gerekir",
+   "SRC 4 belgesi olan sürücü ek belge olmadan taşıyabilir",
+   "SRC 3 belgesi olan sürücü ek belge olmadan taşıyabilir",
+   "Aracın uygun olması yeterlidir, sürücüye ek belge gerekmez"
+  ],
+  "a": "Tehlikeli madde taşımacılığı **ayrı bir eğitim ve belge (SRC 5 / ADR)** gerektirir."
+ },
+ {
+  "k": "mev-src",
+  "s": "Sürücü belgesi (ehliyet) ile SRC belgesi arasındaki fark nedir?",
+  "c": [
+   "Ehliyet aracı kullanma izni, SRC ticari taşımacılık yeterliliğidir",
+   "SRC belgesi, ticari araçlarda ehliyetin yerine geçer",
+   "Ehliyet ticari, SRC ise hususi araç kullanımı içindir",
+   "İkisi aynı yeterliliği gösterir, biri yeterlidir"
+  ],
+  "a": "Ehliyet aracı **kullanma** iznidir; SRC, aracı **ticari** amaçla kullanmak için mesleki yeterliliği gösterir. Ehliyetin yerine geçmez."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Yolcu taşımacılığında araçta bulundurulması gereken belge aşağıdakilerden hangisidir?",
+  "c": [
+   "Yolcu listesi",
+   "CMR belgesi",
+   "ATA karnesi",
+   "Takograf diski yedeği"
+  ],
+  "a": "Yolcu taşımacılığında **yolcu listesi** bulundurulur. CMR ve ATA karnesi eşya taşımacılığına ilişkindir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Aracın izin verilen azami yüklü ağırlığın üzerinde yüklenmesi aşağıdakilerden hangisine yol açar?",
+  "c": [
+   "Fren mesafesinin uzamasına",
+   "Yakıt tüketiminin azalmasına",
+   "Lastik ömrünün uzamasına",
+   "Yol tutuşunun artmasına"
+  ],
+  "a": "Aşırı yük **fren mesafesini uzatır**, lastik ve aksları yıpratır, devrilme riskini artırır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Eşya taşıyan sürücü yola çıkmadan önce taşıma evrakıyla ilgili ne yapmalıdır?",
+  "c": [
+   "Yükün evrakta yazanla uyumlu olduğunu kontrol etmelidir",
+   "Evrakı yalnızca sınır kapısında göndericiden istemelidir",
+   "Evrakı göndericide bırakıp yalnızca yükü almalıdır",
+   "Evrak kontrolünü varışta alıcıya bırakmalıdır"
+  ],
+  "a": "Sürücü, taşıdığı yükün **evraktakiyle uyumlu** olduğunu kontrol etmeli ve evrakı araçta bulundurmalıdır."
+ },
+ {
+  "k": "mev-src",
+  "s": "Yurt içinde şehirlerarası otobüs ile yolcu taşıyacak sürücünün alması gereken belge hangisidir?",
+  "c": [
+   "SRC 2",
+   "SRC 4",
+   "SRC 3",
+   "SRC 5"
+  ],
+  "a": "Yurt içi yolcu taşımacılığı için **SRC 2** gerekir."
+ },
+ {
+  "k": "mev-src",
+  "s": "Yurt dışına yük götürecek tır sürücüsünün alması gereken belge hangisidir?",
+  "c": [
+   "SRC 3",
+   "SRC 1",
+   "SRC 2",
+   "SRC 4"
+  ],
+  "a": "Uluslararası eşya/kargo taşımacılığı için **SRC 3** gerekir."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC 1 belgesine sahip bir sürücü aşağıdakilerden hangisini de yapabilir?",
+  "c": [
+   "Yurt içi yolcu taşımacılığı",
+   "Yurt içi eşya taşımacılığı",
+   "Uluslararası eşya taşımacılığı",
+   "Tehlikeli madde taşımacılığı"
+  ],
+  "a": "**SRC 1, SRC 2'yi kapsar**: uluslararası yolcu belgesi olan, yurt içinde de yolcu taşıyabilir. Eşya taşımacılığını kapsamaz."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC 4 belgesi olan bir sürücü için aşağıdakilerden hangisi doğrudur?",
+  "c": [
+   "Yalnızca yurt içinde eşya taşıyabilir",
+   "Uluslararası eşya taşıyabilir",
+   "Yurt içinde yolcu taşıyabilir",
+   "Tehlikeli madde taşıyabilir"
+  ],
+  "a": "SRC 4 yalnızca **yurt içi eşya** taşımacılığını kapsar."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC belgesi almak için girilen sınavı hangi kurum yapar?",
+  "c": [
+   "Millî Eğitim Bakanlığı",
+   "Emniyet Genel Müdürlüğü",
+   "Gümrük ve Ticaret Bakanlığı",
+   "Türkiye İstatistik Kurumu"
+  ],
+  "a": "SRC sınavları **Millî Eğitim Bakanlığı** tarafından yapılır."
+ },
+ {
+  "k": "mev-src",
+  "s": "Aşağıdakilerden hangisi SRC belgesinin amacını en iyi açıklar?",
+  "c": [
+   "Ticari taşımacılık yapan sürücünün mesleki yeterliliğini belgelemek",
+   "Ticari aracın teknik muayeneden geçtiğini belgelemek",
+   "Sürücünün sağlık raporu olduğunu belgelemek",
+   "Taşımacı firmanın yetki belgesi olduğunu belgelemek"
+  ],
+  "a": "SRC, ticari taşımacılık yapan sürücünün **mesleki yeterliliğini** gösterir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Aşağıdakilerden hangisi ticari aracın sürücüsünün araçta bulundurması gereken belgelerden biri DEĞİLDİR?",
+  "c": [
+   "Aracın satış faturası",
+   "Sürücü belgesi",
+   "SRC belgesi",
+   "Zorunlu trafik sigortası poliçesi"
+  ],
+  "a": "Sürücü belgesi, SRC ve trafik sigortası bulundurulur; aracın **satış faturası** taşınması gereken belgelerden değildir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Aşırı yüklemenin sonuçlarından biri aşağıdakilerden hangisi DEĞİLDİR?",
+  "c": [
+   "Yakıt tüketiminin azalması",
+   "Lastiklerin daha hızlı yıpranması",
+   "Yolun bozulması",
+   "Devrilme riskinin artması"
+  ],
+  "a": "Aşırı yük yakıt tüketimini **artırır**; lastik, aks ve yolu yıpratır, devrilme riskini yükseltir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Bir aracın taşıyabileceği en fazla yük miktarı hangi belgede yazar?",
+  "c": [
+   "Araç ruhsatında",
+   "Sürücü belgesinde",
+   "SRC belgesinde",
+   "Takograf kartında"
+  ],
+  "a": "Aracın **azami yüklü ağırlığı** ruhsatta yazılıdır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Yolcu taşıyan araçta bulundurulan yolcu listesinin amacı nedir?",
+  "c": [
+   "Araçta kimlerin bulunduğunu göstermek; kaza ve denetimde kullanmak",
+   "Yolcuların ödediği bilet ücretlerini kayıt altına almak",
+   "Yolcuların koltuk ve bagaj tercihlerini kaydetmek",
+   "Sürücünün çalışma ve dinlenme sürelerini kaydetmek"
+  ],
+  "a": "Yolcu listesi, araçta **kimlerin bulunduğunu** gösterir; kazada ve denetimde önemlidir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Yolcu taşımacılığında yolcuların koltuk başına güvence altına alındığı zorunlu sigorta hangisidir?",
+  "c": [
+   "Koltuk ferdi kaza sigortası",
+   "Kasko sigortası",
+   "Hayat sigortası",
+   "Sağlık sigortası"
+  ],
+  "a": "Yolcu taşımacılığında **zorunlu koltuk ferdi kaza sigortası** yolcuları güvence altına alır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Kaza sonrası üçüncü kişilere verilen zararları karşılayan zorunlu sigorta hangisidir?",
+  "c": [
+   "Zorunlu trafik (mali sorumluluk) sigortası",
+   "Kasko sigortası",
+   "Koltuk ferdi kaza sigortası",
+   "Sağlık sigortası"
+  ],
+  "a": "Üçüncü kişilere verilen zararlar **zorunlu trafik (mali sorumluluk) sigortası** ile karşılanır. Kasko isteğe bağlıdır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 80 km/sa hızla giden bir aracın öndeki araçla arasında bırakması gereken en az mesafe ne kadardır?",
+  "c": [
+   "40 metre",
+   "20 metre",
+   "80 metre",
+   "10 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre** olmalıdır: 80 km/sa → **40 m**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Takip mesafesi aşağıdaki durumlardan hangisinde ARTIRILMALIDIR?",
+  "c": [
+   "Islak ve kaygan yolda",
+   "Kuru ve düz yolda",
+   "Gündüz ve açık havada",
+   "Boş yolda"
+  ],
+  "a": "**Islak, buzlu, sisli** havalarda ve ağır yükte fren mesafesi uzadığından takip mesafesi artırılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Sisli havada araç kullanırken hangisi YANLIŞTIR?",
+  "c": [
+   "Uzun far kullanmak",
+   "Hızı düşürmek",
+   "Sis farını yakmak",
+   "Takip mesafesini artırmak"
+  ],
+  "a": "Sisli havada **uzun far** sisten geri yansıyarak görüşü azaltır; kısa far ve sis farı kullanılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Yoldaki su birikintisinde lastiklerin yolla temasını kaybetmesine ne ad verilir?",
+  "c": [
+   "Suda kızaklama (aquaplaning)",
+   "Patinaj",
+   "Fren yorulması",
+   "Makaslama"
+  ],
+  "a": "Lastiğin su tabakası üzerinde kaymasına **suda kızaklama (aquaplaning)** denir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Suda kızaklama başladığında sürücü ne yapmalıdır?",
+  "c": [
+   "Gazı yavaşça bırakıp direksiyonu düz tutmalı",
+   "Frene sert basıp aracı hemen durdurmalı",
+   "Direksiyonu çevirip yol kenarına yönelmeli",
+   "Vites küçültüp gaza basarak çekiş sağlamalı"
+  ],
+  "a": "**Gaz yavaşça bırakılır**, direksiyon düz tutulur; ani fren ve ani direksiyon kontrol kaybına yol açar."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Yan rüzgârdan en çok etkilenen araç hangisidir?",
+  "c": [
+   "Boş, tenteli kamyon",
+   "Yüklü, alçak kasalı kamyon",
+   "Yüklü tanker",
+   "Binek otomobil"
+  ],
+  "a": "Geniş yan yüzeyli ve **hafif (boş)** araçlar yan rüzgârdan en çok etkilenir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Köprü ya da alt geçide yaklaşan yüksek araç sürücüsü öncelikle neye dikkat etmelidir?",
+  "c": [
+   "Yükseklik sınırı levhasına",
+   "Hız kamerasına",
+   "Yol kenarındaki reklam panolarına",
+   "Yolun rengine"
+  ],
+  "a": "Aracın yüklü yüksekliği bilinmeli ve **yükseklik sınırı** levhasına uyulmalıdır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Geçiş üstünlüğü olan bir ambulans arkadan geldiğinde sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli şekilde sağa yanaşarak yol vermelidir",
+   "Hızlanarak önünden gitmelidir",
+   "Olduğu yerde ani fren yapmalıdır",
+   "Ambulansın arkasına geçip onu takip etmelidir"
+  ],
+  "a": "Geçiş üstünlüğü olan araçlara **güvenli biçimde yol verilir**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Toplu taşıma aracında sigara içilmesiyle ilgili hangisi doğrudur?",
+  "c": [
+   "Sürücü dâhil herkes için yasaktır",
+   "Yalnızca yolcular için yasaktır",
+   "Gece serbesttir",
+   "Pencere açıksa serbesttir"
+  ],
+  "a": "Toplu taşıma araçlarında sigara içmek **sürücü dâhil herkes için yasaktır**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtın fren mesafesi aynı hızdaki otomobile göre nasıldır?",
+  "c": [
+   "Daha uzundur",
+   "Daha kısadır",
+   "Aynıdır",
+   "Yükten etkilenmez"
+  ],
+  "a": "Ağır taşıtın kütlesi büyük olduğundan fren mesafesi **daha uzundur**; yük arttıkça daha da uzar."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Gece karşıdan araç geldiğinde sürücü ne yapmalıdır?",
+  "c": [
+   "Uzun farı kısa fara çevirmelidir",
+   "Uzun farı yakmaya devam etmelidir",
+   "Farları tamamen kapatmalıdır",
+   "Selektör yapmalıdır"
+  ],
+  "a": "Karşıdan gelen sürücünün gözünü almamak için **kısa fara** geçilir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Yolcuyla tartışma çıktığında sürücünün doğru davranışı hangisidir?",
+  "c": [
+   "Sakin kalıp dinlemek, çözülemiyorsa yetkiliye iletmek",
+   "Kuralları hatırlatıp yolcuyu ilk durakta indirmek",
+   "Yolculuk bitene kadar yolcuyla hiç konuşmamak",
+   "Diğer yolcuların önünde yolcuyu uyarmak"
+  ],
+  "a": "Sürücü **sakin kalır**, şikâyeti dinler; çözemediği sorunu firmaya/yetkiliye iletir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Teslim sırasında yükte hasar fark edildiğinde ne yapılmalıdır?",
+  "c": [
+   "Durum tutanakla belgelenmelidir",
+   "Hiçbir şey söylenmeden teslim edilmelidir",
+   "Hasarlı kısım gizlenmelidir",
+   "Yük geri götürülüp atılmalıdır"
+  ],
+  "a": "Hasar ya da eksik, ileride sorun çıkmaması için **tutanakla** belgelenir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Trafikte başka bir sürücü kışkırtıcı davrandığında doğru tutum hangisidir?",
+  "c": [
+   "Karşılık vermeden güvenli sürüşe devam etmek",
+   "Selektörle uyararak hatasını göstermek",
+   "Yanına yaklaşıp sözlü olarak uyarmak",
+   "Önüne geçip yavaşlayarak ders vermek"
+  ],
+  "a": "**Öfke kontrolü** profesyonel sürücünün temel özelliğidir; kışkırtmalara karşılık verilmez."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Yolculuk sırasında araç arızalanıp gecikme olacaksa sürücü ne yapmalıdır?",
+  "c": [
+   "Durumu hemen firmaya bildirmelidir",
+   "Kimseye haber vermemelidir",
+   "Yolcuları yolda bırakıp gitmelidir",
+   "Arızayı gizleyip devam etmelidir"
+  ],
+  "a": "Kaza, arıza ve gecikmeler **hemen firmaya bildirilir**; gerekli önlem birlikte alınır."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Profesyonel sürücü için aşağıdakilerden hangisi firmanın imajına olumlu katkı sağlar?",
+  "c": [
+   "Temiz, düzgün giyimli ve saygılı olmak",
+   "Teslimatları hızlandırmak için kuralları esnetmek",
+   "Müşteriye firmanın sorunlarını anlatmak",
+   "Teslim saatini kendi programına göre değiştirmek"
+  ],
+  "a": "Sürücü firmanın yüzüdür; **temizlik, saygı ve dakiklik** firmanın imajını güçlendirir."
+ }
+]

@@ -1,0 +1,61 @@
+{"id": "sur", "ad": "Çalışma Süreleri ve Takograf", "bolum": "ortak", "konular": [
+ {"id": "sur-surus", "ad": "Sürüş ve Mola Süreleri",
+  "hap": [
+   {"b": "Kesintisiz sürüş", "m": "• En fazla **4,5 saat** aralıksız araç kullanılır.\n• Sonra en az **45 dakika** mola verilir.\n• Mola bölünebilir: önce **en az 15 dk**, sonra **en az 30 dk** (sıra bu olmalı)."},
+   {"b": "Günlük ve haftalık sürüş", "m": "• Günlük sürüş: en fazla **9 saat**; haftada **2 kez 10 saate** çıkabilir.\n• Haftalık sürüş: en fazla **56 saat**.\n• Art arda iki haftada toplam: en fazla **90 saat**."}
+  ],
+  "kart": [
+   {"o": "Aralıksız en fazla kaç saat sürülür?", "a": "**4,5 saat**"},
+   {"o": "4,5 saatten sonra mola?", "a": "En az **45 dakika** (15 + 30 olarak bölünebilir)"},
+   {"o": "Günlük sürüş sınırı?", "a": "**9 saat** (haftada 2 kez 10 saat)"},
+   {"o": "Haftalık sürüş sınırı?", "a": "**56 saat**"},
+   {"o": "İki haftalık toplam sınır?", "a": "**90 saat**"}
+  ]},
+ {"id": "sur-dinlenme", "ad": "Dinlenme Süreleri",
+  "hap": [
+   {"b": "Günlük dinlenme", "m": "• Normal günlük dinlenme: en az **11 saat**.\n• İki haftalık dinlenme arasında en fazla **3 kez 9 saate** indirilebilir.\n• Bölünmüş dinlenme: önce **en az 3 saat**, sonra **en az 9 saat** (toplam 12)."},
+   {"b": "Haftalık dinlenme", "m": "• Normal haftalık dinlenme: en az **45 saat**.\n• İndirilmiş haftalık dinlenme: en az **24 saat**; eksik kalan süre sonradan telafi edilir."}
+  ],
+  "kart": [
+   {"o": "Normal günlük dinlenme?", "a": "En az **11 saat**"},
+   {"o": "İndirilmiş günlük dinlenme?", "a": "En az **9 saat** (iki haftalık dinlenme arasında en fazla 3 kez)"},
+   {"o": "Normal haftalık dinlenme?", "a": "En az **45 saat**"}
+  ]},
+ {"id": "sur-takograf", "ad": "Takograf",
+  "hap": [
+   {"b": "Takograf ne işe yarar?", "m": "• Aracın **hızını, gittiği yolu** ve sürücünün **sürüş, diğer iş, hazır bulunma ve dinlenme** sürelerini kaydeder.\n• **Analog** takografta kayıt **diske (kayıt kâğıdı)**, **dijital** takografta **sürücü kartına** ve cihaz belleğine yapılır."},
+   {"b": "Sürücü kartı", "m": "• Dijital takograf sürücü kartı **kişiye özeldir**; başkasına verilemez, başkasının kartı kullanılamaz.\n• Kart kaybolur, çalınır ya da bozulursa durum yetkili makama bildirilir.\n• Takografa müdahale etmek ve kayıtları değiştirmek **ağır ceza** gerektirir."}
+  ],
+  "kart": [
+   {"o": "Dijital takografta kayıtlar nereye yapılır?", "a": "**Sürücü kartına** ve cihaz belleğine"},
+   {"o": "Analog takografta kayıt aracı?", "a": "**Takograf diski (kayıt kâğıdı)**"},
+   {"o": "Sürücü kartı başkasına verilebilir mi?", "a": "**Hayır** — kişiye özeldir"},
+   {"o": "Takografta direksiyon simidi simgesi?", "a": "**Sürüş**"},
+   {"o": "Takografta yatak simgesi?", "a": "**Dinlenme / mola**"},
+   {"o": "Çapraz çekiç simgesi?", "a": "**Diğer iş** (yükleme, bakım, evrak)"},
+   {"o": "Çapraz çizgili kare simgesi?", "a": "**Hazır bulunma** (bekleme)"},
+   {"o": "Sürücü kartının rengi?", "a": "**Beyaz** (işletme sarı, denetim mavi, atölye kırmızı)"}
+  ]},
+ {"id": "sur-ozel", "ad": "Kart Türleri ve Özel Durumlar",
+  "hap": [
+   {"b": "Takograf kartları", "m": "• **Sürücü kartı** (beyaz): sürücünün kayıtları; geçerlilik **5 yıl**.\n• **İşletme/şirket kartı** (sarı): firmanın verileri indirmesi için.\n• **Denetim kartı** (mavi): polis ve denetim görevlileri.\n• **Atölye kartı** (kırmızı): yetkili servisin kalibrasyonu."},
+   {"b": "Etkinlik türleri", "m": "• 🚚 **Sürüş** (direksiyon simidi)\n• ⚒ **Diğer iş**: yükleme-boşaltma, bakım, evrak işleri (çapraz çekiç)\n• ▨ **Hazır bulunma**: işe çağrılmayı beklemek, sınırda beklemek (çizgili kare)\n• 🛏 **Dinlenme/mola** (yatak)"},
+   {"b": "Çift sürücü ve haftalık düzen", "m": "• **Çift sürücülü** (ekip) çalışmada her sürücü, **30 saat** içinde en az **9 saat** günlük dinlenme yapmalıdır.\n• Haftalık dinlenme, önceki haftalık dinlenmenin bitiminden itibaren en geç **6 adet 24 saatlik** dönem sonunda başlamalıdır.\n• Takograf arızalanırsa sürücü, sürelerini **elle kayıt altına alır** ve cihaz en kısa sürede onarılır."}
+  ],
+  "kart": [
+   {"o": "Sürücü kartının geçerlilik süresi?", "a": "**5 yıl**"},
+   {"o": "Denetim kartı kimde olur?", "a": "**Denetim görevlilerinde** (mavi kart)"},
+   {"o": "Çift sürücüde günlük dinlenme kuralı?", "a": "**30 saat içinde en az 9 saat**"},
+   {"o": "Yükleme-boşaltma hangi etkinliktir?", "a": "**Diğer iş**"}
+  ]},
+ {"id": "sur-plan", "ad": "Sefer Planlama ve Sorumluluk",
+  "hap": [
+   {"b": "Planlama", "m": "• Sefer; **mesafe, trafik, hava, sınır bekleme** ve yükleme süreleri hesaba katılarak, mola ve dinlenme yerleri önceden belirlenerek planlanır.\n• Gecikme olursa çözüm **süre kurallarını çiğnemek değil**, firmayı bilgilendirip planı değiştirmektir.\n• Planlanan mola yeri doluysa güvenli başka bir yer önceden düşünülür."},
+   {"b": "Kimin sorumluluğu?", "m": "• Süre kurallarına uymaktan **sürücü** sorumludur; **firma** da sürücüyü kuralları çiğnemeye zorlayamaz ve uyumu sağlamakla yükümlüdür.\n• Sürüş süresini aşmayı teşvik eden ödeme ya da baskı güvenliği tehlikeye atar.\n• Takograf kayıtları firma tarafından **düzenli indirilir** ve saklanır; denetimde istenebilir."}
+  ],
+  "kart": [
+   {"o": "Gecikmede doğru çözüm?", "a": "**Firmayı bilgilendirip planı değiştirmek**"},
+   {"o": "Firma sürücüyü süre aşımına zorlayabilir mi?", "a": "**Hayır**"},
+   {"o": "Takograf verilerini kim indirir?", "a": "**Firma** (işletme kartıyla)"}
+  ]}
+]}

@@ -1,0 +1,354 @@
+[
+ {
+  "k": "ilk-kaza",
+  "s": "Kaza yerine ulaşan sürücünün ilk yapması gereken nedir?",
+  "c": [
+   "Kendi ve olay yerinin güvenliğini sağlamak",
+   "Yaralıları hemen araçtan çıkarmak",
+   "Yaralılara su içirmek",
+   "Kazaya karışan araçları yol kenarına çekmek"
+  ],
+  "a": "İlk adım **güvenliktir**: dörtlüler, reflektör, motorun durdurulması. Sonra 112 aranır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Yetişkin bir kazazedede kalp masajı uygulanırken bası ve soluk oranı nasıl olmalıdır?",
+  "c": [
+   "30 bası, 2 soluk",
+   "15 bası, 2 soluk",
+   "5 bası, 1 soluk",
+   "10 bası, 1 soluk"
+  ],
+  "a": "Yetişkinde **30 göğüs basısına 2 suni solunum** yapılır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Yetişkinde kalp masajında dakikadaki bası sayısı kaç olmalıdır?",
+  "c": [
+   "100–120",
+   "40–60",
+   "60–80",
+   "150–180"
+  ],
+  "a": "Dakikada **100–120** bası, yaklaşık 5 cm derinlikte yapılır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Araç içinde sıkışan ve hayati tehlikesi olan (ör. yangın) yaralıyı çıkarmak için hangi yöntem kullanılır?",
+  "c": [
+   "Rautek manevrası",
+   "Heimlich manevrası",
+   "Koma pozisyonu",
+   "Turnike"
+  ],
+  "a": "Araç içinden çıkarmada **Rautek manevrası** kullanılır. Heimlich, soluk yolu tıkanmasında uygulanır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Yanık yarası için doğru uygulama hangisidir?",
+  "c": [
+   "10–20 dakika temiz, ılık-soğuk suyla soğutmak",
+   "Yanık bölgesine hemen buz kalıbı koymak",
+   "Yanık bölgesine yağ ya da krem sürmek",
+   "Su toplamış kabarcıkları temiz iğneyle patlatmak"
+  ],
+  "a": "Yanık **10–20 dakika suyla soğutulur**; yağ, macun sürülmez, kabarcıklar patlatılmaz."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Yorgun sürücüde birkaç saniye süren istemsiz uyuklamaya ne ad verilir?",
+  "c": [
+   "Mikro uyku",
+   "Bayılma",
+   "Şok",
+   "Hipotermi"
+  ],
+  "a": "Birkaç saniyelik uyuklamaya **mikro uyku** denir; o sürede araç onlarca metre kontrolsüz gider."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Yorgunluk belirtisi hisseden sürücü için en doğru davranış hangisidir?",
+  "c": [
+   "Güvenli bir yerde durup dinlenmek",
+   "Kahve içip yola devam etmek",
+   "Camı açıp hızlanmak",
+   "Müziğin sesini açmak"
+  ],
+  "a": "Yorgunluğun tek gerçek çözümü **durup dinlenmek/uyumaktır**."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Uzun yolda sürücünün beslenmesiyle ilgili hangisi doğrudur?",
+  "c": [
+   "Hafif ve düzenli beslenmeli, bol su içmelidir",
+   "Ağır ve yağlı yemekler tercih edilmelidir",
+   "Hiç yemek yememelidir",
+   "Yalnızca enerji içeceği tüketmelidir"
+  ],
+  "a": "Ağır yemek uyku hâli yapar; **hafif, düzenli beslenme** ve bol su önerilir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kaza yerinde reflektör (üçgen) konulmasının amacı nedir?",
+  "c": [
+   "Gelen sürücüleri uyararak ikinci bir kazayı önlemek",
+   "Kaza yerini sigorta eksperi için işaretlemek",
+   "Polise kazanın olduğu şeridi göstermek",
+   "Yaralıların yerini ambulansa bildirmek"
+  ],
+  "a": "Reflektör, yaklaşan sürücüleri **önceden uyararak** ikinci kazayı önler."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "112 aranırken aşağıdakilerden hangisinin bildirilmesi gerekmez?",
+  "c": [
+   "Aracın kaç yaşında olduğu",
+   "Olay yerinin adresi",
+   "Yaralı sayısı",
+   "Yaralıların durumu"
+  ],
+  "a": "112'ye **yer, olayın türü, yaralı sayısı ve durumu** bildirilir; aracın yaşı gereksizdir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Omurga yaralanmasından şüphelenilen kazazede için doğru uygulama hangisidir?",
+  "c": [
+   "Hayati tehlike yoksa hareket ettirilmemelidir",
+   "Rahat nefes alması için hemen oturtulmalıdır",
+   "Kan dolaşımı için ayağa kaldırılıp yürütülmelidir",
+   "Sırtüstü yatırılıp başı geriye bükülmelidir"
+  ],
+  "a": "Omurga yaralanması olabilecek kazazede, hayati tehlike yoksa **hareket ettirilmez**; baş-boyun-gövde ekseni korunur."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Yetişkinde kalp masajında göğüs ne kadar çökertilmelidir?",
+  "c": [
+   "Yaklaşık 5 cm",
+   "1 cm",
+   "10 cm",
+   "15 cm"
+  ],
+  "a": "Yetişkinde göğüs kemiği yaklaşık **5 cm** çökertilir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kalp masajı için eller göğsün neresine konur?",
+  "c": [
+   "Göğüs kemiğinin alt yarısına",
+   "Göğüs kemiğinin en üst ucuna",
+   "Kalbin bulunduğu sol göğüs kafesine",
+   "Mide boşluğunun hemen üstüne"
+  ],
+  "a": "Eller **göğsün ortasına**, göğüs kemiğinin alt yarısına konur."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Dış kanamada ilk uygulanacak yöntem hangisidir?",
+  "c": [
+   "Yaraya doğrudan baskı",
+   "Turnike",
+   "Yaraya pamuk doldurmak",
+   "Yarayı açık bırakmak"
+  ],
+  "a": "Dış kanamada ilk yöntem **doğrudan baskı**dır; turnike son çaredir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Yanık bölgesine aşağıdakilerden hangisi uygulanmalıdır?",
+  "c": [
+   "Temiz su ile soğutma",
+   "Yoğurt",
+   "Diş macunu",
+   "Buz kalıbı doğrudan"
+  ],
+  "a": "Yanık **temiz, ılık-soğuk suyla** soğutulur; yoğurt, macun sürülmez, buz doğrudan konmaz."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Motosiklet kazasında kazazedenin kaskı için hangisi doğrudur?",
+  "c": [
+   "Solunumu engellemiyorsa çıkarılmaz",
+   "Her durumda hemen çekilerek çıkarılır",
+   "Kask kırılarak açılır",
+   "Kazazede kendi çıkarmaya zorlanır"
+  ],
+  "a": "Boyun yaralanması riski nedeniyle kask, **solunum için zorunlu olmadıkça çıkarılmaz**."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Bilinç kontrolü nasıl yapılır?",
+  "c": [
+   "Omuzlarına hafifçe dokunup 'İyi misiniz?' diye seslenerek",
+   "Yüzüne soğuk su serperek tepki verip vermediğine bakarak",
+   "Göz kapağını açıp ışık tutarak göz bebeğine bakarak",
+   "Kollarından tutup oturtarak tepki verip vermediğine bakarak"
+  ],
+  "a": "Bilinç kontrolü **omuzlara hafifçe dokunup seslenerek** yapılır; sarsmak yaralanmayı ağırlaştırabilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Solunum kontrolü ne kadar süre yapılır?",
+  "c": [
+   "10 saniye",
+   "1 dakika",
+   "2 saniye",
+   "5 dakika"
+  ],
+  "a": "Solunum **10 saniye** boyunca bak–dinle–hisset yöntemiyle kontrol edilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Bilinci kapalı ama solunumu olan, travma şüphesi bulunmayan kazazedeye hangi pozisyon verilir?",
+  "c": [
+   "Koma (yan yatış) pozisyonu",
+   "Sırtüstü, baş geriye",
+   "Yarı oturur pozisyon",
+   "Yüzüstü, baş yana"
+  ],
+  "a": "**Koma pozisyonu** soluk yolunu açık tutar ve kusmukla boğulmayı önler."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Turnike hangi durumda uygulanır?",
+  "c": [
+   "Kopmalarda ya da baskıyla durmayan uzuv kanamasında",
+   "Her türlü dış kanamada ilk yöntem olarak",
+   "Burun ve kulak kanamalarında hemen",
+   "Baş ve gövde yaralanmalarında"
+  ],
+  "a": "Turnike **son çare**dir: kopmalarda ya da doğrudan baskıyla durdurulamayan uzuv kanamalarında."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Burun kanamasında baş nasıl tutulmalıdır?",
+  "c": [
+   "Hafif öne eğik",
+   "Geriye yatık",
+   "Yan yatırılmış",
+   "Aşağı sarkık"
+  ],
+  "a": "Baş **hafif öne** eğilir ve burun kanatlarına bastırılır; geriye yatırmak kanın yutulmasına yol açar."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Kırık şüphesi olan bölgeye ilk yardımda ne yapılır?",
+  "c": [
+   "Hareket ettirilmeden tespit edilir",
+   "Yerine oturtulmaya çalışılır",
+   "Masaj yapılır",
+   "Sıcak su dökülür"
+  ],
+  "a": "Kırık bölge **hareket ettirilmeden** sabitlenir (tespit edilir); yerine oturtulmaya çalışılmaz."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Aşağıdakilerden hangisi şok belirtisidir?",
+  "c": [
+   "Soluk, soğuk ve nemli cilt ile hızlı-zayıf nabız",
+   "Kızarık ve sıcak cilt ile yavaş-güçlü nabız",
+   "Kuru ve sıcak cilt ile düzenli-yavaş nabız",
+   "Pembe ve kuru cilt ile güçlü-normal nabız"
+  ],
+  "a": "Şokta cilt **soluk, soğuk ve nemli**, nabız **hızlı ve zayıftır**."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Şoktaki kazazede için hangisi doğrudur?",
+  "c": [
+   "Üstü örtülerek ısıtılmalıdır",
+   "Susuzluk için su içirilmelidir",
+   "Kendine gelmesi için yürütülmelidir",
+   "Serinlemesi için üstü açılmalıdır"
+  ],
+  "a": "Şoktaki kazazede **ısıtılır**, sakinleştirilir; uygunsa bacakları yükseltilir, ağızdan bir şey verilmez."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Yetişkinde öksürükle açılmayan soluk yolu tıkanmasında hangi manevra uygulanır?",
+  "c": [
+   "Heimlich manevrası",
+   "Rautek manevrası",
+   "Koma pozisyonu",
+   "Turnike"
+  ],
+  "a": "Soluk yolu tıkanmasında **Heimlich manevrası** yapılır."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Elektrik çarpmasına uğrayan kişiye yardımda ilk yapılacak nedir?",
+  "c": [
+   "Elektrik akımını kesmek",
+   "Kişiye hemen dokunmak",
+   "Kişiye su dökmek",
+   "Kişiyi sarsmak"
+  ],
+  "a": "Önce **akım kesilir**; aksi hâlde yardım eden de çarpılabilir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Aşağıdakilerden hangisi yorgunluk belirtisi DEĞİLDİR?",
+  "c": [
+   "Dikkatli ve dinç hissetmek",
+   "Sık esnemek",
+   "Göz kapaklarının ağırlaşması",
+   "Şeritten kaymak"
+  ],
+  "a": "Esneme, göz kapaklarında ağırlık ve şerit dışına kayma **yorgunluk** belirtileridir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Alkollü araç kullanma ile ilgili hangisi doğrudur?",
+  "c": [
+   "Alkol tepki süresini uzatır, dikkat ve görüşü bozar",
+   "Az miktarda alkol tepki süresini kısaltır ve dikkati artırır",
+   "Sade kahve ve soğuk duş alkolün etkisini hemen giderir",
+   "Alkolün etkisi yalnızca gece sürüşlerinde ortaya çıkar"
+  ],
+  "a": "Alkol **tepki süresini uzatır**, dikkat ve görüşü bozar; kahve ya da soğuk duş etkisini gidermez."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Kullanılan bir ilacın araç kullanmaya etkisini öğrenmek için ne yapılmalıdır?",
+  "c": [
+   "Prospektüs okunmalı, hekim ya da eczacıya sorulmalıdır",
+   "Reçetesiz ilaçlar sürüşü etkilemediğinden bakmaya gerek yoktur",
+   "Etkisini azaltmak için ilaç yarım doz alınmalıdır",
+   "İlaç yalnızca sürüş bittikten sonra hiç sorgusuz alınmalıdır"
+  ],
+  "a": "Bazı ilaçlar uyku hâli yapar; **prospektüs okunur**, hekim ya da eczacıya danışılır."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Uzun süre araç kullanan sürücünün bel ve boyun sağlığı için hangisi doğrudur?",
+  "c": [
+   "Koltuk doğru ayarlanmalı, molalarda esneme hareketleri yapılmalıdır",
+   "Koltuk geriye yatırılmalı, molalar kısa tutulmalıdır",
+   "Direksiyona uzak oturulmalı, mola sayısı azaltılmalıdır",
+   "Bel desteği kullanılmamalı, molalar araçta geçirilmelidir"
+  ],
+  "a": "**Doğru koltuk ayarı** ve molalarda **esneme hareketleri** bel-boyun sorunlarını azaltır."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Gece uykusuzluğu birikmiş sürücü için en riskli zaman dilimleri genellikle hangileridir?",
+  "c": [
+   "Gece geç saatlerden sabaha kadar ve öğleden sonra erken saatler",
+   "Sabah 10–12 arası ve akşam yemeğinden önceki saatler",
+   "Akşam 18–20 arası ve gece yarısından hemen önceki saatler",
+   "Öğle yemeğinden önce ve sabah kahvaltıdan hemen sonra"
+  ],
+  "a": "Biyolojik saat nedeniyle **gece geç saatler ve öğleden sonra erken saatler** uyku eğiliminin en yüksek olduğu dönemlerdir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Trafikte stres ve öfkeyi azaltmak için hangisi doğrudur?",
+  "c": [
+   "Yeterli zaman ayırıp sakin ve planlı sürmek",
+   "Zaman kazanmak için sık şerit değiştirmek",
+   "Gecikmeyi telafi etmek için hızı artırmak",
+   "Hata yapan sürücüleri korna ile uyarmak"
+  ],
+  "a": "Yola **yeterli zaman ayırmak** ve planlı sürmek stresi ve öfkeyi azaltır."
+ }
+]

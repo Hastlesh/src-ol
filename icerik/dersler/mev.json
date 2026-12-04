@@ -1,0 +1,90 @@
+{"id": "mev", "ad": "Taşımacılık Mevzuatı", "bolum": "ortak", "konular": [
+ {"id": "mev-src", "ad": "SRC Belgesi ve Türleri",
+  "hap": [
+   {"b": "SRC belgesi nedir?", "m": "• **SRC (Mesleki Yeterlilik Belgesi)**, ticari amaçla yük ya da yolcu taşıyan sürücülerin mesleki yeterliliğini gösterir.\n• Ehliyet aracı **kullanma** iznidir; SRC ise o aracı **ticari olarak** kullanma yeterliliğidir.\n• Belge için kurs + **Millî Eğitim Bakanlığı (MEB)** sınavı gerekir."},
+   {"b": "Türleri", "m": "• **SRC 1**: uluslararası yolcu taşımacılığı\n• **SRC 2**: yurt içi yolcu taşımacılığı\n• **SRC 3**: uluslararası eşya/kargo taşımacılığı\n• **SRC 4**: yurt içi eşya/kargo taşımacılığı\n• **SRC 5**: tehlikeli madde (ADR) — ayrı eğitim ve belge"},
+   {"b": "Kapsam kuralı", "m": "• Uluslararası belge, aynı türdeki **yurt içi** taşımayı da kapsar: SRC 1 → SRC 2'yi, SRC 3 → SRC 4'ü.\n• Yolcu belgesi yük taşımayı kapsamaz; yük belgesi de yolcu taşımayı kapsamaz."}
+  ],
+  "kart": [
+   {"o": "Yurt içi yük taşıyan kamyon şoförü hangi SRC'yi alır?", "a": "**SRC 4**"},
+   {"o": "Uluslararası yolcu (otobüs) taşımacılığı?", "a": "**SRC 1**"},
+   {"o": "Tehlikeli madde taşımacılığı belgesi?", "a": "**SRC 5 (ADR)** — ayrı eğitim"},
+   {"o": "SRC 3 belgesi SRC 4'ü kapsar mı?", "a": "**Evet** — uluslararası belge yurt içini de kapsar"}
+  ]},
+ {"id": "mev-sorumluluk", "ad": "Sürücü ve Taşımacı Sorumlulukları",
+  "hap": [
+   {"b": "Araçta bulunması gerekenler", "m": "• Sürücü belgesi (ehliyet) ve **SRC belgesi**\n• Araç ruhsatı, **zorunlu trafik sigortası** poliçesi\n• Taşımaya göre: **yetki belgesi** örneği, yük için taşıma evrakı (sevk irsaliyesi vb.), yolcu taşımada **yolcu listesi**"},
+   {"b": "Taşıma evrakı", "m": "• Yük taşımada yükün ne olduğunu, göndereni ve alıcıyı gösteren belgeler bulundurulur.\n• Evrakı eksik yük, denetimde **idari para cezasına** yol açabilir.\n• Sürücü, yükün evraktakiyle **uyumlu** olduğunu kontrol etmelidir."},
+   {"b": "Ağırlık ve boyut", "m": "• Araç, ruhsatında yazan **azami yüklü ağırlığı** ve izin verilen dingil ağırlıklarını aşamaz.\n• Aşırı yük; **fren mesafesini uzatır**, lastik ve aksları yıpratır, yolu bozar ve cezası yüksektir."}
+  ],
+  "kart": [
+   {"o": "Yolcu taşımacılığında araçta bulunması gereken liste?", "a": "**Yolcu listesi**"},
+   {"o": "Aşırı yükün fren mesafesine etkisi?", "a": "**Uzatır**"},
+   {"o": "Ehliyet ile SRC belgesinin farkı?", "a": "Ehliyet aracı kullanma izni; SRC **ticari** taşımacılık yeterliliği"}
+  ]},
+ {"id": "mev-trafik", "ad": "Trafik Kuralları ve Güvenli Sürüş",
+  "hap": [
+   {"b": "Takip mesafesi", "m": "• İyi yol ve hava koşullarında takip mesafesi en az **hızın (km/sa) yarısı kadar metre** olmalıdır; 90 km/sa → en az 45 m.\n• **Islak, buzlu, sisli** havada ve **ağır yükte** bu mesafe artırılır.\n• Ağır taşıtın fren mesafesi otomobilden **uzundur**."},
+   {"b": "Zor hava koşulları", "m": "• **Sis**: hız düşürülür, sis farı ve kısa far kullanılır; **uzun far kullanılmaz** (sis ışığı geri yansıtır).\n• **Suda kızaklama (aquaplaning)**: gaz yavaşça bırakılır, **ani fren ve ani direksiyon yapılmaz**.\n• **Buz/kar**: düşük vites, yumuşak gaz ve fren; ticari araçlarda kış dönemi lastik kuralına uyulur."},
+   {"b": "Yan rüzgâr ve yükseklik", "m": "• Yüksek yan yüzeyli araçlar (tenteli kamyon, otobüs) **yan rüzgârdan** çok etkilenir; **boş** araç daha da hafif olduğundan risk artar.\n• Köprü, tünel ve alt geçitlerde **yükseklik sınırı** levhasına dikkat edilir; aracın yüklü yüksekliği bilinmelidir."},
+   {"b": "Geçiş üstünlüğü ve sigara", "m": "• Ambulans, itfaiye, polis gibi **geçiş üstünlüğü** olan araçlara yol verilir.\n• Toplu taşıma araçlarında **sigara içmek yasaktır**; bu yasak sürücüyü de kapsar."}
+  ],
+  "kart": [
+   {"o": "90 km/sa hızda en az takip mesafesi?", "a": "**45 metre** (hızın yarısı)"},
+   {"o": "Sisli havada hangi far kullanılmaz?", "a": "**Uzun far**"},
+   {"o": "Suda kızaklamada ne yapılmaz?", "a": "**Ani fren ve ani direksiyon**"},
+   {"o": "Yan rüzgârdan en çok etkilenen?", "a": "Yüksek yüzeyli **boş** araç"}
+  ]},
+ {"id": "mev-meslek", "ad": "Meslek Ahlakı ve İletişim",
+  "hap": [
+   {"b": "Mesleki davranış", "m": "• Sürücü, çalıştığı firmanın **yüzüdür**: temiz, düzgün ve saygılı olmalıdır.\n• Yolcu ve müşteriyle tartışmaya girmez; şikâyeti **sakin** dinler, çözemiyorsa yetkiliye iletir.\n• Trafikte **öfke kontrolü**: kışkırtmalara karşılık verilmez, korna ve selektörle tartışılmaz."},
+   {"b": "Sorumluluk", "m": "• Yükü zamanında ve **hasarsız** teslim etmek sürücünün sorumluluğundadır.\n• Teslimde yük kontrol edilir; hasar ya da eksik varsa **tutanakla** belgelenir.\n• Kaza, gecikme ve arızalar firmaya **hemen** bildirilir."}
+  ],
+  "kart": [
+   {"o": "Teslimde yükte hasar varsa?", "a": "**Tutanakla belgelenir**"},
+   {"o": "Kızgın müşteriye doğru yaklaşım?", "a": "**Sakin dinlemek**, tartışmaya girmemek"}
+  ]},
+ {"id": "mev-kaza", "ad": "Kaza Sonrası Yükümlülükler",
+  "hap": [
+   {"b": "Kaza anında", "m": "• Kazaya karışan sürücü **olay yerinde durur**, aracını trafiği tehlikeye sokmayacak şekilde güvenceye alır.\n• **Yaralı ya da ölü** varsa durum **112**'ye, **polis veya jandarmaya** bildirilir; iz ve delil yok edilmez.\n• Kazaya karışan sürücü olay yerini **terk edemez** (yaralıyı hastaneye götürmek gibi zorunlu hâller dışında)."},
+   {"b": "Maddi hasarlı kaza", "m": "• Yalnızca maddi hasar varsa sürücüler **kaza tespit tutanağını** birlikte doldurup imzalayabilir.\n• Taraflar anlaşamazsa ya da sürücülerden biri alkollüyse, ehliyetsizse veya kamu malı zarar görmüşse **polis/jandarma** çağrılır.\n• Araçlar trafiği engelliyorsa, fotoğraf çekildikten sonra **yol kenarına alınır**."},
+   {"b": "Bildirim", "m": "• Ticari sürücü kazayı **firmasına** da hemen bildirir.\n• Tutanak ve fotoğraflar sigorta işlemleri için saklanır."}
+  ],
+  "kart": [
+   {"o": "Yalnızca maddi hasarlı kazada ne doldurulur?", "a": "**Kaza tespit tutanağı**"},
+   {"o": "Yaralılı kazada kimler aranır?", "a": "**112** ve **polis/jandarma**"},
+   {"o": "Kazaya karışan sürücü olay yerini terk edebilir mi?", "a": "**Hayır** (zorunlu hâller dışında)"}
+  ]},
+ {"id": "mev-cevre", "ad": "Çevre ve Gürültü",
+  "hap": [
+   {"b": "Egzoz ve yakıt", "m": "• Ekonomik sürüş, yakıtla birlikte **egzoz emisyonunu** da azaltır.\n• Gereksiz **rölanti** çevreyi kirletir ve yakıt harcar.\n• Bakımı yapılmamış motor daha fazla **is ve zararlı gaz** çıkarır; egzoz emisyon ölçümleri zamanında yaptırılır."},
+   {"b": "Atık ve gürültü", "m": "• **Atık motor yağı, akü, lastik** çevreye bırakılmaz; yetkili toplama noktalarına verilir.\n• Gereksiz **korna** ve yüksek motor devri gürültü kirliliği yaratır; yerleşim yerlerinde özellikle gece buna dikkat edilir.\n• Yükün yola dökülmesi (kum, mıcır, sıvı) hem tehlikeli hem çevreye zararlıdır."}
+  ],
+  "kart": [
+   {"o": "Atık motor yağı nereye verilir?", "a": "**Yetkili toplama noktasına**"},
+   {"o": "Gereksiz rölantinin zararı?", "a": "**Yakıt israfı ve hava kirliliği**"}
+  ]},
+ {"id": "mev-isletme", "ad": "Taşımacılık İşletmesi ve Belgeler",
+  "hap": [
+   {"b": "Yetki belgesi", "m": "• Ticari taşımacılık yapan **işletmeler**, Ulaştırma ve Altyapı Bakanlığından **yetki belgesi** alır.\n• Yetki belgesi **firmaya**, SRC belgesi **sürücüye** aittir.\n• Belgede kayıtlı taşıtlar için **taşıt kartı** düzenlenir ve araçta bulunur."},
+   {"b": "Taşıma sözleşmesi", "m": "• **Gönderen**: yükü taşıtan; **taşıyıcı**: taşımayı yapan; **alıcı**: yükü teslim alan kişi/firmadır.\n• Taşıyıcı, yükü teslim aldığı andan teslim edinceye kadar yükün **kaybı ve hasarından** sorumludur (sözleşme ve mevzuattaki istisnalar saklı).\n• **Taşıma işleri organizatörü**, kendi aracı olmasa da taşımayı düzenleyen işletmedir."}
+  ],
+  "kart": [
+   {"o": "Yetki belgesi kime verilir?", "a": "**Taşımacılık işletmesine (firmaya)**"},
+   {"o": "Yükü teslim alan taraf?", "a": "**Alıcı**"},
+   {"o": "Yetki belgesindeki aracın kartı?", "a": "**Taşıt kartı**"}
+  ]},
+ {"id": "mev-isaret", "ad": "Ağır Taşıtları İlgilendiren İşaretler ve Otoyol",
+  "hap": [
+   {"b": "İşaret türleri", "m": "• **Kırmızı çerçeveli yuvarlak** levhalar: **yasak** ve kısıtlama (ör. kamyon giremez, yükseklik/genişlik/ağırlık sınırı).\n• **Mavi zeminli yuvarlak** levhalar: **mecburiyet** (ör. mecburi yön).\n• **Kırmızı çerçeveli üçgen** levhalar: **tehlike uyarısı** (ör. dik iniş, yan rüzgâr, kaygan yol)."},
+   {"b": "Sınırlama levhaları", "m": "• **Azami yükseklik**, **azami genişlik**, **azami ağırlık** ve **azami dingil ağırlığı** levhaları ağır taşıtlar için kritiktir; aracın değerleri bu sınırları aşıyorsa o yola girilmez.\n• **Kamyonlar için öndeki taşıtı geçme yasağı** levhası olan yerde kamyon sollama yapamaz."},
+   {"b": "Otoyolda", "m": "• Ağır taşıtlar kural olarak **en sağ şeridi** kullanır; sol şerit geçiş içindir.\n• **Emniyet şeridinde** zorunlu hâl dışında durulmaz, park edilmez, yolculuk yapılmaz.\n• Otoyolda **geri gitmek** ve **U dönüşü** yapmak yasaktır; çıkış kaçırılırsa bir sonraki çıkışa kadar gidilir."}
+  ],
+  "kart": [
+   {"o": "Kırmızı çerçeveli yuvarlak levha?", "a": "**Yasak / kısıtlama**"},
+   {"o": "Mavi yuvarlak levha?", "a": "**Mecburiyet**"},
+   {"o": "Kırmızı çerçeveli üçgen levha?", "a": "**Tehlike uyarısı**"},
+   {"o": "Otoyolda ağır taşıt hangi şerit?", "a": "**En sağ şerit**"},
+   {"o": "Otoyolda çıkış kaçırılırsa?", "a": "**Bir sonraki çıkışa** kadar gidilir"}
+  ]}
+]}

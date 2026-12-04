@@ -1,0 +1,508 @@
+[
+ {
+  "k": "tek-fren",
+  "s": "Acil fren asistanı (AEBS) olan araçta sürücünün sorumluluğu için hangisi doğrudur?",
+  "c": [
+   "Sistem yardımcıdır; sürücü dikkatini ve takip mesafesini korumalıdır",
+   "Sistem varken öndeki araca yakın gidilebilir",
+   "Sistem her kazayı önler",
+   "Sürücü frene hiç basmaz"
+  ],
+  "a": "Sürüş destek sistemleri **yardımcıdır**; sürücünün dikkati ve takip mesafesi yine şarttır."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Yokuşta kalkış yardımcısı (hill-start) sistemi ne işe yarar?",
+  "c": [
+   "Yokuşta kalkarken aracın geriye kaymasını kısa süre engeller",
+   "Yokuş aşağı inerken aracı sabit hızda tutmaya yarar",
+   "Yokuşta motor gücünü artırarak kalkışı hızlandırır",
+   "Yokuşta park ederken park frenini otomatik çeker"
+  ],
+  "a": "Yokuş kalkış yardımcısı, kalkışta **geri kaymayı** kısa süre önler."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Fren hidroliği (sıvılı fren sistemlerinde) seviyesinin düşmesi neyi gösterebilir?",
+  "c": [
+   "Balata aşınması ya da sızıntıyı",
+   "Yakıtın azaldığını",
+   "Akünün dolu olduğunu",
+   "Lastiklerin yeni olduğunu"
+  ],
+  "a": "Hidrolik seviyesinin düşmesi **balata aşınması veya sızıntı** belirtisi olabilir."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Islak frenlerin (derin sudan geçtikten sonra) etkisini geri kazanması için ne yapılır?",
+  "c": [
+   "Güvenli yerde düşük hızda hafifçe frene basarak frenler kurutulur",
+   "Hızlanıp sert fren yaparak suyun atılması sağlanır",
+   "El freni yarım çekilerek uzun süre ilerlenir",
+   "Frenler kendiliğinden kurur, bir şey yapılmaz"
+  ],
+  "a": "Sudan geçtikten sonra **hafif fren** yapılarak balatalar kurutulur."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Fren pedalının normalden daha derine inmesi neyi gösterebilir?",
+  "c": [
+   "Fren sisteminde arıza ya da hava/sıvı kaçağı",
+   "Motorun iyi çalıştığını",
+   "Lastiklerin yeni olduğunu",
+   "Yakıt deposunun dolu olduğunu"
+  ],
+  "a": "Derine inen pedal **fren arızası** belirtisidir; araç kontrol ettirilmeden kullanılmaz."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Motor freni en etkili şekilde ne zaman çalışır?",
+  "c": [
+   "Araç viteste ve gaz pedalı bırakılmışken",
+   "Araç boş vitesteyken ve hızlıyken",
+   "Debriyaja basılıp vites değiştirilirken",
+   "Motor kapalıyken araç yokuş inerken"
+  ],
+  "a": "Motor freni **vitesteyken gaz bırakıldığında** etkilidir; boş viteste ya da debriyajda çalışmaz."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Otomatik veya otomatikleştirilmiş şanzımanlı ağır taşıtlarda ekonomik sürüş için hangisi doğrudur?",
+  "c": [
+   "Gaz pedalının yumuşak kullanılması ve sistemin ekonomi modunun tercih edilmesi",
+   "Gaz pedalına tam basıp hızlıca yüksek vitese geçmek",
+   "Sürekli manuel moda geçip motoru yüksek devirde tutmak",
+   "Yokuşlarda gaz ve fren pedalını birlikte kullanmak"
+  ],
+  "a": "**Yumuşak gaz** ve **ekonomi modu** yakıt tasarrufu sağlar."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Uzun süre yüksek hızla gitmenin yakıt tüketimine etkisi nedir?",
+  "c": [
+   "Hava direnci arttığı için tüketim belirgin artar",
+   "Motor daha verimli çalıştığı için tüketim azalır",
+   "Hız tüketimi etkilemez, yalnızca yük etkiler",
+   "Tüketim yalnızca şehir içinde artar, yolda sabittir"
+  ],
+  "a": "Hava direnci hızla birlikte hızla artar; **yüksek hız tüketimi artırır**."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Kamyon ile çekilen dorse arasındaki boşluğun büyük olması yakıt tüketimini nasıl etkiler?",
+  "c": [
+   "Hava türbülansı oluşarak tüketimi artırır",
+   "Tüketimi azaltır",
+   "Etkilemez",
+   "Motoru soğutarak tüketimi düşürür"
+  ],
+  "a": "Büyük boşluk **hava türbülansı** yaratır; tüketim artar."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Araç kabininin üstüne gereksiz eşya (ör. bağlanmış malzeme) koymanın etkisi nedir?",
+  "c": [
+   "Hava direncini artırarak yakıt tüketimini yükseltir",
+   "Ağırlık arttığı için araç yola daha iyi basar ve tasarruf sağlar",
+   "Hava akışını yönlendirdiği için aracı daha aerodinamik yapar",
+   "Hız düşükken etkisi olmadığından tüketime etkisi yoktur"
+  ],
+  "a": "Kabin üstündeki eşya **hava direncini** artırır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Yakıt tüketiminin düzenli olarak takip edilmesinin faydası nedir?",
+  "c": [
+   "Arıza ve hatalı sürüş alışkanlıklarını erken fark etmek",
+   "Takograf kayıtlarının doğru tutulmasını sağlamak",
+   "Hız sınırının araca göre ayarlanmasını sağlamak",
+   "Yakıt istasyonlarından indirim almayı sağlamak"
+  ],
+  "a": "Tüketimdeki ani artış **arıza ya da kötü alışkanlık** belirtisi olabilir."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Ekonomik sürüş eğitimlerinin sürücüye en önemli kazancı hangisidir?",
+  "c": [
+   "Daha az yakıt, daha az aşınma ve daha güvenli sürüş",
+   "Daha hızlı sürüş ve daha kısa teslim süreleri",
+   "Frenlerin daha sık kullanılmasıyla güvenliğin artması",
+   "Motorun yüksek devirde tutulmasıyla gücün artması"
+  ],
+  "a": "Ekonomik sürüş **yakıtı, aşınmayı ve kaza riskini** azaltır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Tepe aşağı inerken vitesi boşa almak hangi açıdan yanlıştır?",
+  "c": [
+   "Motor freni kaybolur, frenler ısınır ve modern motorlarda yakıt tasarrufu da sağlamaz",
+   "Boş vites yakıt tüketimini çok azalttığı için doğrudur aslında",
+   "Boş viteste frenler soğuduğu için daha güvenlidir",
+   "Boş vites yalnızca yüklü araçta yanlıştır, boş araçta doğrudur"
+  ],
+  "a": "Boş vites **motor frenini** ortadan kaldırır; modern dizellerde viteste gaz bırakınca yakıt kesildiğinden tasarruf da sağlamaz."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Gaz pedalı bırakılıp araç viteste ilerlerken modern dizel motorlarda ne olur?",
+  "c": [
+   "Yakıt enjeksiyonu kesilir, yakıt harcanmaz",
+   "Yakıt tüketimi en yüksek seviyeye çıkar",
+   "Motor durur",
+   "Frenler devreden çıkar"
+  ],
+  "a": "Viteste gaz bırakınca modern motorlarda **yakıt kesilir**; buna göre öngörülü sürüş tasarruf sağlar."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Motor çalışırken egzozdan yoğun beyaz duman çıkması neyin belirtisi olabilir?",
+  "c": [
+   "Soğutma suyunun yanma odasına karışması",
+   "Motorun ideal çalıştığının",
+   "Yakıtın yüksek kaliteli olduğunun",
+   "Lastik basıncının düşük olduğunun"
+  ],
+  "a": "Sürekli yoğun beyaz duman **soğutma suyunun** yanma odasına karıştığını gösterebilir (soğuk havada ilk çalışmadaki buhar hariç)."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Egzozdan mavi duman çıkması genellikle neyi gösterir?",
+  "c": [
+   "Motorun yağ yaktığını",
+   "Soğutma suyunun fazla olduğunu",
+   "Yakıtın tamamen yandığını",
+   "Hava filtresinin yeni olduğunu"
+  ],
+  "a": "Mavi duman **yağ yakma** belirtisidir."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Motor yağının fazla doldurulmasının sonucu hangisidir?",
+  "c": [
+   "Yağ köpürebilir, contalar zarar görebilir",
+   "Motor daha iyi yağlanır, aşınma tamamen önlenir",
+   "Yakıt tüketimi azalır, motor daha az ısınır",
+   "Fazla yağ zamanla kendiliğinden yanarak dengelenir, sonucu yoktur"
+  ],
+  "a": "Fazla yağ **köpürür** ve contalara zarar verebilir; seviye çubuktaki aralıkta tutulur."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Vites değiştirirken debriyaja tam basılmamasının sonucu ne olur?",
+  "c": [
+   "Vites kutusu zorlanır, dişliler zarar görebilir",
+   "Yakıt tasarrufu sağlanır, vites daha yumuşak geçer",
+   "Frenlerin daha iyi tutmasına yardımcı olur",
+   "Motor soğur ve devir düşer"
+  ],
+  "a": "Debriyaja tam basılmazsa **vites kutusu zorlanır**."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Motor devri düşükken yüksek viteste yokuş çıkmaya zorlamanın sonucu nedir?",
+  "c": [
+   "Motor zorlanır (vuruntu), aktarma organları yıpranır",
+   "Yüksek vites yakıt tasarrufu sağladığı için motora yararlıdır",
+   "Motor daha iyi soğur, aşınma azalır",
+   "Düşük devir motoru zorlamaz, hiçbir etkisi yoktur"
+  ],
+  "a": "Düşük devirde zorlanan motor **vuruntu** yapar ve aktarma organları yıpranır; uygun vitese geçilir."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Dizel yakıt deposunun tamamen boşalana kadar kullanılmasının sakıncası nedir?",
+  "c": [
+   "Depo dibindeki tortu ve hava yakıt sistemine girer",
+   "Yakıt tüketimi azalır, depo hafifler",
+   "Motor gücü kısa süreliğine artar",
+   "Depo ne kadar boşalırsa yakıt o kadar temiz olur"
+  ],
+  "a": "Depo tamamen boşalınca **tortu ve hava** sisteme girer; dizelde hava alma gerekebilir."
+ },
+ {
+  "k": "tek-motor",
+  "s": "Benzinli araca dizel ya da dizel araca benzin konulduğu fark edilirse ne yapılmalıdır?",
+  "c": [
+   "Motor çalıştırılmamalı, yakıt servis tarafından boşaltılmalıdır",
+   "Motor hemen çalıştırılıp yakıt bitene kadar sürülmelidir",
+   "Üzerine doğru yakıt eklenerek oran düşürülmelidir",
+   "Yakıta katkı maddesi eklenerek yola devam edilmelidir"
+  ],
+  "a": "Yanlış yakıtta **motor çalıştırılmaz**; yakıt boşaltılır."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Lastiklerin yanaklarında çatlaklar oluşmasının nedenlerinden biri hangisidir?",
+  "c": [
+   "Lastiğin yaşlanması ve güneş-ısı etkisi",
+   "Lastiğin yeni ve sert olması",
+   "Lastiğin doğru basınçla kullanılması",
+   "Lastiğin düzenli yıkanması"
+  ],
+  "a": "Lastik **yaşlandıkça** ve güneşe maruz kaldıkça çatlar; diş derinliği yeterli olsa da değiştirilmelidir."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Kaplanmış (yenilenmiş diş açılmış) lastiklerin ön dingilde kullanımı hakkında hangisi doğrudur?",
+  "c": [
+   "Yönlendirme yapan ön dingilde güvenlik için yeni lastik tercih edilir",
+   "Ön dingilde en uygun lastik kaplamadır",
+   "Hiçbir farkı yoktur",
+   "Kaplama lastik yalnızca ön dingilde kullanılır"
+  ],
+  "a": "Patlama riskine karşı **ön (yönlendirme) dingilinde** yeni lastik tercih edilir."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Araçta farklı diş desenli ve farklı ebatlı lastiklerin aynı aksta kullanılması için hangisi doğrudur?",
+  "c": [
+   "Kullanılmamalıdır; yol tutuşu ve frenleme dengesiz olur",
+   "Farklı lastikler yol tutuşunu artırdığı için daha güvenlidir",
+   "Aynı aksta farklı ebat yakıt tasarrufu sağlar",
+   "Lastik ebatları aynı aksta farklı olabilir, fark etmez"
+  ],
+  "a": "Aynı aksta **aynı tip ve ebatta** lastik kullanılır."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Lastik basıncı kontrol edilirken sibop (supap) kapağı neden takılı tutulmalıdır?",
+  "c": [
+   "Toz ve kirin girmesini ve hava kaçağını önlemek için",
+   "Lastiğin görünümünü güzelleştirmek için",
+   "Lastik basıncının otomatik artmasını sağlamak için",
+   "Supap kapağı yalnızca kışın takılır, gerek yoktur"
+  ],
+  "a": "Supap kapağı **toz ve hava kaçağını** önler."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Yolda ani lastik patlamasında hangisi YAPILMAMALIDIR?",
+  "c": [
+   "Sert frene basmak",
+   "Direksiyonu sıkı tutmak",
+   "Gazı yavaşça bırakmak",
+   "Güvenli bir yerde durmak"
+  ],
+  "a": "Patlakta **sert fren** kontrol kaybına yol açar."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Uzun süre park hâlinde kalan araçta lastikler için hangisi önerilir?",
+  "c": [
+   "Yola çıkmadan önce basınç ve hasar kontrolü yapılması",
+   "Kontrol yapılmadan hemen yüksek hızda yola çıkılması",
+   "Lastiklerin havasının tamamen indirilmesi",
+   "Lastiklerin yağlanması"
+  ],
+  "a": "Uzun beklemeden sonra **basınç ve hasar** kontrol edilir."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Lastik diş derinliğini ölçmek için hangi araç kullanılır?",
+  "c": [
+   "Diş derinliği ölçer",
+   "Termometre",
+   "Voltmetre",
+   "Takograf"
+  ],
+  "a": "Diş derinliği **diş derinliği ölçer** ile ölçülür; birçok lastikte aşınma göstergesi de vardır."
+ },
+ {
+  "k": "tek-lastik",
+  "s": "Lastik oluklarındaki aşınma göstergesi (TWI) dişle aynı seviyeye geldiyse ne anlama gelir?",
+  "c": [
+   "Lastik yasal sınıra ulaşmıştır, değiştirilmelidir",
+   "Lastik yenidir ve uzun süre kullanılabilir",
+   "Lastik basıncı yüksektir, hava indirilmelidir",
+   "Lastik kış lastiğidir ve yazın kullanılmaz"
+  ],
+  "a": "Aşınma göstergesi dişle aynı seviyedeyse lastik **değiştirilmelidir**."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Akü sıvısı (asit) cilde temas ederse ne yapılmalıdır?",
+  "c": [
+   "Bol suyla yıkanmalıdır",
+   "Silinip bırakılmalıdır",
+   "Üzerine yağ sürülmelidir",
+   "Bir şey yapılmamalıdır"
+  ],
+  "a": "Akü asidi yakıcıdır; temas eden bölge **bol suyla** yıkanır."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Akü şarj edilirken ya da yakınında çalışırken neden ateş ve kıvılcımdan kaçınılır?",
+  "c": [
+   "Akü yanıcı hidrojen gazı çıkarabilir",
+   "Akü şarj olurken soğuyup kapasitesini kaybettiği için",
+   "Kıvılcım akünün dolmasını engellediği için",
+   "Akü şarjda iken elektrik kesilebileceği için"
+  ],
+  "a": "Akü **hidrojen gazı** çıkarabilir; kıvılcım patlamaya yol açabilir."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Kış aylarında akünün zorlanmasının nedeni nedir?",
+  "c": [
+   "Soğukta akü kapasitesi düşer, motor çalıştırmak daha fazla güç ister",
+   "Kışın akü kapasitesi artar ama motor daha geç ısınır",
+   "Kışın marş motoru daha az akım çeker",
+   "Kışın akü daha hızlı şarj olur, zorlanma olmaz"
+  ],
+  "a": "Soğukta akü **kapasitesi düşer**, yağ koyulaşır; marş daha fazla güç ister."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Kontak kapalıyken uzun süre lambaların açık bırakılmasının sonucu nedir?",
+  "c": [
+   "Akü boşalır, motor çalıştırılamayabilir",
+   "Akü daha hızlı dolar, ertesi gün kolay çalışır",
+   "Yakıt tasarrufu sağlanır",
+   "Lambalar akü yerine alternatörden beslendiği için sonucu yoktur"
+  ],
+  "a": "Motor çalışmazken yanan lambalar **aküyü boşaltır**."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Ağır taşıtta akü ana şalterinin (devre kesici) görevi nedir?",
+  "c": [
+   "Araç park hâlindeyken ya da acil durumda elektrik devresini tamamen kesmek",
+   "Farları ve sinyalleri tek düğmeyle yakmak",
+   "Motoru yokuşta hızlandırmak için ek güç vermek",
+   "Kabindeki klima ve ısıtıcıyı çalıştırmak"
+  ],
+  "a": "Ana şalter **elektriği keserek** akü boşalmasını ve yangın riskini azaltır."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Araç içinde bir kablodan duman ve yanık kokusu gelirse ne yapılmalıdır?",
+  "c": [
+   "Güvenli yerde durup kontağı ve ana şalteri kapatmalı, yangın söndürücüyü hazırlamalıdır",
+   "Yola devam edip varınca serviste baktırmalıdır",
+   "Pencereyi açıp dumanı dağıtarak hızlanmalıdır",
+   "Duman çıkan kabloyu elle çekip koparmalıdır"
+  ],
+  "a": "Elektrik yangını riskinde **durulur, elektrik kesilir**, söndürücü hazırlanır."
+ },
+ {
+  "k": "tek-elektrik",
+  "s": "Aynaların ısıtma özelliği hangi koşulda faydalıdır?",
+  "c": [
+   "Buğulanma ve buzlanmada görüşü korumak için",
+   "Yazın aynaları serinletmek için",
+   "Yakıt tasarrufu sağlamak için",
+   "Aynaların görüş açısını genişletmek için"
+  ],
+  "a": "Isıtmalı ayna **buğu ve buzu** çözerek görüşü korur."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Çekici ile dorse bağlanırken dorsenin yüksekliği neden ayarlanır?",
+  "c": [
+   "Semer ile dorse pimi doğru seviyede buluşsun ve kilitlensin diye",
+   "Aracın daha güzel görünmesi için",
+   "Yakıt tasarrufu sağlanması için",
+   "Takograf kaydının doğru olması için"
+  ],
+  "a": "Doğru yükseklik, **pim ile semerin** düzgün kilitlenmesini sağlar."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorse bağlantısından sonra kilitlenmenin doğru olduğunu kontrol etmek için hangi yöntem kullanılır?",
+  "c": [
+   "Dorse freni çekiliyken çekiciyle hafifçe ileri çekme (çekme testi)",
+   "Dorse ayaklarını indirip çekiciyle geri itmek",
+   "Yalnızca uzaktan gözle bakıp hareket etmek",
+   "Hızlıca yola çıkıp ilk virajda kontrol etmek"
+  ],
+  "a": "**Çekme testi** ve görsel kontrol, kilidin oturduğunu doğrular."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorsenin hava hortumlarının bağlantıdan sonra sarkıp tekerleğe değmesinin tehlikesi nedir?",
+  "c": [
+   "Hortum kopabilir ve frenler devre dışı kalabilir",
+   "Hortum yere değerse yakıt tüketimi azalır",
+   "Hortumun tekerleğe değmesi lastikleri korur",
+   "Hortumlar esnek olduğu için hiçbir tehlikesi yoktur"
+  ],
+  "a": "Sarkan hortum **kopabilir**; fren sistemi etkilenir. Hortumlar uygun şekilde tutturulur."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Römorklu ya da dorseli araçla geri manevrada dorsenin hangi yöne gideceği için hangisi doğrudur?",
+  "c": [
+   "Direksiyon çevrildiğinde dorse ters yöne doğru döner",
+   "Dorse her zaman düz gider",
+   "Dorse direksiyonla aynı yöne döner",
+   "Dorse yön değiştirmez"
+  ],
+  "a": "Geri manevrada dorse, direksiyonun çevrildiği yönün **tersine** döner."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorse ile birlikte toplam araç uzunluğunun bilinmesi neden önemlidir?",
+  "c": [
+   "Kavşaklarda dönüş, sollama ve park alanı hesapları için",
+   "Yalnızca araç vergisinin hesaplanması için",
+   "Takograf kaydının doğru tutulması için",
+   "Yakıt tüketiminin hesaplanması için"
+  ],
+  "a": "Araç uzunluğu **dönüş, sollama ve park** için bilinmelidir."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorse frenlerinin çekiciden ayrı olarak çalışmaması hangi sonuca yol açar?",
+  "c": [
+   "Dorse çekiciyi iter, fren mesafesi uzar ve makaslama riski artar",
+   "Fren mesafesi kısalır çünkü yalnızca çekici frenler",
+   "Araç daha dengeli olur çünkü dorse serbest kalır",
+   "Dorse frenlemediği için lastikler ve yakıt korunur"
+  ],
+  "a": "Dorse frenlemezse **çekiciyi iter**, makaslama riski artar."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Hava kurutucu (air dryer) filtresinin görevi nedir?",
+  "c": [
+   "Fren sistemine giden havadaki nemi almak",
+   "Kabine giren havayı temizlemek",
+   "Motora giren havayı soğutmak",
+   "Yakıttaki suyu ayırmak"
+  ],
+  "a": "Hava kurutucu **fren havasındaki nemi** alır; donma ve korozyonu önler."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Kayışların (V kayışı, alternatör kayışı) kontrolünde neye bakılır?",
+  "c": [
+   "Çatlak, aşınma ve gerginliğe",
+   "Renk ve marka uyumuna",
+   "Uzunluğu ve kokusuna",
+   "Üretim tarihi dışında bir şeye bakılmaz"
+  ],
+  "a": "Kayışlarda **çatlak, aşınma ve gerginlik** kontrol edilir."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Yağlama (gresleme) noktalarının düzenli greslenmesinin faydası nedir?",
+  "c": [
+   "Hareketli parçalardaki aşınmayı ve sürtünmeyi azaltır",
+   "Yakıt tüketimini artırır ama motoru korur",
+   "Fren mesafesini uzatır, sürüşü yavaşlatır",
+   "Yalnızca aracın görünümünü iyileştirir"
+  ],
+  "a": "Gresleme **aşınmayı ve sürtünmeyi** azaltır."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Araçta alışılmadık bir ses (vuruntu, tıkırtı) duyulursa ne yapılmalıdır?",
+  "c": [
+   "Kaynağı araştırılmalı, gerekirse serviste kontrol ettirilmelidir",
+   "Radyo sesi açılıp sesin geçmesi beklenmelidir",
+   "Ses kesilene kadar hız artırılmalıdır",
+   "Küçük sesler normaldir, önemsenmemelidir"
+  ],
+  "a": "Alışılmadık ses **arızanın erken belirtisidir**; kontrol ettirilir."
+ }
+]

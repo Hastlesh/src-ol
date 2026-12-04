@@ -1,0 +1,83 @@
+{"id": "tek", "ad": "Araç Tekniği ve Ekonomik Sürüş", "bolum": "ortak", "konular": [
+ {"id": "tek-fren", "ad": "Fren Sistemleri",
+  "hap": [
+   {"b": "Havalı fren", "m": "• Ağır taşıtlarda fren **basınçlı havayla** çalışır.\n• Hava basıncı düşerse uyarı ışığı/sesli ikaz çalışır; basınç çok düşerse **yaylı park freni** devreye girerek aracı durdurur.\n• Hava tanklarındaki **su** düzenli boşaltılmalıdır (kışın donma riski)."},
+   {"b": "ABS ve yavaşlatıcılar", "m": "• **ABS** sert frende tekerleklerin **kilitlenmesini önler**, direksiyon hâkimiyeti korunur.\n• **Motor freni** ve **retarder (yavaşlatıcı)**, uzun yokuş inişlerinde servis frenini rahatlatır.\n• Servis freni sürekli kullanılırsa ısınır ve etkisini kaybeder (**fading**)."}
+  ],
+  "kart": [
+   {"o": "ABS'nin görevi?", "a": "Frende tekerleklerin **kilitlenmesini önlemek**"},
+   {"o": "Uzun yokuş inişinde servis frenini korumak için?", "a": "**Motor freni / retarder** kullanılır"},
+   {"o": "Fren ısınıp etkisini kaybetmesine ne denir?", "a": "**Fading (fren yorulması)**"}
+  ]},
+ {"id": "tek-ekonomik", "ad": "Ekonomik ve Güvenli Sürüş",
+  "hap": [
+   {"b": "Yakıt tasarrufu", "m": "• Motoru **devir saatinin yeşil bölgesinde** (en yüksek tork aralığı) kullan.\n• Mümkün olan **en yüksek vitesle** ve sabit hızla git.\n• **Öngörülü sür**: gereksiz fren ve ani hızlanmadan kaçın.\n• Uzun süre **rölantide bekleme**."},
+   {"b": "Lastik ve bakım", "m": "• **Düşük lastik basıncı** yakıt tüketimini ve lastik aşınmasını artırır.\n• Hava filtresi tıkalıysa motor zorlanır, yakıt artar.\n• Günlük kontrol: lastikler, ışıklar, sıvı seviyeleri, frenler, aynalar."},
+   {"b": "Kör noktalar", "m": "• Ağır taşıtlarda en tehlikeli kör nokta genellikle **sağ yan** ve aracın hemen **önü**dür.\n• Sağa dönüşlerde bisiklet ve yayalara özellikle dikkat et; aynaları doğru ayarla."}
+  ],
+  "kart": [
+   {"o": "Ekonomik sürüşte motor devri?", "a": "Devir saatinin **yeşil bölgesi** (yüksek tork)"},
+   {"o": "Düşük lastik basıncı yakıtı?", "a": "**Artırır**"},
+   {"o": "Kamyonda en tehlikeli kör nokta?", "a": "**Sağ yan** (ve aracın hemen önü)"}
+  ]},
+ {"id": "tek-bakim", "ad": "Bakım ve Arıza Belirtileri",
+  "hap": [
+   {"b": "Uyarı ışıkları", "m": "• **Yağ basıncı** ışığı yanarsa araç güvenli bir yerde **hemen durdurulur** ve motor kapatılır; aksi hâlde motor zarar görür.\n• **Hararet** yükselirse durulur; motor sıcakken **radyatör/genleşme kabı kapağı açılmaz** (kaynar su fışkırır).\n• **Şarj** ışığı yanıyorsa alternatör/kayış arızası olabilir."},
+   {"b": "Günlük kontrol", "m": "• Yola çıkmadan: **lastikler** (basınç, diş, hasar), **ışıklar**, motor yağı, soğutma suyu, fren havası, aynalar, silecekler.\n• Lastik basıncı lastikler **soğukken** ölçülür.\n• Lastik diş derinliği yasal en az **1,6 mm**dir; kış koşullarında daha derin diş gerekir."},
+   {"b": "Turbo ve emisyon", "m": "• Uzun ve yüklü sürüşten sonra motoru hemen kapatmamak, kısa süre **rölantide** çalıştırmak turbonun soğumasına yardımcı olur.\n• **AdBlue (SCR)** egzoz emisyonunu azaltır; biterse motor gücü kısıtlanabilir."}
+  ],
+  "kart": [
+   {"o": "Yağ basıncı ışığı yanarsa?", "a": "**Hemen güvenli yerde dur**, motoru kapat"},
+   {"o": "Motor sıcakken radyatör kapağı?", "a": "**Açılmaz**"},
+   {"o": "Lastik basıncı ne zaman ölçülür?", "a": "Lastikler **soğukken**"},
+   {"o": "Yasal en az diş derinliği?", "a": "**1,6 mm**"}
+  ]},
+ {"id": "tek-dorse", "ad": "Çekici, Dorse ve Denge Sistemleri",
+  "hap": [
+   {"b": "Dorse bağlama", "m": "• Çekici ile dorse **beşinci teker (semer)** ile bağlanır; **kilit pimi/emniyeti** mutlaka kontrol edilir.\n• Hava hortumlarında **kırmızı** hat besleme (acil), **sarı** hat kumanda (servis) hattıdır; elektrik soketi de takılır.\n• Bağlantıdan sonra **dorse ayakları** tamamen kaldırılır."},
+   {"b": "Denge sistemleri", "m": "• **ESP (elektronik denge)** savrulma ve devrilme riskini azaltmak için tekerleklere ayrı ayrı fren uygular.\n• **EBS** elektronik kontrollü fren sistemidir; frenleme tepkisini hızlandırır.\n• Bu sistemler fizik kurallarını aşamaz: virajda **hız** yine düşürülmelidir."},
+   {"b": "Makaslama (jackknife)", "m": "• Çekici frende kilitlenip dorsenin çekiciyi itmesiyle oluşan **makaslama**, en çok **kaygan zeminde ani frende** görülür.\n• Önlem: hızı erken düşürmek, ani fren yapmamak, ABS'yi çalışır tutmak."}
+  ],
+  "kart": [
+   {"o": "Çekici–dorse bağlantı parçası?", "a": "**Beşinci teker (semer)**"},
+   {"o": "Kırmızı hava hortumu?", "a": "**Besleme (acil) hattı**"},
+   {"o": "Sarı hava hortumu?", "a": "**Kumanda (servis) hattı**"},
+   {"o": "Makaslama en çok ne zaman olur?", "a": "**Kaygan zeminde ani frende**"}
+  ]},
+ {"id": "tek-motor", "ad": "Motor ve Güç Aktarma",
+  "hap": [
+   {"b": "Dizel motor", "m": "• Dizel motorda yakıt, sıkıştırılarak ısınan havanın içinde **kendiliğinden** yanar (buji yoktur).\n• Soğukta ilk çalıştırmayı **kızdırma bujileri** kolaylaştırır.\n• **Turbo**, egzoz gazının gücüyle motora daha fazla hava basar; **intercooler** bu havayı soğutur.\n• Soğuk havada dizel yakıt **donabilir (parafinlenme)**; kış dizeli kullanılır, yakıt filtresindeki **su** boşaltılır."},
+   {"b": "Tork, güç ve aktarma", "m": "• **Tork**: motorun döndürme kuvvetidir; yük çekmede belirleyicidir.\n• **Debriyaj**: motorla vites kutusu arasındaki bağlantıyı keser/kurar; ayağı debriyajda tutmak balatayı aşındırır.\n• **Diferansiyel**: virajda iç ve dış tekerleklerin **farklı hızlarda** dönmesini sağlar.\n• **Kardan mili**: hareketi vites kutusundan arka aksa iletir."},
+   {"b": "Yağlama ve soğutma", "m": "• Motor yağı parçaları **yağlar, soğutur, temizler** ve aşınmayı azaltır.\n• Yağ seviyesi araç **düz zemindeyken**, motor durduktan birkaç dakika sonra ölçülür.\n• **Antifriz** soğutma suyunun kışın donmasını önler, yazın kaynamayı geciktirir.\n• **Termostat** motorun çalışma sıcaklığına hızla ulaşmasını ve bu sıcaklıkta kalmasını sağlar."}
+  ],
+  "kart": [
+   {"o": "Dizel motorda yakıt nasıl tutuşur?", "a": "Sıkıştırılıp ısınan havada **kendiliğinden**"},
+   {"o": "Soğukta dizelin çalışmasını kolaylaştıran?", "a": "**Kızdırma bujileri**"},
+   {"o": "Virajda tekerleklerin farklı hızda dönmesini sağlayan?", "a": "**Diferansiyel**"},
+   {"o": "Turbodan gelen havayı soğutan?", "a": "**Intercooler**"},
+   {"o": "Soğutma suyunun donmasını önleyen?", "a": "**Antifriz**"}
+  ]},
+ {"id": "tek-lastik", "ad": "Lastikler ve Kış Koşulları",
+  "hap": [
+   {"b": "Aşınma belirtileri", "m": "• **Düşük basınç**: lastik **kenarlarından** aşınır, ısınır.\n• **Yüksek basınç**: lastik **ortasından** aşınır, yol tutuşu azalır.\n• **Rot-balans bozukluğu**: düzensiz aşınma, direksiyonda titreme ya da çekme.\n• Yan yüzeyde **şişlik/yarık** olan lastik hemen değiştirilir."},
+   {"b": "İkiz lastik ve tekerlek", "m": "• **İkiz lastiklerin** basınçları eşit olmalıdır; aralarına **taş sıkışması** kontrol edilir.\n• Tekerlek değiştirildikten sonra **bijon somunları** kısa bir yol sonunda yeniden kontrol edilir.\n• Lastiğin üretim tarihi **DOT** kodunun son dört hanesindedir: hafta + yıl (ör. **2523** → 2023'ün 25. haftası)."},
+   {"b": "Kış", "m": "• **Kış lastiği** soğukta yumuşak kalan karışımı ve derin dişleriyle karda-buzda daha iyi tutunur.\n• **Kar zinciri** çekiş yapan tekerleklere takılır; zincirle düşük hızda gidilir.\n• Ticari araçlar için kış döneminde kış lastiği kullanma zorunluluğu vardır; dönemi her yıl duyurulan düzenlemelere göre takip edilir."}
+  ],
+  "kart": [
+   {"o": "Lastik kenarlarından aşınıyorsa?", "a": "Basınç **düşük**"},
+   {"o": "Lastik ortasından aşınıyorsa?", "a": "Basınç **yüksek**"},
+   {"o": "DOT 1824 ne demek?", "a": "2024 yılının **18. haftası** üretimi"},
+   {"o": "Kar zinciri hangi tekerleklere?", "a": "**Çekiş yapan** tekerleklere"}
+  ]},
+ {"id": "tek-elektrik", "ad": "Elektrik, Işıklar ve Görüş",
+  "hap": [
+   {"b": "Akü ve takviye", "m": "• Akü kutup başları **temiz ve sıkı** olmalıdır; oksitlenme çalıştırmayı zorlaştırır.\n• Takviye kablosu bağlanırken önce **artı (+) kutuplar** birleştirilir, sonra eksi kablo çalıştırılacak aracın **gövdesine/şasisine** bağlanır.\n• Ağır taşıtlarda genellikle **24 volt** elektrik sistemi bulunur."},
+   {"b": "Sigorta ve ışıklar", "m": "• Atan sigorta **aynı amper değerinde** sigortayla değiştirilir; daha büyük sigorta yangına yol açabilir.\n• Yola çıkmadan **fren (stop) lambaları, sinyaller, farlar ve yan/gabari lambaları** kontrol edilir.\n• Kirli far ve lambalar görme ve görünmeyi azaltır."},
+   {"b": "Görüş", "m": "• Camlar, aynalar ve silecekler temiz ve çalışır olmalıdır.\n• Buğu ve buz çözme sistemi soğuk havada kullanılır; görüş sağlanmadan yola çıkılmaz.\n• **Hız sınırlayıcı** cihaz aracın belirlenen hızı aşmasını engeller; devre dışı bırakılmaz."}
+  ],
+  "kart": [
+   {"o": "Takviyede önce hangi kutuplar?", "a": "**Artı (+)** kutuplar"},
+   {"o": "Atan sigorta nasıl değiştirilir?", "a": "**Aynı amper** değerindekiyle"},
+   {"o": "Ağır taşıtlarda yaygın gerilim?", "a": "**24 volt**"}
+  ]}
+]}

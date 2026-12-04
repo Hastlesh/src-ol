@@ -1,0 +1,761 @@
+[
+ {
+  "k": "ilk-temel",
+  "s": "İlk yardımın temel uygulamaları hangi sırayla ifade edilir?",
+  "c": [
+   "Koruma – Bildirme – Kurtarma",
+   "Kurtarma – Koruma – Bildirme",
+   "Bildirme – Tedavi – Taşıma",
+   "Taşıma – Bildirme – Koruma"
+  ],
+  "a": "İlk yardımın temel uygulamaları **Koruma – Bildirme – Kurtarma (KBK)** şeklindedir."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Aşağıdakilerden hangisi ilk yardımın amaçlarından biri DEĞİLDİR?",
+  "c": [
+   "İlaçla tedavi etmek",
+   "Hayati tehlikeyi ortadan kaldırmak",
+   "Durumun kötüleşmesini önlemek",
+   "İyileşmeyi kolaylaştırmak"
+  ],
+  "a": "İlk yardım **ilaçsız** yapılır; tedavi sağlık personelinin işidir."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "İlk yardımcının olay yerinde ilk düşünmesi gereken hangisidir?",
+  "c": [
+   "Kendi güvenliği ve olay yerinin güvenliği",
+   "Yaralıların eşyaları",
+   "Kazanın kimin hatası olduğu",
+   "Araçların hasarı"
+  ],
+  "a": "İlk yardımcı önce **kendi ve olay yerinin güvenliğini** sağlar; aksi hâlde kendisi de kazazede olabilir."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "112 aranırken aşağıdakilerden hangisi yapılmamalıdır?",
+  "c": [
+   "Görevli söylemeden telefonu kapatmak",
+   "Açık adres vermek",
+   "Yaralı sayısını bildirmek",
+   "Yaralıların durumunu anlatmak"
+  ],
+  "a": "Görevli **gerekli bilgileri alana kadar** telefon kapatılmaz."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Zehirlenme durumlarında danışılabilecek Ulusal Zehir Danışma Merkezi'nin telefon numarası hangisidir?",
+  "c": [
+   "114",
+   "155",
+   "110",
+   "156"
+  ],
+  "a": "**114** Ulusal Zehir Danışma Merkezi'dir (UZEM)."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Sağlıklı bir yetişkinde normal nabız sayısı dakikada kaçtır?",
+  "c": [
+   "60–100",
+   "20–40",
+   "120–160",
+   "160–200"
+  ],
+  "a": "Yetişkinde normal nabız dakikada **60–100** arasıdır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Sağlıklı bir yetişkinde normal solunum sayısı dakikada kaçtır?",
+  "c": [
+   "12–20",
+   "4–8",
+   "30–40",
+   "60–80"
+  ],
+  "a": "Yetişkinde normal solunum dakikada **12–20** arasıdır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Yetişkin bir kazazedede nabız en güvenilir şekilde nereden alınır?",
+  "c": [
+   "Şah damarından (boyun)",
+   "Ayak bileğinden",
+   "Kulak memesinden",
+   "Alından"
+  ],
+  "a": "Yetişkinde nabız **şah damarından (karotis)** alınır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "İlk yardım yaparken eldiven kullanmanın amacı nedir?",
+  "c": [
+   "Kan ve vücut sıvılarıyla bulaşan hastalıklardan korunmak",
+   "Yaralıyı daha sıkı ve kaymadan tutabilmek",
+   "Soğuk havada ellerin üşümesini önlemek",
+   "Yarayı eldivenle silerek temizleyebilmek"
+  ],
+  "a": "Eldiven, **kan yoluyla bulaşan hastalıklara** karşı korur."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Araçtaki ilk yardım çantası için hangisi doğrudur?",
+  "c": [
+   "Eksiksiz ve kullanıma hazır tutulmalıdır",
+   "Yalnızca kış aylarında gereklidir",
+   "Malzemeler kullanılınca yenilenmez",
+   "Bagajın en altında, ulaşılmaz yerde durmalıdır"
+  ],
+  "a": "İlk yardım çantası **eksiksiz, kullanıma hazır ve kolay ulaşılır** olmalıdır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Aşağıdakilerden hangisi araç ilk yardım çantasında bulunması beklenen malzemelerden DEĞİLDİR?",
+  "c": [
+   "Reçeteli ağrı kesici iğne",
+   "Gazlı bez",
+   "Sargı bezi",
+   "Tek kullanımlık eldiven"
+  ],
+  "a": "İlk yardımda **ilaç uygulanmaz**; çantada sargı, gazlı bez, eldiven, makas, üçgen sargı gibi malzemeler bulunur."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Olay yerinde birden fazla yaralı varsa ilk yardımcı öncelikle kime yardım etmelidir?",
+  "c": [
+   "Hayati tehlikesi en yüksek olana (solunum, kanama gibi)",
+   "En yüksek sesle yardım isteyen yaralıya",
+   "Olay yerine en yakın konumdaki yaralıya",
+   "En kolay müdahale edilebilecek hafif yaralıya"
+  ],
+  "a": "Öncelik **hayati tehlikesi** olan, örneğin solunumu olmayan ya da ağır kanaması olan yaralıdır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Sessiz yatan bir yaralının bağıran bir yaralıdan daha öncelikli olabilmesinin nedeni nedir?",
+  "c": [
+   "Bilinci kapalı ve solunumu bozuk olabilir",
+   "Sessiz yaralının acısı daha az olduğu için",
+   "Sessiz yaralının yaşı daha büyük olduğu için",
+   "Bağıran yaralıyı başkası taşıyabileceği için"
+  ],
+  "a": "Bağırabilen yaralının solunumu ve bilinci vardır; **sessiz yaralının hayati tehlikesi** olabilir."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Kalp masajına ne zaman başlanır?",
+  "c": [
+   "Kazazedenin bilinci yok ve normal solunumu yoksa",
+   "Kazazede konuşabiliyorsa",
+   "Kazazedenin yalnızca kolu kırıksa",
+   "Kazazede ayakta duruyorsa"
+  ],
+  "a": "**Bilinç kapalı** ve **normal solunum yoksa** temel yaşam desteğine (kalp masajı) başlanır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Olay yerinde otomatik eksternal defibrilatör (OED) varsa ne yapılmalıdır?",
+  "c": [
+   "Cihazın sesli talimatlarına uyularak kullanılmalıdır",
+   "Kullanılmamalıdır",
+   "Yalnızca doktor gelince açılmalıdır",
+   "Kazazedenin üzerine konup bırakılmalıdır"
+  ],
+  "a": "OED **sesli talimatlarla** yönlendirir; varsa temel yaşam desteğiyle birlikte kullanılır."
+ },
+ {
+  "k": "ilk-temel",
+  "s": "Kalp masajı ne zamana kadar sürdürülür?",
+  "c": [
+   "Sağlık ekibi gelene, kazazede normal nefes alana ya da ilk yardımcı tükenene kadar",
+   "İlk 30 bası tamamlanınca bırakılır",
+   "Kazazedenin yüz rengi değişince bırakılır",
+   "En fazla iki dakika sürdürülür"
+  ],
+  "a": "Kalp masajı **sağlık ekibi gelene**, kazazede **normal solumaya başlayana** ya da ilk yardımcı **tükenene** kadar sürdürülür."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kazazedeyi araç içinden çıkarmak ne zaman gerekir?",
+  "c": [
+   "Yangın, patlama gibi hayati tehlike varsa",
+   "Her kazada hemen",
+   "Yaralı rahatsız olduğunu söylediğinde",
+   "Fotoğraf çekmek için"
+  ],
+  "a": "Araç içindeki yaralı, ancak **hayati tehlike** (yangın vb.) varsa ve mümkünse **Rautek** ile çıkarılır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kaza yerinde sızıntı ya da yangın riski varken yapılmaması gereken hangisidir?",
+  "c": [
+   "Sigara içmek",
+   "Motoru durdurmak",
+   "Kontağı kapatmak",
+   "Çevredekileri uzaklaştırmak"
+  ],
+  "a": "Yakıt sızıntısı olan yerde **sigara ve ateş** büyük yangına yol açabilir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kaza yerinde bilinci açık bir yaralıya ilk yardımcı nasıl yaklaşmalıdır?",
+  "c": [
+   "Kendini tanıtıp sakinleştirmeli, yardım geldiğini söylemelidir",
+   "Yaralıyı korkutacak bilgiler vermelidir",
+   "Yaralıya su ve yiyecek vermelidir",
+   "Yaralıyı hemen ayağa kaldırmalıdır"
+  ],
+  "a": "Bilinci açık yaralı **sakinleştirilir**, yalnız bırakılmaz; ağızdan bir şey verilmez."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kazazedeye ağızdan su ya da yiyecek verilmesi hakkında hangisi doğrudur?",
+  "c": [
+   "Verilmemelidir; ameliyat gerekebilir ve kusma ile boğulma riski vardır",
+   "Susuzluk şoku önlemek için bol su verilmelidir",
+   "Bilinç açıksa şekerli yiyecek mutlaka verilmelidir",
+   "Isınması için sıcak çay ya da kahve verilmelidir"
+  ],
+  "a": "Yaralıya ağızdan **bir şey verilmez**; ameliyat gerekebilir ve boğulma riski vardır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kanayan bir yaraya bastırılan sargı kanla ıslanırsa ne yapılmalıdır?",
+  "c": [
+   "İlk sargı kaldırılmadan üzerine yeni sargı eklenip baskıya devam edilmelidir",
+   "İlk sargı çıkarılıp yara temizlendikten sonra yenisi konmalıdır",
+   "Baskı bırakılıp kanın kendiliğinden durması beklenmelidir",
+   "Islak sargı sıkılarak yaraya tekrar bastırılmalıdır"
+  ],
+  "a": "İlk sargı **kaldırılmaz** (pıhtı bozulur); üzerine yeni sargı eklenip **baskı sürdürülür**."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Açık kırıkta kemik dışarı çıkmışsa ne yapılmalıdır?",
+  "c": [
+   "Kemik içeri itilmeden yaranın üzeri temiz bezle örtülüp bölge sabitlenmelidir",
+   "Kemik yerine itilip bölge sıkıca sarılmalıdır",
+   "Yara açık bırakılıp bölge hareket ettirilmelidir",
+   "Kemik çevresi ovularak kan dolaşımı sağlanmalıdır"
+  ],
+  "a": "Açık kırıkta kemik **içeri itilmez**; yara temiz bezle örtülür ve bölge **sabitlenir**."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kafa travması geçiren yaralının kulağından kanlı-sulu sıvı geliyorsa ne düşünülmelidir?",
+  "c": [
+   "Kafatası tabanı kırığı olabilir, akıntı tıkanmamalıdır",
+   "Kulak iltihabı belirtisidir, kulak temizlenmelidir",
+   "Akıntı pamukla sıkıca tıkanıp baş yukarı kaldırılmalıdır",
+   "Kulak zarı yırtığıdır, kişi uyutulup dinlendirilmelidir"
+  ],
+  "a": "Kulaktan ya da burundan kanlı-sulu gelmesi **kafatası kırığı** belirtisi olabilir; **tıkanmaz**, 112 aranır."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Göğsüne cisim batmış bir yaralıda doğru uygulama hangisidir?",
+  "c": [
+   "Cisim çıkarılmadan çevresi sabitlenmelidir",
+   "Cisim hızla çekilip çıkarılmalıdır",
+   "Cisim içeri doğru itilmelidir",
+   "Yara üzerine su dökülmelidir"
+  ],
+  "a": "Batan cisim **çıkarılmaz**; çıkarılırsa kanama artar. Çevresi sabitlenir."
+ },
+ {
+  "k": "ilk-kaza",
+  "s": "Kaza yerinde yaralıları sıcak tutmak neden önemlidir?",
+  "c": [
+   "Şokun ağırlaşmasını önlemek için",
+   "Uyumalarını sağlamak için",
+   "Kanamayı artırmak için",
+   "Hiçbir önemi yoktur"
+  ],
+  "a": "Isı kaybı **şoku ağırlaştırır**; yaralının üzeri örtülür."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Bayılan kişiye ilk yardımda hangisi doğrudur?",
+  "c": [
+   "Sırtüstü yatırılıp bacakları yaklaşık 30 cm yükseltilir",
+   "Oturtulup başı dizlerine bastırılır",
+   "Yüzüne tokat atılır",
+   "Hemen su içirilir"
+  ],
+  "a": "Bayılmada kişi **sırtüstü yatırılır**, bacaklar **30 cm** kaldırılır, sıkan giysiler gevşetilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Kas ya da eklem burkulmasında ilk yardım hangisidir?",
+  "c": [
+   "Bölge hareket ettirilmeden dinlendirilip soğuk uygulanması",
+   "Bölgenin sıcak suyla ovularak ısıtılması",
+   "Bölgeye güçlü masaj yapılarak gevşetilmesi",
+   "Kişinin ağrı geçene kadar yürütülmesi"
+  ],
+  "a": "Burkulmada bölge **dinlendirilir**, **soğuk** uygulanır ve yükseltilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Boyun yaralanması şüphesi olan kazazedede baş-boyun-gövde ekseni neden korunur?",
+  "c": [
+   "Omurilik hasarının ağırlaşmasını önlemek için",
+   "Kazazedenin rahat etmesi için",
+   "Kanamayı artırmak için",
+   "Hiçbir önemi yoktur"
+  ],
+  "a": "Eksen bozulursa **omurilik** zarar görüp kalıcı felç gelişebilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Yetişkinde soluk yolu tıkanmasında kişi öksürebiliyorsa ne yapılmalıdır?",
+  "c": [
+   "Öksürmeye teşvik edilmelidir",
+   "Hemen Heimlich yapılmalıdır",
+   "Sırtına sertçe vurulup yatırılmalıdır",
+   "Su içirilmelidir"
+  ],
+  "a": "Kısmi tıkanmada kişi **öksürmeye teşvik edilir**; öksürük etkisizse Heimlich uygulanır."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Heimlich manevrasında bası nereye uygulanır?",
+  "c": [
+   "Göbek ile göğüs kemiğinin ucu arasına, içeri ve yukarı doğru",
+   "Göğüs kafesinin sol tarafına, kalbin üzerine doğru",
+   "Sırtın alt kısmına, bel omurlarının üzerine",
+   "Boynun ön kısmına, gırtlağın hemen altına"
+  ],
+  "a": "Bası **göbeğin biraz üstüne**, içeri ve yukarı doğru uygulanır."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Şok pozisyonunda kazazedenin bacakları neden yükseltilir?",
+  "c": [
+   "Kanın hayati organlara gitmesine yardımcı olmak için",
+   "Bacaklardaki kanamanın hızla durması için",
+   "Kazazedenin daha rahat uyuyabilmesi için",
+   "Bacak kırıklarının kendiliğinden düzelmesi için"
+  ],
+  "a": "Bacakların yükseltilmesi kanın **beyin ve kalbe** yönelmesine yardımcı olur (kırık şüphesi yoksa)."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Turnike uygulandıysa hangisi yapılmalıdır?",
+  "c": [
+   "Uygulama saati not edilmeli ve sağlık ekibine bildirilmelidir",
+   "Turnike sık sık gevşetilmelidir",
+   "Turnikenin üzeri tamamen kapatılmalıdır",
+   "Turnike dirsek ve diz eklemine uygulanmalıdır"
+  ],
+  "a": "Turnikenin **uygulama saati** kaydedilir; sağlık ekibine bildirilir."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Bilinci kapalı bir kazazedede soluk yolunu açmak için ne yapılır?",
+  "c": [
+   "Baş geriye, çene yukarı pozisyonu verilir (travma yoksa)",
+   "Baş öne, çene göğse doğru eğilir",
+   "Kazazede oturtulup başı dizlerine yaslanır",
+   "Ağza su dökülerek dilin geriye kaçması önlenir"
+  ],
+  "a": "Travma şüphesi yoksa **baş-çene pozisyonu** ile dil geriye kaçmaz, soluk yolu açılır."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Koma pozisyonunun en önemli faydası nedir?",
+  "c": [
+   "Dilin geriye kaçmasını ve kusmukla boğulmayı önlemek",
+   "Kanamanın durmasını sağlamak ve şoku önlemek",
+   "Kırık uzuvları hareketsiz tutup düzeltmek",
+   "Kazazedenin daha çabuk uyanmasını sağlamak"
+  ],
+  "a": "Yan yatış, **soluk yolunu açık** tutar ve **kusmukla boğulmayı** önler."
+ },
+ {
+  "k": "ilk-durum",
+  "s": "Elektrik çarpmasında akım kesilemiyorsa kazazede nasıl uzaklaştırılır?",
+  "c": [
+   "Kuru tahta gibi iletken olmayan bir cisimle",
+   "Kuru olduğu sürece çıplak elle, hızla çekerek",
+   "Islak bir bezle kavrayıp kendine doğru çekerek",
+   "Metal bir çubukla uzaktan iterek"
+  ],
+  "a": "Akım kesilemiyorsa **kuru tahta, plastik** gibi iletken olmayan cisimlerle uzaklaştırılır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Aşağıdakilerden hangisi kalp krizi belirtisi olabilir?",
+  "c": [
+   "Göğüste baskı, sol kola ve çeneye yayılan ağrı, soğuk terleme",
+   "Ayak bileğinde şişlik ve kızarıklık",
+   "Kulak çınlaması, hapşırma ve burun akıntısı",
+   "Midede yanma ve bol esneme"
+  ],
+  "a": "**Göğüste baskı/sıkışma**, kola-çeneye yayılan ağrı ve soğuk terleme kalp krizi belirtisidir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Kalp krizi şüphesi olan kişiye ilk yardımda hangisi doğrudur?",
+  "c": [
+   "Dinlendirilir, rahat ettiği (genellikle yarı oturur) pozisyon verilir ve 112 aranır",
+   "Hastaneye kadar yürütülerek hareket ettirilir",
+   "Rahatlaması için sırtüstü düz yatırılıp su içirilir",
+   "Kan dolaşımı için merdiven çıkartılır"
+  ],
+  "a": "Kişi **hareket ettirilmez**, yarı oturur pozisyonda dinlendirilir, **112** aranır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Aşağıdakilerden hangisi inme (felç) belirtisidir?",
+  "c": [
+   "Yüzde kayma, bir kolda güçsüzlük ve konuşma bozukluğu",
+   "Mide yanması",
+   "Ayakta karıncalanma olmadan hafif yorgunluk",
+   "Hapşırma"
+  ],
+  "a": "**Yüzde kayma, kolda güçsüzlük, konuşma bozukluğu** inme belirtisidir; hemen 112."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "İnme şüphesinde zamanın önemi nedir?",
+  "c": [
+   "Tedaviye ne kadar erken başlanırsa kalıcı hasar o kadar azalır",
+   "Belirtiler geçene kadar beklemek gerekir, acele edilmez",
+   "Tedaviye ertesi gün başlamak sonucu değiştirmez",
+   "Zaman yalnızca kalp krizinde önemlidir, inmede değil"
+  ],
+  "a": "İnmede **her dakika önemlidir**; erken tedavi kalıcı hasarı azaltır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Nöbet (havale) geçiren kişiye yapılması gereken hangisidir?",
+  "c": [
+   "Çevresindeki tehlikeli eşyalar uzaklaştırılır, zorla tutulmaz",
+   "Ağzına kaşık sokulup dili tutulur",
+   "Kollarından ve bacaklarından sıkıca tutulur",
+   "Kendine gelmesi için üzerine su dökülür"
+  ],
+  "a": "Nöbette kişi **zorla tutulmaz**, ağzına bir şey sokulmaz; çevre güvenli hâle getirilir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Nöbet sona erdikten sonra bilinci kapalı ama solunumu olan kişiye ne yapılır?",
+  "c": [
+   "Koma (yan yatış) pozisyonu verilir",
+   "Ayağa kaldırılıp yürütülür",
+   "Sırtüstü yatırılıp su içirilir",
+   "Yüzüstü yatırılıp yalnız bırakılır"
+  ],
+  "a": "Nöbet sonrası solunumu olan kişiye **koma pozisyonu** verilir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Şeker hastası olduğu bilinen, bilinci açık ama terlemiş ve titreyen kişiye ne verilebilir?",
+  "c": [
+   "Şekerli içecek veya şeker",
+   "Tuzlu su",
+   "Alkollü içecek",
+   "Hiçbir şey; bilinç açıkken bile verilmez"
+  ],
+  "a": "Kan şekeri düşmesinde bilinç açıksa **şekerli içecek** verilir; bilinç kapalıysa ağızdan bir şey verilmez."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Ağızdan zehirlenmelerde aşağıdakilerden hangisi yapılmamalıdır?",
+  "c": [
+   "Kişiyi kusturmaya çalışmak",
+   "112'yi ya da 114'ü aramak",
+   "Zehirli maddenin ambalajını saklamak",
+   "Kişinin solunumunu izlemek"
+  ],
+  "a": "Zehirlenmede **kusturulmaz**; yakıcı madde yemek borusunu tekrar yakabilir, bilinç bulanıksa boğulma riski vardır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Zehirlenmede maddenin ambalajının saklanması neden önemlidir?",
+  "c": [
+   "Sağlık ekibinin maddeyi tanıyıp doğru müdahale etmesi için",
+   "Ambalajın çöpe atılıp ortamın temizlenmesi için",
+   "Maddenin ücretinin iade alınabilmesi için",
+   "Ambalajın saklanmasının bir önemi yoktur"
+  ],
+  "a": "Ambalaj **zehrin türünü** gösterir; doğru tedavi için gereklidir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Karbonmonoksit zehirlenmesinin sürücüler için yaygın nedeni hangisidir?",
+  "c": [
+   "Kapalı ya da kötü havalandırılan ortamda çalışan motor veya soba",
+   "Açık havada uzun süre yürüyüş yapmak",
+   "Gün boyunca az su içmek",
+   "Güneş altında uzun süre araç kullanmak"
+  ],
+  "a": "Karbonmonoksit **kokusuz** bir gazdır; kapalı alanda çalışan motor ya da sobadan kaynaklanır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Karbonmonoksit zehirlenmesinden şüphelenilen kişiye ilk yapılacak nedir?",
+  "c": [
+   "Kendi güvenliğini sağlayarak kişiyi hemen temiz havaya çıkarmak",
+   "Kişiyi ortamda yatırıp uyumasını sağlamak",
+   "Pencereleri kapatıp kişinin ısınmasını sağlamak",
+   "Kişiye sıcak kahve içirip ortamda bekletmek"
+  ],
+  "a": "Kişi **temiz havaya** çıkarılır; ilk yardımcı da gazdan etkilenmemeye dikkat eder."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Kışın kabinde motor çalışır hâlde uyumanın tehlikesi nedir?",
+  "c": [
+   "Egzoz kaçağı varsa karbonmonoksit zehirlenmesi",
+   "Motorun soğuyup sabah çalışmaması",
+   "Akünün aşırı dolması ve patlaması",
+   "Yakıt tüketiminin bir miktar artması dışında tehlike yoktur"
+  ],
+  "a": "Egzoz kaçağında **karbonmonoksit** kabine dolabilir; bu gaz kokusuzdur ve öldürücüdür."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Sıcak çarpması geçiren kişiye ilk yardımda hangisi doğrudur?",
+  "c": [
+   "Serin bir yere alınır, giysileri gevşetilir, ıslak bezle serinletilir",
+   "Güneş altında bekletilip bol terlemesi sağlanır",
+   "Üşümemesi için üzeri kalın battaniyeyle örtülür",
+   "Kendine gelmesi için sıcak içecek verilir"
+  ],
+  "a": "Sıcak çarpmasında kişi **serinletilir**; bilinci açıksa su içirilebilir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Soğukta donma olan bölgeye ilk yardımda hangisi YANLIŞTIR?",
+  "c": [
+   "Donmuş bölgeyi kar ya da elle ovmak",
+   "Kişiyi ılık bir ortama almak",
+   "Islak giysileri çıkarmak",
+   "Kişiyi battaniyeyle örtmek"
+  ],
+  "a": "Donmuş bölge **ovulmaz**; doku zarar görür. Kişi ılık ortama alınır ve kuru tutulur."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Vücut ısısının aşırı düşmesine (hipotermi) karşı ilk yardımda hangisi yapılır?",
+  "c": [
+   "Kişi ılık ortama alınıp kuru battaniyeyle sarılır",
+   "Kişi soğuk suyla yıkanıp kan dolaşımı hızlandırılır",
+   "Kişiye ısınması için alkollü içecek verilir",
+   "Kişi dışarıda hızlı yürütülerek ısıtılır"
+  ],
+  "a": "Hipotermide kişi **ılık ortama** alınır, ıslak giysiler çıkarılır, **kuru örtüyle** sarılır; alkol verilmez."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Göze toz ya da küçük bir cisim kaçtığında ne yapılmalıdır?",
+  "c": [
+   "Göz ovulmadan bol temiz suyla yıkanmalıdır",
+   "Göz sertçe ovulmalıdır",
+   "Cisim sivri bir uçla çıkarılmalıdır",
+   "Göze yağ damlatılmalıdır"
+  ],
+  "a": "Göz **ovulmaz**; bol temiz suyla yıkanır. Batmış cisim çıkarılmaz."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Gözüne kimyasal madde sıçrayan kişiye ilk yardım hangisidir?",
+  "c": [
+   "Göz bol akan suyla uzun süre yıkanmalıdır",
+   "Göz kapatılıp beklenmelidir",
+   "Göze süt damlatılmalıdır",
+   "Göz ovulmalıdır"
+  ],
+  "a": "Kimyasal temasında göz **bol akan suyla uzun süre** yıkanır ve 112 aranır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Köpek ısırığında ilk yardım hangisidir?",
+  "c": [
+   "Yara bol sabunlu suyla yıkanır ve kişi kuduz riskine karşı sağlık kuruluşuna yönlendirilir",
+   "Yara hemen sıkıca dikilip kapatılır, başka işlem gerekmez",
+   "Kanaması durursa yara önemsenmez",
+   "Yaraya kanamayı durdurmak için toprak ya da kül sürülür"
+  ],
+  "a": "Isırık yarası **sabunlu suyla yıkanır**; **kuduz** riskine karşı sağlık kuruluşuna gidilir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Arı sokmasından sonra yüzde-dudakta şişme ve nefes darlığı başlarsa ne düşünülmelidir?",
+  "c": [
+   "Ciddi alerjik tepki; hemen 112 aranmalıdır",
+   "Normal bir durumdur",
+   "Bölgeye sıcak uygulanmalıdır",
+   "Kişi uyutulmalıdır"
+  ],
+  "a": "Nefes darlığı ve şişlik **ağır alerjik tepkidir**; hayati tehlike vardır, 112 aranır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Burun kanamasında hangisi YANLIŞTIR?",
+  "c": [
+   "Başı geriye yatırmak",
+   "Başı hafif öne eğmek",
+   "Burun kanatlarına bastırmak",
+   "Soğuk uygulama yapmak"
+  ],
+  "a": "Baş geriye yatırılırsa kan **yutulur**; baş öne eğilir."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Yanıkta oluşan su kabarcıkları için hangisi doğrudur?",
+  "c": [
+   "Patlatılmamalıdır",
+   "İğneyle patlatılmalıdır",
+   "Üzerine yağ sürülmelidir",
+   "Kesilerek temizlenmelidir"
+  ],
+  "a": "Kabarcıklar **patlatılmaz**; enfeksiyon riskini artırır."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Yanık bölgedeki yapışmış giysi ne yapılmalıdır?",
+  "c": [
+   "Zorla çıkarılmamalı, çevresinden kesilmelidir",
+   "Hızla çekilerek çıkarılmalıdır",
+   "Üzerine yağ dökülerek yumuşatılıp çıkarılmalıdır",
+   "Giysi ıslatılıp derideki yanıkla birlikte soyulmalıdır"
+  ],
+  "a": "Yanığa yapışmış giysi **çekilmez**; deri zarar görür."
+ },
+ {
+  "k": "ilk-ozel",
+  "s": "Yanık bölgesindeki yüzük, saat gibi takılar için ne yapılmalıdır?",
+  "c": [
+   "Şişme başlamadan çıkarılmalıdır",
+   "Asla çıkarılmamalıdır",
+   "Daha sıkı takılmalıdır",
+   "Üzerine buz konmalıdır"
+  ],
+  "a": "Yanık bölgesi **şişer**; takılar şişme başlamadan çıkarılır."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Uyku apnesi gibi uyku bozukluğu olan sürücüde hangi risk artar?",
+  "c": [
+   "Gün içinde uyuklama ve mikro uyku",
+   "Yakıt tüketimi",
+   "Lastik aşınması",
+   "Hız sınırlayıcı arızası"
+  ],
+  "a": "Uyku bozukluğu **gündüz uyuklamasına** ve **mikro uykuya** yol açar; tedavi edilmelidir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Sürücünün düzenli göz muayenesi yaptırması neden önemlidir?",
+  "c": [
+   "Görme kusurları tehlikeleri geç fark etmeye yol açar",
+   "Takograf kartının yenilenmesi için zorunlu olduğu için",
+   "Gece sürüşünde yakıt tüketimini azalttığı için",
+   "Göz rengi trafik denetimlerinde kontrol edildiği için"
+  ],
+  "a": "İyi görme **güvenli sürüşün** temelidir; kusurlar gözlükle düzeltilir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Güneşli havada göz kamaşmasını azaltmak için hangisi doğrudur?",
+  "c": [
+   "Kaliteli güneş gözlüğü ve güneşlik kullanmak",
+   "Gözleri kısarak ve camı aralayarak sürmek",
+   "Ön camı yansımayı azaltmak için hafif kirli bırakmak",
+   "Farları kapatıp gösterge ışıklarını kısmak"
+  ],
+  "a": "**Güneş gözlüğü ve güneşlik** göz kamaşmasını azaltır; gece güneş gözlüğü kullanılmaz."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Gece sürüşünde güneş gözlüğü kullanmak hakkında hangisi doğrudur?",
+  "c": [
+   "Görüşü azalttığı için kullanılmamalıdır",
+   "Karşıdan gelen farlara karşı mutlaka kullanılmalıdır",
+   "Görüşü artırır",
+   "Fark etmez"
+  ],
+  "a": "Gece güneş gözlüğü **görüşü azaltır**; kullanılmaz."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Uzun süre oturarak çalışan sürücüde hangi sağlık sorunları sık görülür?",
+  "c": [
+   "Bel-boyun ağrıları ve dolaşım sorunları",
+   "Göz renginin değişmesi",
+   "Saç dökülmesi kesin olarak",
+   "Kulak çınlaması kesin olarak"
+  ],
+  "a": "Uzun süre oturma **bel-boyun ağrısı** ve **dolaşım** sorunlarına yol açar; molada hareket önemlidir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Sürüş sırasında yeterli su içmemenin etkisi nedir?",
+  "c": [
+   "Yorgunluk, baş ağrısı ve dikkat azalması",
+   "Daha dinç ve dikkatli olunması",
+   "Tepki süresinin kısalması",
+   "Mola ihtiyacının azalması"
+  ],
+  "a": "Susuzluk **yorgunluk ve dikkat kaybına** yol açar."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Enerji içeceklerinin yorgunluğa etkisi için hangisi doğrudur?",
+  "c": [
+   "Geçici etki yapar, uykunun yerini tutmaz",
+   "Uykunun yerini tamamen tutar",
+   "Yorgunluğu kalıcı olarak giderir",
+   "Mikro uykuyu kesin önler"
+  ],
+  "a": "Kafein **geçici** etki yapar; yorgunluğun tek çözümü **uyku ve dinlenmedir**."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Soğuk algınlığı ilacı kullanan sürücü neye dikkat etmelidir?",
+  "c": [
+   "Bazı ilaçların uyku hâli yapabileceğine",
+   "İlacın yakıt tüketimini artırdığına",
+   "İlacın görmeyi kesin iyileştirdiğine",
+   "Hiçbir şeye"
+  ],
+  "a": "Soğuk algınlığı ve alerji ilaçlarının bir kısmı **uyku hâli** yapar; prospektüs okunur."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Sigara içmenin sürücü sağlığına etkisi için hangisi doğrudur?",
+  "c": [
+   "Kalp-damar hastalıkları riskini artırır, kapalı kabinde hava kalitesini bozar",
+   "Dikkati artırır, yorgunluğu kalıcı olarak giderir",
+   "Kapalı kabinde hava kalitesini etkilemez",
+   "Yalnızca yolcuları etkiler, sürücüye etkisi yoktur"
+  ],
+  "a": "Sigara **kalp-damar** riskini artırır; kapalı kabinde havayı kirletir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Gürültülü ortamda uzun süre çalışmanın sürücüye etkisi hangisidir?",
+  "c": [
+   "Yorgunluğu ve stresi artırır, işitmeyi bozabilir",
+   "Uykuyu açar ve dikkati artırır",
+   "Tepki süresini kısaltır",
+   "Kısa sürede alışıldığı için hiçbir etkisi yoktur"
+  ],
+  "a": "Gürültü **yorgunluk ve stresi** artırır; uzun vadede işitmeye zarar verir."
+ },
+ {
+  "k": "ilk-saglik",
+  "s": "Vardiyalı ve gece çalışan sürücüler için en doğru uyku düzeni hangisidir?",
+  "c": [
+   "Mümkün olduğunca düzenli, karanlık ve sessiz ortamda yeterli uyku",
+   "Uykuyu hafta sonuna toplu olarak bırakmak",
+   "Uyku yerine bol kafeinli içecek tüketmek",
+   "Gece boyunca ara vermeden çalışıp gündüz kısa şekerleme yapmak"
+  ],
+  "a": "**Düzenli ve kaliteli uyku**, gece çalışan sürücülerde yorgunluğu azaltır."
+ }
+]

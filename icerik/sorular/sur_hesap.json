@@ -1,0 +1,2378 @@
+[
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 30 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "56 saat",
+   "45 saat",
+   "60 saat",
+   "34 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 30 = 60; bu 56'dan büyük olduğu için haftalık sınır geçerlidir: **56 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 31 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "56 saat",
+   "63 saat",
+   "60 saat",
+   "45 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 31 = 59; bu 56'dan büyük olduğu için haftalık sınır geçerlidir: **56 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 32 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "56 saat",
+   "60 saat",
+   "45 saat",
+   "62 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 32 = 58; bu 56'dan büyük olduğu için haftalık sınır geçerlidir: **56 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 33 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "56 saat",
+   "34 saat",
+   "33 saat",
+   "53 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 33 = 57; bu 56'dan büyük olduğu için haftalık sınır geçerlidir: **56 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 34 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "56 saat",
+   "60 saat",
+   "52 saat",
+   "45 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 34 = 56 → en fazla **56 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 35 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "55 saat",
+   "56 saat",
+   "34 saat",
+   "60 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 35 = 55 → en fazla **55 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 36 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "54 saat",
+   "45 saat",
+   "58 saat",
+   "60 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 36 = 54 → en fazla **54 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 37 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "53 saat",
+   "34 saat",
+   "37 saat",
+   "56 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 37 = 53 → en fazla **53 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 38 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "52 saat",
+   "60 saat",
+   "48 saat",
+   "56 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 38 = 52 → en fazla **52 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 39 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "51 saat",
+   "34 saat",
+   "47 saat",
+   "55 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 39 = 51 → en fazla **51 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 40 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "50 saat",
+   "56 saat",
+   "54 saat",
+   "34 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 40 = 50 → en fazla **50 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 41 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "49 saat",
+   "53 saat",
+   "41 saat",
+   "45 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 41 = 49 → en fazla **49 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 42 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "48 saat",
+   "45 saat",
+   "34 saat",
+   "44 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 42 = 48 → en fazla **48 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 43 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "47 saat",
+   "34 saat",
+   "43 saat",
+   "56 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 43 = 47 → en fazla **47 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 44 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "46 saat",
+   "56 saat",
+   "50 saat",
+   "42 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 44 = 46 → en fazla **46 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 45 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "45 saat",
+   "56 saat",
+   "49 saat",
+   "41 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 45 = 45 → en fazla **45 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 46 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "44 saat",
+   "56 saat",
+   "40 saat",
+   "48 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 46 = 44 → en fazla **44 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 47 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "43 saat",
+   "60 saat",
+   "45 saat",
+   "56 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 47 = 43 → en fazla **43 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 48 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "42 saat",
+   "56 saat",
+   "60 saat",
+   "38 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 48 = 42 → en fazla **42 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 49 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "41 saat",
+   "56 saat",
+   "34 saat",
+   "49 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 49 = 41 → en fazla **41 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 50 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "40 saat",
+   "44 saat",
+   "56 saat",
+   "36 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 50 = 40 → en fazla **40 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 51 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "39 saat",
+   "51 saat",
+   "43 saat",
+   "56 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 51 = 39 → en fazla **39 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 52 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "38 saat",
+   "45 saat",
+   "56 saat",
+   "42 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 52 = 38 → en fazla **38 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 53 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "37 saat",
+   "53 saat",
+   "41 saat",
+   "33 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 53 = 37 → en fazla **37 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 54 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "36 saat",
+   "54 saat",
+   "60 saat",
+   "34 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 54 = 36 → en fazla **36 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 55 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "35 saat",
+   "31 saat",
+   "60 saat",
+   "34 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 55 = 35 → en fazla **35 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta toplam 56 saat araç kullandı. Bu hafta en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "34 saat",
+   "38 saat",
+   "45 saat",
+   "30 saat"
+  ],
+  "a": "Haftalık sınır **56 saat**, iki haftalık sınır **90 saat**. 90 − 56 = 34 → en fazla **34 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 5 saat araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "4 saat",
+   "6 saat",
+   "3 saat 30 dakika",
+   "5 saat"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 5 saat = **4 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 5 saat araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "5 saat",
+   "6 saat",
+   "5 saat 30 dakika",
+   "4 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 5 saat = **5 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 5 saat 30 dakika araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "3 saat 30 dakika",
+   "3 saat",
+   "5 saat 30 dakika",
+   "4 saat 30 dakika"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 5 saat 30 dakika = **3 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 5 saat 30 dakika araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "4 saat 30 dakika",
+   "5 saat",
+   "5 saat 30 dakika",
+   "4 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 5 saat 30 dakika = **4 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 6 saat araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "3 saat",
+   "2 saat 30 dakika",
+   "4 saat",
+   "5 saat"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 6 saat = **3 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 6 saat araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "4 saat",
+   "3 saat",
+   "4 saat 30 dakika",
+   "5 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 6 saat = **4 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 6 saat 30 dakika araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "2 saat 30 dakika",
+   "2 saat",
+   "4 saat 30 dakika",
+   "3 saat 30 dakika"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 6 saat 30 dakika = **2 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 6 saat 30 dakika araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "3 saat 30 dakika",
+   "3 saat",
+   "4 saat 30 dakika",
+   "4 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 6 saat 30 dakika = **3 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 7 saat araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "2 saat",
+   "1 saat 30 dakika",
+   "3 saat",
+   "4 saat"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 7 saat = **2 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 7 saat araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "3 saat",
+   "3 saat 30 dakika",
+   "2 saat 30 dakika",
+   "4 saat 30 dakika"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 7 saat = **3 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 7 saat 30 dakika araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "1 saat 30 dakika",
+   "2 saat",
+   "3 saat 30 dakika",
+   "2 saat 30 dakika"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 7 saat 30 dakika = **1 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 7 saat 30 dakika araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "2 saat 30 dakika",
+   "3 saat 30 dakika",
+   "2 saat",
+   "3 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 7 saat 30 dakika = **2 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 8 saat araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "1 saat",
+   "4 saat 30 dakika",
+   "1 saat 30 dakika",
+   "2 saat"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 8 saat = **1 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 8 saat araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "2 saat",
+   "4 saat 30 dakika",
+   "1 saat 30 dakika",
+   "3 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 8 saat = **2 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 8 saat 30 dakika araç kullandı. Bu hafta iki uzatma hakkını da kullandı. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "30 dakika",
+   "1 saat 30 dakika",
+   "1 saat",
+   "2 saat 30 dakika"
+  ],
+  "a": "Günlük sınır **9 saat**: 9 saat − 8 saat 30 dakika = **30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 8 saat 30 dakika araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "1 saat 30 dakika",
+   "4 saat 30 dakika",
+   "2 saat 30 dakika",
+   "1 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 8 saat 30 dakika = **1 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bugün 9 saat araç kullandı. Bu hafta günlük sürüşü 10 saate uzatma hakkını henüz hiç kullanmadı ve bugün kullanacak. Bugün en fazla ne kadar daha araç kullanabilir?",
+  "c": [
+   "1 saat",
+   "1 saat 30 dakika",
+   "30 dakika",
+   "2 saat"
+  ],
+  "a": "Günlük sınır uzatmalı günde **10 saat**: 10 saat − 9 saat = **1 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 04:00'te yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "08:30",
+   "13:00",
+   "07:00",
+   "10:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 04:00 + 4 saat 30 dakika = **08:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 04:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "09:00",
+   "10:30",
+   "08:30",
+   "13:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 04:30 + 4 saat 30 dakika = **09:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 05:00'te yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "09:30",
+   "08:00",
+   "09:00",
+   "11:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 05:00 + 4 saat 30 dakika = **09:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 05:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "10:00",
+   "09:30",
+   "11:30",
+   "08:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 05:30 + 4 saat 30 dakika = **10:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 06:00'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "10:30",
+   "12:00",
+   "11:00",
+   "10:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 06:00 + 4 saat 30 dakika = **10:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 06:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "11:00",
+   "15:30",
+   "10:30",
+   "09:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 06:30 + 4 saat 30 dakika = **11:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 07:00'de yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "11:30",
+   "11:00",
+   "16:00",
+   "12:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 07:00 + 4 saat 30 dakika = **11:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 07:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "12:00",
+   "16:30",
+   "12:30",
+   "11:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 07:30 + 4 saat 30 dakika = **12:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 08:00'de yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "12:30",
+   "14:00",
+   "12:00",
+   "13:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 08:00 + 4 saat 30 dakika = **12:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 08:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "13:00",
+   "13:30",
+   "11:30",
+   "12:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 08:30 + 4 saat 30 dakika = **13:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 09:00'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "13:30",
+   "15:00",
+   "18:00",
+   "12:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 09:00 + 4 saat 30 dakika = **13:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 09:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "14:00",
+   "14:30",
+   "13:30",
+   "18:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 09:30 + 4 saat 30 dakika = **14:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 10:00'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "14:30",
+   "13:00",
+   "15:00",
+   "19:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 10:00 + 4 saat 30 dakika = **14:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 10:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "15:00",
+   "16:30",
+   "13:30",
+   "14:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 10:30 + 4 saat 30 dakika = **15:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 11:00'de yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "15:30",
+   "15:00",
+   "14:00",
+   "17:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 11:00 + 4 saat 30 dakika = **15:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 11:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "16:00",
+   "16:30",
+   "15:30",
+   "14:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 11:30 + 4 saat 30 dakika = **16:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 12:00'de yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "16:30",
+   "15:00",
+   "17:00",
+   "21:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 12:00 + 4 saat 30 dakika = **16:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 12:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "17:00",
+   "21:30",
+   "15:30",
+   "18:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 12:30 + 4 saat 30 dakika = **17:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 13:00'te yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "17:30",
+   "16:00",
+   "17:00",
+   "22:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 13:00 + 4 saat 30 dakika = **17:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 13:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "18:00",
+   "16:30",
+   "17:30",
+   "18:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 13:30 + 4 saat 30 dakika = **18:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 14:00'te yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "18:30",
+   "17:00",
+   "19:00",
+   "18:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 14:00 + 4 saat 30 dakika = **18:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 14:30'da yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "19:00",
+   "23:30",
+   "19:30",
+   "17:30"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 14:30 + 4 saat 30 dakika = **19:00**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 15:00'te yola çıktı ve hiç mola vermeden araç kullanıyor. En geç saat kaçta mola vermelidir?",
+  "c": [
+   "19:30",
+   "20:00",
+   "00:00",
+   "19:00"
+  ],
+  "a": "Kesintisiz sürüş en fazla **4,5 saattir**: 15:00 + 4 saat 30 dakika = **19:30**. Bu saatte en az 45 dakika mola verilmelidir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 17:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "04:00",
+   "03:00",
+   "05:00",
+   "17:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 17:00 + 11 saat = **04:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 17:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "02:00",
+   "05:00",
+   "03:00",
+   "04:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 17:00 + 9 saat = **02:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 17:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "04:30",
+   "02:30",
+   "01:30",
+   "17:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 17:30 + 11 saat = **04:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 17:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "02:30",
+   "03:30",
+   "01:30",
+   "17:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 17:30 + 9 saat = **02:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 18:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "05:00",
+   "04:00",
+   "02:00",
+   "03:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 18:00 + 11 saat = **05:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 18:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "03:00",
+   "02:00",
+   "06:00",
+   "04:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 18:00 + 9 saat = **03:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 18:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "05:30",
+   "06:30",
+   "03:30",
+   "18:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 18:30 + 11 saat = **05:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 18:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "03:30",
+   "18:30",
+   "04:30",
+   "06:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 18:30 + 9 saat = **03:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 19:00'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "06:00",
+   "07:00",
+   "19:00",
+   "04:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 19:00 + 11 saat = **06:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 19:00'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "04:00",
+   "07:00",
+   "05:00",
+   "19:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 19:00 + 9 saat = **04:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 19:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "06:30",
+   "19:30",
+   "07:30",
+   "05:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 19:30 + 11 saat = **06:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 19:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "04:30",
+   "19:30",
+   "06:30",
+   "07:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 19:30 + 9 saat = **04:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 20:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "07:00",
+   "04:00",
+   "20:00",
+   "08:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 20:00 + 11 saat = **07:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 20:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "05:00",
+   "06:00",
+   "20:00",
+   "07:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 20:00 + 9 saat = **05:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 20:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "07:30",
+   "04:30",
+   "20:30",
+   "05:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 20:30 + 11 saat = **07:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 20:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "05:30",
+   "20:30",
+   "04:30",
+   "07:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 20:30 + 9 saat = **05:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 21:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "08:00",
+   "09:00",
+   "05:00",
+   "07:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 21:00 + 11 saat = **08:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 21:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "06:00",
+   "08:00",
+   "05:00",
+   "07:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 21:00 + 9 saat = **06:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 21:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "08:30",
+   "07:30",
+   "21:30",
+   "09:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 21:30 + 11 saat = **08:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 21:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "06:30",
+   "05:30",
+   "08:30",
+   "07:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 21:30 + 9 saat = **06:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 22:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "09:00",
+   "10:00",
+   "06:00",
+   "22:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 22:00 + 11 saat = **09:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 22:00'de başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "07:00",
+   "10:00",
+   "22:00",
+   "09:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 22:00 + 9 saat = **07:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 22:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "09:30",
+   "07:30",
+   "10:30",
+   "06:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 22:30 + 11 saat = **09:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 22:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "07:30",
+   "22:30",
+   "09:30",
+   "06:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 22:30 + 9 saat = **07:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 23:00'te başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "10:00",
+   "07:00",
+   "11:00",
+   "09:00"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 23:00 + 11 saat = **10:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 23:00'te başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "08:00",
+   "07:00",
+   "11:00",
+   "23:00"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 23:00 + 9 saat = **08:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal günlük dinlenmesine saat 23:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "10:30",
+   "07:30",
+   "23:30",
+   "11:30"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**: 23:30 + 11 saat = **10:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş günlük dinlenmesine saat 23:30'da başladı. Dinlenmesi en erken saat kaçta tamamlanır?",
+  "c": [
+   "08:30",
+   "07:30",
+   "09:30",
+   "10:30"
+  ],
+  "a": "İndirilmiş günlük dinlenme en az **9 saattir**: 23:30 + 9 saat = **08:30**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cuma saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 05:00",
+   "Cumartesi 20:00",
+   "Cuma 19:00",
+   "Cumartesi 08:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cuma 08:00 + 45 saat = **Pazar 05:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cuma saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Cumartesi 08:00",
+   "Pazar 08:00",
+   "Cumartesi 20:00",
+   "Cumartesi 14:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cuma 08:00 + 24 saat = **Cumartesi 08:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cuma saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 09:00",
+   "Pazar 00:00",
+   "Cumartesi 18:00",
+   "Cumartesi 12:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cuma 12:00 + 45 saat = **Pazar 09:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cuma saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Cumartesi 12:00",
+   "Cumartesi 18:00",
+   "Cuma 23:00",
+   "Pazar 09:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cuma 12:00 + 24 saat = **Cumartesi 12:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cuma saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 13:00",
+   "Cumartesi 22:00",
+   "Pazar 16:00",
+   "Cumartesi 03:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cuma 16:00 + 45 saat = **Pazar 13:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cuma saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Cumartesi 16:00",
+   "Pazar 13:00",
+   "Pazar 04:00",
+   "Cumartesi 03:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cuma 16:00 + 24 saat = **Cumartesi 16:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cuma saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 17:00",
+   "Pazar 08:00",
+   "Cumartesi 20:00",
+   "Pazar 20:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cuma 20:00 + 45 saat = **Pazar 17:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cuma saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Cumartesi 20:00",
+   "Pazar 17:00",
+   "Pazar 20:00",
+   "Cumartesi 07:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cuma 20:00 + 24 saat = **Cumartesi 20:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cumartesi saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 05:00",
+   "Pazar 08:00",
+   "Pazar 20:00",
+   "Pazar 14:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cumartesi 08:00 + 45 saat = **Pazartesi 05:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cumartesi saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 08:00",
+   "Pazartesi 05:00",
+   "Cumartesi 19:00",
+   "Pazar 14:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cumartesi 08:00 + 24 saat = **Pazar 08:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cumartesi saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 09:00",
+   "Pazar 12:00",
+   "Cumartesi 23:00",
+   "Pazar 18:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cumartesi 12:00 + 45 saat = **Pazartesi 09:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cumartesi saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 12:00",
+   "Pazar 18:00",
+   "Pazartesi 00:00",
+   "Cumartesi 23:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cumartesi 12:00 + 24 saat = **Pazar 12:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cumartesi saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 13:00",
+   "Pazar 22:00",
+   "Pazartesi 16:00",
+   "Pazartesi 04:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cumartesi 16:00 + 45 saat = **Pazartesi 13:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cumartesi saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 16:00",
+   "Pazar 03:00",
+   "Pazartesi 04:00",
+   "Pazartesi 16:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cumartesi 16:00 + 24 saat = **Pazar 16:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Cumartesi saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 17:00",
+   "Pazartesi 02:00",
+   "Pazar 20:00",
+   "Pazar 07:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Cumartesi 20:00 + 45 saat = **Pazartesi 17:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Cumartesi saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazar 20:00",
+   "Pazartesi 02:00",
+   "Pazartesi 20:00",
+   "Pazar 07:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Cumartesi 20:00 + 24 saat = **Pazar 20:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Pazar saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Salı 05:00",
+   "Pazar 19:00",
+   "Pazartesi 14:00",
+   "Pazartesi 20:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Pazar 08:00 + 45 saat = **Salı 05:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Pazar saat 08:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 08:00",
+   "Pazar 19:00",
+   "Pazartesi 20:00",
+   "Salı 08:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Pazar 08:00 + 24 saat = **Pazartesi 08:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Pazar saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Salı 09:00",
+   "Pazar 23:00",
+   "Salı 12:00",
+   "Pazartesi 18:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Pazar 12:00 + 45 saat = **Salı 09:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Pazar saat 12:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 12:00",
+   "Pazar 23:00",
+   "Salı 12:00",
+   "Salı 09:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Pazar 12:00 + 24 saat = **Pazartesi 12:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Pazar saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Salı 13:00",
+   "Salı 04:00",
+   "Pazartesi 16:00",
+   "Pazartesi 03:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Pazar 16:00 + 45 saat = **Salı 13:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Pazar saat 16:00'da başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 16:00",
+   "Pazartesi 22:00",
+   "Salı 04:00",
+   "Salı 13:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Pazar 16:00 + 24 saat = **Pazartesi 16:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü normal haftalık dinlenmesine Pazar saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Salı 17:00",
+   "Pazartesi 20:00",
+   "Salı 20:00",
+   "Pazartesi 07:00"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; Pazar 20:00 + 45 saat = **Salı 17:00**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir sürücü indirilmiş haftalık dinlenmesine Pazar saat 20:00'de başladı. Dinlenmesi en erken ne zaman tamamlanır?",
+  "c": [
+   "Pazartesi 20:00",
+   "Salı 17:00",
+   "Pazartesi 07:00",
+   "Salı 08:00"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; Pazar 20:00 + 24 saat = **Pazartesi 20:00**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 45 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat",
+   "4 saat 15 dakika",
+   "6 saat",
+   "4 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 2 saat = **5 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 45 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat 30 dakika",
+   "5 saat",
+   "6 saat 15 dakika",
+   "4 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 2 saat 30 dakika = **5 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 45 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "6 saat 45 dakika",
+   "7 saat",
+   "5 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 3 saat = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 45 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "7 saat 15 dakika",
+   "5 saat 45 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 3 saat 30 dakika = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 45 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "8 saat",
+   "7 saat 45 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 4 saat = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 60 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat",
+   "4 saat",
+   "4 saat 30 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 2 saat = **5 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 60 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat 30 dakika",
+   "4 saat 30 dakika",
+   "5 saat",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 2 saat 30 dakika = **5 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 60 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "7 saat",
+   "5 saat",
+   "5 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 3 saat = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 60 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "7 saat 30 dakika",
+   "6 saat",
+   "5 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 3 saat 30 dakika = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat araç kullandı, 60 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "6 saat 30 dakika",
+   "6 saat",
+   "8 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat + 4 saat = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat 30 dakika",
+   "5 saat",
+   "6 saat 15 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 2 saat = **5 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "6 saat 45 dakika",
+   "7 saat",
+   "5 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 2 saat 30 dakika = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "5 saat 45 dakika",
+   "7 saat 30 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 3 saat = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "8 saat",
+   "7 saat 45 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 3 saat 30 dakika = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "6 saat 45 dakika",
+   "7 saat",
+   "8 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 4 saat = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "5 saat 30 dakika",
+   "5 saat",
+   "4 saat 30 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 2 saat = **5 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "7 saat",
+   "5 saat",
+   "5 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 2 saat 30 dakika = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "7 saat 30 dakika",
+   "6 saat",
+   "5 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 3 saat = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "8 saat",
+   "6 saat 30 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 3 saat 30 dakika = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "6 saat 30 dakika",
+   "8 saat 30 dakika",
+   "7 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 3 saat 30 dakika + 4 saat = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 45 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "6 saat 45 dakika",
+   "5 saat 30 dakika",
+   "5 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 2 saat = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 45 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "5 saat 45 dakika",
+   "6 saat",
+   "7 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 2 saat 30 dakika = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 45 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "7 saat 45 dakika",
+   "8 saat",
+   "6 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 3 saat = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 45 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "6 saat 45 dakika",
+   "7 saat",
+   "8 saat 15 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 3 saat 30 dakika = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 45 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat",
+   "9 saat",
+   "7 saat 15 dakika",
+   "8 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 4 saat = **8 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 60 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat",
+   "7 saat",
+   "5 saat 30 dakika",
+   "5 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 2 saat = **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 60 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "5 saat 30 dakika",
+   "6 saat",
+   "7 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 2 saat 30 dakika = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 60 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "8 saat",
+   "6 saat 30 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 3 saat = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 60 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "8 saat 30 dakika",
+   "6 saat 30 dakika",
+   "7 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 3 saat 30 dakika = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat araç kullandı, 60 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat",
+   "7 saat",
+   "9 saat",
+   "7 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat + 4 saat = **8 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "6 saat",
+   "7 saat 30 dakika",
+   "5 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 2 saat = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "6 saat 15 dakika",
+   "7 saat 45 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 2 saat 30 dakika = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "8 saat 15 dakika",
+   "8 saat 30 dakika",
+   "6 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 3 saat = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat",
+   "7 saat 30 dakika",
+   "7 saat 15 dakika",
+   "8 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 3 saat 30 dakika = **8 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 45 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat 30 dakika",
+   "8 saat",
+   "9 saat 30 dakika",
+   "7 saat 45 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 4 saat = **8 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 2 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "6 saat 30 dakika",
+   "5 saat 30 dakika",
+   "7 saat 30 dakika",
+   "6 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 2 saat = **6 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 2 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat",
+   "6 saat",
+   "8 saat",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 2 saat 30 dakika = **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 3 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "7 saat 30 dakika",
+   "7 saat",
+   "8 saat 30 dakika",
+   "6 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 3 saat = **7 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 3 saat 30 dakika daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat",
+   "9 saat",
+   "7 saat 30 dakika",
+   "7 saat"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 3 saat 30 dakika = **8 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 4 saat 30 dakika araç kullandı, 60 dakika mola verdi, ardından 4 saat daha araç kullandı. Bugünkü toplam sürüş süresi ne kadardır?",
+  "c": [
+   "8 saat 30 dakika",
+   "7 saat 30 dakika",
+   "8 saat",
+   "9 saat 30 dakika"
+  ],
+  "a": "Mola sürüş süresine eklenmez: 4 saat 30 dakika + 4 saat = **8 saat 30 dakika**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 9, Çarşamba 9, Perşembe 9, Cuma 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "11 saat",
+   "15 saat",
+   "45 saat",
+   "20 saat"
+  ],
+  "a": "Bu hafta toplam 45 saat sürdü. Haftalık sınır **56 saat**: 56 − 45 = **11 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 10, Salı 10, Çarşamba 9, Perşembe 9, Cuma 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "9 saat",
+   "1 saat",
+   "11 saat",
+   "18 saat"
+  ],
+  "a": "Bu hafta toplam 47 saat sürdü. Haftalık sınır **56 saat**: 56 − 47 = **9 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 8, Çarşamba 9, Perşembe 8, Cuma 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "13 saat",
+   "22 saat",
+   "47 saat",
+   "2 saat"
+  ],
+  "a": "Bu hafta toplam 43 saat sürdü. Haftalık sınır **56 saat**: 56 − 43 = **13 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 10, Salı 9, Çarşamba 10, Perşembe 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "18 saat",
+   "27 saat",
+   "7 saat",
+   "9 saat"
+  ],
+  "a": "Bu hafta toplam 38 saat sürdü. Haftalık sınır **56 saat**: 56 − 38 = **18 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 9, Çarşamba 9, Perşembe 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "20 saat",
+   "29 saat",
+   "22 saat",
+   "11 saat"
+  ],
+  "a": "Bu hafta toplam 36 saat sürdü. Haftalık sınır **56 saat**: 56 − 36 = **20 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 8, Salı 8, Çarşamba 8, Perşembe 8, Cuma 8. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "16 saat",
+   "50 saat",
+   "18 saat",
+   "9 saat"
+  ],
+  "a": "Bu hafta toplam 40 saat sürdü. Haftalık sınır **56 saat**: 56 − 40 = **16 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 10, Salı 10, Çarşamba 9, Perşembe 9, Cuma 8, Cumartesi 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "1 saat",
+   "3 saat",
+   "10 saat",
+   "35 saat"
+  ],
+  "a": "Bu hafta toplam 55 saat sürdü. Haftalık sınır **56 saat**: 56 − 55 = **1 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 7, Salı 9, Çarşamba 9, Perşembe 8. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "23 saat",
+   "25 saat",
+   "32 saat",
+   "14 saat"
+  ],
+  "a": "Bu hafta toplam 33 saat sürdü. Haftalık sınır **56 saat**: 56 − 33 = **23 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 10, Çarşamba 9, Perşembe 10. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "18 saat",
+   "52 saat",
+   "7 saat",
+   "9 saat"
+  ],
+  "a": "Bu hafta toplam 38 saat sürdü. Haftalık sınır **56 saat**: 56 − 38 = **18 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 6, Salı 9, Çarşamba 9, Perşembe 9, Cuma 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "14 saat",
+   "3 saat",
+   "23 saat",
+   "5 saat"
+  ],
+  "a": "Bu hafta toplam 42 saat sürdü. Haftalık sınır **56 saat**: 56 − 42 = **14 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 9, Çarşamba 8, Perşembe 9, Cuma 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "12 saat",
+   "21 saat",
+   "1 saat",
+   "3 saat"
+  ],
+  "a": "Bu hafta toplam 44 saat sürdü. Haftalık sınır **56 saat**: 56 − 44 = **12 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 10, Salı 9, Çarşamba 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "28 saat",
+   "19 saat",
+   "17 saat",
+   "37 saat"
+  ],
+  "a": "Bu hafta toplam 28 saat sürdü. Haftalık sınır **56 saat**: 56 − 28 = **28 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 9, Salı 9, Çarşamba 9. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "29 saat",
+   "38 saat",
+   "9 saat",
+   "18 saat"
+  ],
+  "a": "Bu hafta toplam 27 saat sürdü. Haftalık sınır **56 saat**: 56 − 27 = **29 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücünün bu haftaki sürüş saatleri: Pazartesi 8, Salı 9, Çarşamba 10, Perşembe 9, Cuma 10. Geçen hafta az çalıştığı için yalnızca haftalık sınır dikkate alınacaksa bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "10 saat",
+   "44 saat",
+   "14 saat",
+   "12 saat"
+  ],
+  "a": "Bu hafta toplam 46 saat sürdü. Haftalık sınır **56 saat**: 56 − 46 = **10 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 04:00'te yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "09:15",
+   "09:00",
+   "08:30",
+   "09:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 08:30. En kısa mola **45 dakika**: 08:30 + 45 dk = **09:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 04:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "09:45",
+   "09:00",
+   "09:30",
+   "10:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 09:00. En kısa mola **45 dakika**: 09:00 + 45 dk = **09:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 05:00'te yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "10:15",
+   "09:30",
+   "10:30",
+   "11:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 09:30. En kısa mola **45 dakika**: 09:30 + 45 dk = **10:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 05:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "10:45",
+   "11:00",
+   "10:30",
+   "10:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 10:00. En kısa mola **45 dakika**: 10:00 + 45 dk = **10:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 06:00'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "11:15",
+   "11:30",
+   "10:30",
+   "11:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 10:30. En kısa mola **45 dakika**: 10:30 + 45 dk = **11:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 06:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "11:45",
+   "12:00",
+   "12:30",
+   "11:15"
+  ],
+  "a": "4 saat 30 dakika sürüş → 11:00. En kısa mola **45 dakika**: 11:00 + 45 dk = **11:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 07:00'de yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "12:15",
+   "11:30",
+   "13:00",
+   "12:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 11:30. En kısa mola **45 dakika**: 11:30 + 45 dk = **12:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 07:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "12:45",
+   "13:30",
+   "12:30",
+   "12:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 12:00. En kısa mola **45 dakika**: 12:00 + 45 dk = **12:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 08:00'de yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "13:15",
+   "13:30",
+   "14:00",
+   "13:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 12:30. En kısa mola **45 dakika**: 12:30 + 45 dk = **13:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 08:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "13:45",
+   "13:15",
+   "13:00",
+   "13:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 13:00. En kısa mola **45 dakika**: 13:00 + 45 dk = **13:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 09:00'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "14:15",
+   "13:30",
+   "14:30",
+   "15:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 13:30. En kısa mola **45 dakika**: 13:30 + 45 dk = **14:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 09:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "14:45",
+   "15:00",
+   "14:30",
+   "14:15"
+  ],
+  "a": "4 saat 30 dakika sürüş → 14:00. En kısa mola **45 dakika**: 14:00 + 45 dk = **14:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 10:00'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "15:15",
+   "16:00",
+   "15:30",
+   "14:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 14:30. En kısa mola **45 dakika**: 14:30 + 45 dk = **15:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 10:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "15:45",
+   "15:15",
+   "15:30",
+   "16:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 15:00. En kısa mola **45 dakika**: 15:00 + 45 dk = **15:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 11:00'de yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "16:15",
+   "16:30",
+   "15:30",
+   "15:45"
+  ],
+  "a": "4 saat 30 dakika sürüş → 15:30. En kısa mola **45 dakika**: 15:30 + 45 dk = **16:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 11:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "16:45",
+   "16:30",
+   "17:00",
+   "16:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 16:00. En kısa mola **45 dakika**: 16:00 + 45 dk = **16:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 12:00'de yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "17:15",
+   "18:00",
+   "17:00",
+   "16:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 16:30. En kısa mola **45 dakika**: 16:30 + 45 dk = **17:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 12:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "17:45",
+   "17:30",
+   "18:30",
+   "17:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 17:00. En kısa mola **45 dakika**: 17:00 + 45 dk = **17:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 13:00'te yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "18:15",
+   "17:30",
+   "19:00",
+   "18:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 17:30. En kısa mola **45 dakika**: 17:30 + 45 dk = **18:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 13:30'da yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "18:45",
+   "18:15",
+   "18:00",
+   "19:30"
+  ],
+  "a": "4 saat 30 dakika sürüş → 18:00. En kısa mola **45 dakika**: 18:00 + 45 dk = **18:45**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü saat 14:00'te yola çıktı, kesintisiz 4,5 saat araç kullandı ve gereken en kısa molayı verdi. En erken saat kaçta yeniden yola çıkabilir?",
+  "c": [
+   "19:15",
+   "18:30",
+   "18:45",
+   "20:00"
+  ],
+  "a": "4 saat 30 dakika sürüş → 18:30. En kısa mola **45 dakika**: 18:30 + 45 dk = **19:15**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 40 saat, bu hafta ise şimdiye kadar 20 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "30 saat",
+   "70 saat",
+   "24 saat",
+   "16 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 20 = 36. İki haftalık kalan: 90 − 40 − 20 = 30. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **30 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 40 saat, bu hafta ise şimdiye kadar 25 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "25 saat",
+   "19 saat",
+   "65 saat",
+   "16 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 25 = 31. İki haftalık kalan: 90 − 40 − 25 = 25. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **25 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 40 saat, bu hafta ise şimdiye kadar 30 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "20 saat",
+   "16 saat",
+   "14 saat",
+   "26 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 30 = 26. İki haftalık kalan: 90 − 40 − 30 = 20. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **20 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 40 saat, bu hafta ise şimdiye kadar 35 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "15 saat",
+   "21 saat",
+   "16 saat",
+   "9 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 35 = 21. İki haftalık kalan: 90 − 40 − 35 = 15. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **15 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 40 saat, bu hafta ise şimdiye kadar 40 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "10 saat",
+   "4 saat",
+   "50 saat",
+   "16 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 40 = 16. İki haftalık kalan: 90 − 40 − 40 = 10. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **10 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 44 saat, bu hafta ise şimdiye kadar 20 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "26 saat",
+   "12 saat",
+   "20 saat",
+   "32 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 20 = 36. İki haftalık kalan: 90 − 44 − 20 = 26. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **26 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 44 saat, bu hafta ise şimdiye kadar 25 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "21 saat",
+   "15 saat",
+   "31 saat",
+   "65 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 25 = 31. İki haftalık kalan: 90 − 44 − 25 = 21. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **21 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 44 saat, bu hafta ise şimdiye kadar 30 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "16 saat",
+   "26 saat",
+   "22 saat",
+   "60 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 30 = 26. İki haftalık kalan: 90 − 44 − 30 = 16. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **16 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 44 saat, bu hafta ise şimdiye kadar 35 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "11 saat",
+   "12 saat",
+   "17 saat",
+   "21 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 35 = 21. İki haftalık kalan: 90 − 44 − 35 = 11. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **11 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 44 saat, bu hafta ise şimdiye kadar 40 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "6 saat",
+   "16 saat",
+   "12 saat",
+   "1 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 40 = 16. İki haftalık kalan: 90 − 44 − 40 = 6. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **6 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 48 saat, bu hafta ise şimdiye kadar 20 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "22 saat",
+   "8 saat",
+   "70 saat",
+   "28 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 20 = 36. İki haftalık kalan: 90 − 48 − 20 = 22. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **22 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 48 saat, bu hafta ise şimdiye kadar 25 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "17 saat",
+   "11 saat",
+   "8 saat",
+   "65 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 25 = 31. İki haftalık kalan: 90 − 48 − 25 = 17. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **17 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 48 saat, bu hafta ise şimdiye kadar 30 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "12 saat",
+   "6 saat",
+   "8 saat",
+   "60 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 30 = 26. İki haftalık kalan: 90 − 48 − 30 = 12. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **12 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 48 saat, bu hafta ise şimdiye kadar 35 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "7 saat",
+   "55 saat",
+   "1 saat",
+   "13 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 35 = 21. İki haftalık kalan: 90 − 48 − 35 = 7. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **7 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 48 saat, bu hafta ise şimdiye kadar 40 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "2 saat",
+   "1 saat",
+   "50 saat",
+   "8 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 40 = 16. İki haftalık kalan: 90 − 48 − 40 = 2. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **2 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 52 saat, bu hafta ise şimdiye kadar 20 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "18 saat",
+   "12 saat",
+   "24 saat",
+   "70 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 20 = 36. İki haftalık kalan: 90 − 52 − 20 = 18. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **18 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 52 saat, bu hafta ise şimdiye kadar 25 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "13 saat",
+   "65 saat",
+   "31 saat",
+   "19 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 25 = 31. İki haftalık kalan: 90 − 52 − 25 = 13. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **13 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 52 saat, bu hafta ise şimdiye kadar 30 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "8 saat",
+   "4 saat",
+   "2 saat",
+   "26 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 30 = 26. İki haftalık kalan: 90 − 52 − 30 = 8. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **8 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 52 saat, bu hafta ise şimdiye kadar 35 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "3 saat",
+   "55 saat",
+   "9 saat",
+   "4 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 35 = 21. İki haftalık kalan: 90 − 52 − 35 = 3. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **3 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 56 saat, bu hafta ise şimdiye kadar 20 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "14 saat",
+   "70 saat",
+   "8 saat",
+   "36 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 20 = 36. İki haftalık kalan: 90 − 56 − 20 = 14. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **14 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 56 saat, bu hafta ise şimdiye kadar 25 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "9 saat",
+   "3 saat",
+   "65 saat",
+   "15 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 25 = 31. İki haftalık kalan: 90 − 56 − 25 = 9. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **9 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü geçen hafta 56 saat, bu hafta ise şimdiye kadar 30 saat araç kullandı. Bu hafta en fazla kaç saat daha araç kullanabilir?",
+  "c": [
+   "4 saat",
+   "1 saat",
+   "26 saat",
+   "14 saat"
+  ],
+  "a": "Haftalık kalan: 56 − 30 = 26. İki haftalık kalan: 90 − 56 − 30 = 4. Küçük olan geçerlidir (iki haftalık **90 saat** sınırı): **4 saat**."
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "k": "tek-fren",
+  "s": "ABS (kilitlenme önleyici fren sistemi) aşağıdakilerden hangisini sağlar?",
+  "c": [
+   "Sert frende tekerleklerin kilitlenmesini önleyerek direksiyon hâkimiyetini korur",
+   "Her zeminde fren mesafesini kesin olarak yarıya indirir",
+   "Yokuş inişlerinde servis frenine gerek bırakmaz",
+   "Tekerlekleri kilitleyerek aracın en kısa mesafede durmasını sağlar"
+  ],
+  "a": "ABS tekerleklerin **kilitlenmesini önler**; böylece sürücü frenlerken direksiyonla yön verebilir."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Uzun yokuş inişlerinde servis frenini sürekli kullanmanın sakıncası nedir?",
+  "c": [
+   "Frenler ısınır ve etkisini kaybeder (fading)",
+   "Fren balataları soğuyarak sertleşir",
+   "Hava tankları aşırı basınçla dolar",
+   "ABS sistemi kalıcı olarak devre dışı kalır"
+  ],
+  "a": "Sürekli kullanılan servis freni ısınır ve **etkisini kaybeder (fading)**. Bunun yerine motor freni / retarder kullanılır."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Uzun yokuş inişinde servis frenini korumak için ne kullanılmalıdır?",
+  "c": [
+   "Motor freni veya retarder (yavaşlatıcı)",
+   "Boş vites",
+   "El freni",
+   "Debriyaja basılı tutarak inmek"
+  ],
+  "a": "**Motor freni ve retarder** servis frenini rahatlatır. Boş viteste inmek çok tehlikelidir."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Havalı fren sisteminde hava tanklarındaki suyun düzenli boşaltılmamasının sonucu ne olabilir?",
+  "c": [
+   "Kışın donarak fren sisteminin arızalanması",
+   "Hava basıncının olması gerekenden yükselmesi",
+   "Fren balatalarının daha hızlı aşınması",
+   "Hava kompresörünün yağ yakması"
+  ],
+  "a": "Tanklarda biriken su, özellikle kışın **donarak** valfleri ve fren sistemini arızalayabilir."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Ekonomik sürüş için motor devri nasıl kullanılmalıdır?",
+  "c": [
+   "Devir saatinin yeşil bölgesinde",
+   "Devir saatinin kırmızı bölgesinde",
+   "Her viteste en düşük devirde",
+   "Her viteste en yüksek devirde"
+  ],
+  "a": "Motor, en yüksek torku verdiği **yeşil bölgede** kullanılınca yakıt en verimli harcanır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Lastik basıncının olması gerekenden düşük olması aşağıdakilerden hangisine yol açar?",
+  "c": [
+   "Yakıt tüketiminin ve lastik aşınmasının artmasına",
+   "Yol tutuşunun artmasına ve fren mesafesinin kısalmasına",
+   "Yakıt tüketiminin azalmasına ve konforun artmasına",
+   "Lastiğin daha geç ısınmasına ve ömrünün uzamasına"
+  ],
+  "a": "Düşük basınç yuvarlanma direncini artırır: **yakıt tüketimi ve aşınma artar**, lastik ısınır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Aşağıdakilerden hangisi ekonomik sürüşe uygun DEĞİLDİR?",
+  "c": [
+   "Uzun süre rölantide beklemek",
+   "Öngörülü sürüp gereksiz frenden kaçınmak",
+   "Mümkün olan en yüksek vitesle gitmek",
+   "Sabit hızla seyretmek"
+  ],
+  "a": "Uzun süre **rölantide beklemek** boşa yakıt harcatır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Ağır taşıt sürücüsü için en tehlikeli kör nokta genellikle hangisidir?",
+  "c": [
+   "Aracın sağ yanı",
+   "Aracın sol arka köşesi uzak mesafe",
+   "Sürücü kapısının dış aynası",
+   "Aracın tam arkasındaki 100 metre"
+  ],
+  "a": "Ağır taşıtlarda **sağ yan** (ve aracın hemen önü) en tehlikeli kör noktadır; sağa dönüşlerde bisiklet ve yayalara dikkat."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Havalı fren sisteminde hava basıncı çok düşerse ne olur?",
+  "c": [
+   "Yaylı park freni devreye girerek aracı durdurur",
+   "Frenler tamamen boşa çıkar ve araç durmaz",
+   "Motor gücü artar",
+   "ABS kapanır ama araç normal gider"
+  ],
+  "a": "Güvenlik için basınç çok düşünce **yaylı park freni** otomatik olarak devreye girer."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Havalı fren sisteminde hava basıncının düştüğünü sürücüye ne bildirir?",
+  "c": [
+   "Gösterge panelinde uyarı ışığı ve sesli ikaz",
+   "Takograf ekranındaki hata kaydı",
+   "Motor devrinin kendiliğinden yükselmesi",
+   "Fren pedalının sertleşmesi dışında hiçbir şey"
+  ],
+  "a": "Basınç düşünce gösterge panelinde **uyarı ışığı ve sesli ikaz** çalışır."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Uzun yokuş inişinde boş viteste inmenin tehlikesi nedir?",
+  "c": [
+   "Motor freni devre dışı kalır, frenler aşırı ısınır",
+   "Motor freni güçlenir, frenlere gerek kalmaz",
+   "Yakıt tüketimi artar ama fren etkilenmez",
+   "Vites kutusu korunur, frenler daha iyi çalışır"
+  ],
+  "a": "Boş viteste **motor freni çalışmaz**, tüm yük servis frenine biner; frenler ısınıp etkisini kaybeder."
+ },
+ {
+  "k": "tek-fren",
+  "s": "ABS'li araçta ani frende sürücü ne yapmalıdır?",
+  "c": [
+   "Frene güçlü ve sürekli basıp direksiyonla yön vermelidir",
+   "Frene aralıklı (pompalayarak) basıp direksiyonu düz tutmalıdır",
+   "Önce el frenini çekip sonra frene basmalıdır",
+   "Frene hafifçe basıp aracın kendi durmasını beklemelidir"
+  ],
+  "a": "ABS'li araçta frene **güçlü ve sürekli** basılır; ABS tekerlekleri kilitlenmeden durdurur, direksiyon kullanılabilir."
+ },
+ {
+  "k": "tek-fren",
+  "s": "Retarder (yavaşlatıcı) ne işe yarar?",
+  "c": [
+   "Servis frenini kullanmadan aracı yavaşlatıp frenlerin ısınmasını önler",
+   "Tekerleklerin kilitlenmesini önleyerek direksiyon hâkimiyeti sağlar",
+   "Aracın savrulmasını önlemek için tekerleklere ayrı ayrı fren uygular",
+   "Park hâlindeki aracın kaymasını önlemek için tekerlekleri kilitler"
+  ],
+  "a": "Retarder, özellikle iniş eğimlerinde **servis frenini yormadan** aracı yavaşlatır."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Düz yolda sabit hızla gidişte yakıt tasarrufuna yardımcı olan donanım hangisidir?",
+  "c": [
+   "Hız sabitleyici (cruise control)",
+   "Retarder (yavaşlatıcı)",
+   "Şerit takip sistemi",
+   "Motor freni"
+  ],
+  "a": "Düz yolda **hız sabitleyici** gereksiz hızlanma-yavaşlamayı önleyerek yakıt tasarrufu sağlar."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Kamyon kabinine takılan rüzgâr deflektörünün (spoyler) amacı nedir?",
+  "c": [
+   "Hava direncini azaltarak yakıt tüketimini düşürmek",
+   "Kabine giren havayı artırarak motoru soğutmak",
+   "Aracın yol tutuşunu artırarak fren mesafesini kısaltmak",
+   "Yan rüzgârın etkisini tamamen ortadan kaldırmak"
+  ],
+  "a": "Deflektör, **hava direncini azaltır**; özellikle yüksek hızda yakıt tasarrufu sağlar."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Öngörülü sürüş ne demektir?",
+  "c": [
+   "Trafiği önceden okuyarak ani fren ve hızlanmalardan kaçınmak",
+   "Önündeki araca yakın gidip rüzgâr direncinden yararlanmak",
+   "Varış saatine göre hızı sürekli ayarlamak",
+   "Boş yolda yakıt tasarrufu için vitesi boşa almak"
+  ],
+  "a": "Öngörülü sürüş, trafiği **önceden okuyarak** ani fren ve hızlanmadan kaçınmaktır; hem güvenli hem ekonomiktir."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Aşağıdakilerden hangisi yakıt tüketimini ARTIRIR?",
+  "c": [
+   "Tıkalı hava filtresi",
+   "Doğru lastik basıncı",
+   "Yeşil bölgede motor devri",
+   "Sabit hızla gitmek"
+  ],
+  "a": "**Tıkalı hava filtresi** motorun zorlanmasına ve yakıt tüketiminin artmasına yol açar."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Sağa dönüş yapan ağır taşıt sürücüsü özellikle neye dikkat etmelidir?",
+  "c": [
+   "Sağ yanındaki kör noktada kalan bisiklet ve yayalara",
+   "Sol şeritten kendisini geçmeye çalışan araçlara",
+   "Karşı yönden gelen ağır taşıtlara",
+   "Arkasından gelen araçların takip mesafesine"
+  ],
+  "a": "Sağa dönüşte **sağ yandaki kör nokta**da kalan bisikletli ve yayalar en büyük risktir."
+ },
+ {
+  "k": "tek-ekonomik",
+  "s": "Aynaların doğru ayarlanmasının temel amacı nedir?",
+  "c": [
+   "Kör noktaları en aza indirmek",
+   "Aracın görünümünü güzelleştirmek",
+   "Yakıt tasarrufu",
+   "Takograf kaydını düzeltmek"
+  ],
+  "a": "Doğru ayarlı aynalar **kör noktaları azaltır**."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Sürüş sırasında yağ basıncı uyarı ışığı yanarsa ne yapılmalıdır?",
+  "c": [
+   "Güvenli bir yerde hemen durup motor kapatılmalıdır",
+   "Varış noktasına kadar devam edilmelidir",
+   "Gaza basarak devir yükseltilmelidir",
+   "Işık sönene kadar beklenmelidir"
+  ],
+  "a": "Yağ basıncı düşükken çalışan motor kısa sürede zarar görür; **hemen güvenli yerde durulur**."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Motor aşırı ısındığında hangisi YAPILMAMALIDIR?",
+  "c": [
+   "Motor sıcakken radyatör kapağını açmak",
+   "Güvenli bir yerde durmak",
+   "Soğuma süresini beklemek",
+   "Soğutma suyu seviyesini motor soğuduktan sonra kontrol etmek"
+  ],
+  "a": "Sıcak motorda **radyatör kapağı açılmaz**; basınçlı kaynar su yanığa yol açar."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Lastik basıncı en doğru ne zaman ölçülür?",
+  "c": [
+   "Lastikler soğukken",
+   "Uzun yolculuktan hemen sonra",
+   "Lastikler sıcakken",
+   "Fark etmez"
+  ],
+  "a": "Sürüşte lastik ısınır ve basınç yükselir; doğru ölçüm **lastikler soğukken** yapılır."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Lastiklerde yasal en az diş derinliği kaç milimetredir?",
+  "c": [
+   "1,6 mm",
+   "0,5 mm",
+   "3 mm",
+   "5 mm"
+  ],
+  "a": "Yasal en az diş derinliği **1,6 mm**dir; daha azı yol tutuşunu ve frenlemeyi tehlikeli biçimde azaltır."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Şarj uyarı ışığının yanması neyi gösterebilir?",
+  "c": [
+   "Alternatör ya da kayış arızasını",
+   "Fren balatasının bittiğini",
+   "Lastik basıncının yüksek olduğunu",
+   "Yakıt deposunun dolu olduğunu"
+  ],
+  "a": "Şarj ışığı, aküye şarj gelmediğini; çoğunlukla **alternatör ya da kayış arızasını** gösterir."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Turbolu motorda uzun ve yüklü sürüşten sonra motoru hemen kapatmamanın nedeni nedir?",
+  "c": [
+   "Turbonun rölantide soğumasını sağlamak",
+   "Akünün tam olarak şarj olmasını sağlamak",
+   "Yakıt filtresindeki havayı atmak",
+   "Fren hava tanklarını doldurmak"
+  ],
+  "a": "Kısa süre **rölantide** çalıştırmak, çok ısınmış turbonun yağlanarak soğumasına yardımcı olur."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "AdBlue (SCR) sistemi ne işe yarar?",
+  "c": [
+   "Egzozdaki zararlı azot oksitleri azaltır",
+   "Motor gücünü iki katına çıkarır",
+   "Frenleri soğutur",
+   "Yakıtı temizler"
+  ],
+  "a": "AdBlue, egzozdaki **azot oksit (NOx)** emisyonunu azaltır; biterse motor gücü kısıtlanabilir."
+ },
+ {
+  "k": "tek-bakim",
+  "s": "Yola çıkmadan önceki günlük kontrolde aşağıdakilerden hangisine bakılmaz?",
+  "c": [
+   "Aracın vergi borcu",
+   "Lastikler",
+   "Işıklar",
+   "Motor yağı seviyesi"
+  ],
+  "a": "Günlük kontrol; **lastikler, ışıklar, sıvılar, frenler, aynalar** gibi güvenlik unsurlarıdır."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Çekici ile dorse hangi parça ile birbirine bağlanır?",
+  "c": [
+   "Beşinci teker (semer)",
+   "Diferansiyel",
+   "Kardan mili",
+   "Çeki demiri"
+  ],
+  "a": "Çekici ile dorse **beşinci teker (semer)** ve dorse pimi (king pin) ile bağlanır."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorse bağlantı hava hortumlarından kırmızı olan hangisidir?",
+  "c": [
+   "Besleme (acil) hattı",
+   "Kumanda (servis) hattı",
+   "Yakıt hattı",
+   "Soğutma hattı"
+  ],
+  "a": "**Kırmızı** hat besleme (acil), **sarı** hat kumanda (servis) hattıdır."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Dorse bağlandıktan sonra yola çıkmadan önce ne yapılmalıdır?",
+  "c": [
+   "Dorse ayakları tamamen kaldırılmalı ve kilit kontrol edilmelidir",
+   "Dorse ayakları yere değecek kadar indirilmiş bırakılmalıdır",
+   "Kilit ilk kilometrelerde kendiliğinden oturacağından kontrol gerekmez",
+   "Hava hortumları yalnızca yokuş inişlerinde takılmalıdır"
+  ],
+  "a": "Bağlantıdan sonra **kilit emniyeti** kontrol edilir ve **dorse ayakları** tamamen kaldırılır."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "ESP (elektronik denge programı) ne işe yarar?",
+  "c": [
+   "Savrulma ve devrilme riskini azaltmak için tekerleklere ayrı ayrı fren uygular",
+   "Frende tekerleklerin kilitlenmesini önleyip fren mesafesini her zaman kısaltır",
+   "Yokuş inişlerinde servis frenini kullanmadan aracı yavaşlatır",
+   "Motor gücünü artırarak kaygan zeminde çekişi iyileştirir"
+  ],
+  "a": "ESP, kayma başladığında **tekerleklere ayrı ayrı fren** uygulayarak aracı dengede tutmaya çalışır."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Çekicinin frende kilitlenip dorsenin çekiciyi yana doğru itmesine ne denir?",
+  "c": [
+   "Makaslama",
+   "Suda kızaklama",
+   "Fren yorulması",
+   "Patinaj"
+  ],
+  "a": "Dorsenin çekiciyi yana itip katlamasına **makaslama (jackknife)** denir."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "Makaslamayı önlemek için en etkili davranış hangisidir?",
+  "c": [
+   "Kaygan zeminde hızı erken düşürüp ani frenden kaçınmak",
+   "Kaygan zeminde yalnızca dorse frenini kullanmak",
+   "Virajda frene basarak hızı düşürmek",
+   "Dorseyi tek tarafa yükleyerek dengeyi artırmak"
+  ],
+  "a": "Makaslama en çok **kaygan zeminde ani frende** olur; hızı erken düşürmek ve yumuşak frenlemek gerekir."
+ },
+ {
+  "k": "tek-dorse",
+  "s": "ESP ve ABS gibi sistemler için hangisi doğrudur?",
+  "c": [
+   "Yardımcıdır ama aşırı hızın sonuçlarını ortadan kaldırmaz",
+   "Her hızda devrilmeyi ve savrulmayı kesin olarak önler",
+   "Bu sistemler varken takip mesafesi kısaltılabilir",
+   "Kaygan zeminde fren mesafesini kuru zemindeki kadar kısaltır"
+  ],
+  "a": "Güvenlik sistemleri fizik kurallarını aşamaz; **hız ve takip mesafesi** yine sürücünün sorumluluğundadır."
+ }
+]

@@ -1,0 +1,541 @@
+[
+ {
+  "k": "mev-isaret",
+  "s": "Kırmızı çerçeveli yuvarlak trafik levhaları genel olarak neyi bildirir?",
+  "c": [
+   "Yasak ve kısıtlamaları",
+   "Mecburiyetleri",
+   "Tehlike uyarılarını",
+   "Bilgi ve yön göstermeyi"
+  ],
+  "a": "Kırmızı çerçeveli yuvarlak levhalar **yasak ve kısıtlama** bildirir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Mavi zeminli yuvarlak trafik levhaları genel olarak neyi bildirir?",
+  "c": [
+   "Mecburiyetleri",
+   "Yasakları",
+   "Tehlike uyarılarını",
+   "Park yerlerini"
+  ],
+  "a": "Mavi zeminli yuvarlak levhalar **mecburiyet** bildirir (ör. mecburi yön)."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Kırmızı çerçeveli üçgen levhalar genel olarak neyi bildirir?",
+  "c": [
+   "Tehlike uyarılarını",
+   "Mecburiyetleri",
+   "Yasakları",
+   "Hız sınırlarını"
+  ],
+  "a": "Kırmızı çerçeveli üçgen levhalar **tehlike uyarısı**dır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Önündeki yolda '3,8 m' yazan azami yükseklik levhası bulunan, yüklü yüksekliği 4 m olan tır sürücüsü ne yapmalıdır?",
+  "c": [
+   "O yola girmemeli, başka güzergâh kullanmalıdır",
+   "Yavaşça geçmeyi denemelidir",
+   "Lastik basıncını düşürüp geçmelidir",
+   "Levhayı yok sayıp hızla geçmelidir"
+  ],
+  "a": "Aracın yüksekliği levhadaki sınırı aşıyorsa o yola **girilmez**."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Azami ağırlık levhası bulunan bir köprüye, yüklü ağırlığı levhadaki değeri aşan araçla ne yapılmalıdır?",
+  "c": [
+   "Köprüye girilmemelidir",
+   "Köprüden yavaşça geçilmelidir",
+   "Köprüden hızla geçilmelidir",
+   "Yükün bir kısmı köprüde bırakılmalıdır"
+  ],
+  "a": "Ağırlık sınırını aşan araç köprüye **girmez**; köprü çökebilir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Azami dingil ağırlığı levhası neyi sınırlar?",
+  "c": [
+   "Aracın her bir dingilinin yola aktardığı ağırlığı",
+   "Aracın toplam uzunluğunu",
+   "Aracın azami hızını",
+   "Aracın yolcu kapasitesini"
+  ],
+  "a": "Azami dingil ağırlığı levhası **her dingile düşen ağırlığı** sınırlar."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Azami genişlik levhası olan bir yolda hangi araçlar risk altındadır?",
+  "c": [
+   "Genişliği levhadaki değeri aşan araçlar",
+   "Yalnızca otomobiller ve hafif ticari araçlar",
+   "Yalnızca motosikletler ve bisikletler",
+   "Levha yalnızca bilgi amaçlıdır, hiçbir araç"
+  ],
+  "a": "Genişliği levhadaki değeri **aşan** araçlar o yola girmez."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "'Kamyonlar için öndeki taşıtı geçme yasağı' levhası bulunan yolda kamyon sürücüsü ne yapamaz?",
+  "c": [
+   "Öndeki taşıtı sollayamaz",
+   "Durup park edemez",
+   "Sağa dönemez",
+   "Hızını düşüremez"
+  ],
+  "a": "Bu levha bulunan kesimde kamyonlar **sollama yapamaz**."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "'Kamyon giremez' levhası bulunan yola tır sürücüsü ne zaman girebilir?",
+  "c": [
+   "Levhada belirtilen istisna (ör. yalnızca yükleme-boşaltma) varsa ve ona uyuyorsa",
+   "Gece saatlerinde her zaman girebilir",
+   "Yükü hafifse her zaman girebilir",
+   "Teslimatı acilse her zaman girebilir"
+  ],
+  "a": "Yasak levhasına uyulur; ancak levhada **belirtilen istisna** varsa ona göre girilebilir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "'Dik iniş' tehlike uyarı levhasını gören ağır taşıt sürücüsü ne yapmalıdır?",
+  "c": [
+   "İnişten önce küçük vitese geçip motor freni/retarder kullanmalıdır",
+   "İnişte boş vitese alıp aracın kendi hızıyla inmesini sağlamalıdır",
+   "İnişe hızlı girip sonra servis freniyle yavaşlamalıdır",
+   "Yalnızca servis frenine sürekli basarak inmelidir"
+  ],
+  "a": "Dik inişte önceden **küçük vitese** geçilir, **motor freni/retarder** kullanılır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "'Yandan rüzgâr' tehlike uyarı levhasını gören tenteli kamyon sürücüsü ne yapmalıdır?",
+  "c": [
+   "Hızını düşürüp direksiyonu sıkı tutmalıdır",
+   "Rüzgârın etkisini azaltmak için hızlanmalıdır",
+   "Tenteyi açarak rüzgârın geçmesini sağlamalıdır",
+   "Sol şeride geçip rüzgârdan uzaklaşmalıdır"
+  ],
+  "a": "Yan rüzgârda **hız düşürülür**, direksiyon sıkı tutulur."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "'Kaygan yol' tehlike uyarı levhasında sürücünün yapması gereken hangisidir?",
+  "c": [
+   "Hızı azaltıp ani fren ve direksiyon hareketlerinden kaçınmak",
+   "Kaygan kesimi hızla geçip ardından yavaşlamak",
+   "Takip mesafesini kısaltıp öndeki aracı izlemek",
+   "Kayma başlarsa sert fren yaparak durmak"
+  ],
+  "a": "Kaygan yolda **hız azaltılır** ve ani hareketlerden kaçınılır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Yolda sarı zeminli geçici işaretler görüldüğünde bunlar genellikle neyi gösterir?",
+  "c": [
+   "Yol çalışması ve geçici düzenlemeleri",
+   "Kalıcı otoyol çıkışlarını",
+   "Park yerlerini",
+   "Turistik yerleri"
+  ],
+  "a": "Sarı zeminli geçici işaretler **yol çalışmalarını** gösterir; kalıcı işaretlerin önüne geçer."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Yol çalışması olan kesimde ağır taşıt sürücüsü ne yapmalıdır?",
+  "c": [
+   "Hızı düşürüp işaretlere ve görevlilere uymalıdır",
+   "Hızını korumalıdır",
+   "Şeritleri birleştirmeden geçmelidir",
+   "Çalışma alanına girmelidir"
+  ],
+  "a": "Yol çalışmasında **hız düşürülür**, işaret ve görevlilere uyulur."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Otoyolda ağır taşıtlar kural olarak hangi şeridi kullanmalıdır?",
+  "c": [
+   "En sağ şeridi",
+   "En sol şeridi",
+   "Orta şeridi her zaman",
+   "Emniyet şeridini"
+  ],
+  "a": "Ağır taşıtlar otoyolda kural olarak **en sağ şeridi** kullanır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Otoyolda emniyet şeridi ne amaçla kullanılır?",
+  "c": [
+   "Yalnızca zorunlu hâllerde (arıza, acil durum) durmak için",
+   "Trafik yoğun olduğunda yolculuğa devam etmek için",
+   "Uzun yolda kısa mola vermek için",
+   "Sağ şeritteki yavaş aracı geçmek için"
+  ],
+  "a": "Emniyet şeridi **yalnızca zorunlu hâllerde** kullanılır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Otoyolda çıkışı kaçıran sürücü ne yapmalıdır?",
+  "c": [
+   "Bir sonraki çıkışa kadar devam etmelidir",
+   "Geri vitesle dönmelidir",
+   "Emniyet şeridinden geri gitmelidir",
+   "U dönüşü yapmalıdır"
+  ],
+  "a": "Otoyolda **geri gitmek ve U dönüşü yasaktır**; bir sonraki çıkışa kadar gidilir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Otoyola giriş yaparken ağır taşıt sürücüsü ne yapmalıdır?",
+  "c": [
+   "Hızlanma şeridinde hızını trafiğe uydurup güvenli şekilde katılmalıdır",
+   "Hızlanma şeridinin sonunda durup beklemelidir",
+   "Doğrudan sol şeride geçmelidir",
+   "Sinyal vermeden katılmalıdır"
+  ],
+  "a": "Hızlanma şeridinde **hız trafiğe uydurulur**, sinyal verilip güvenle katılınır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Otoyoldan çıkarken yavaşlama nerede yapılmalıdır?",
+  "c": [
+   "Yavaşlama şeridinde",
+   "Ana şeritte ani frenle",
+   "Emniyet şeridinde",
+   "Sol şeritte"
+  ],
+  "a": "Çıkışta ana şeritte ani fren yapılmaz; **yavaşlama şeridinde** yavaşlanır."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Yeşil zeminli yönlendirme levhaları genellikle neyi gösterir?",
+  "c": [
+   "Otoyol yön bilgilerini",
+   "Yasakları",
+   "Tehlikeleri",
+   "Yol çalışmalarını"
+  ],
+  "a": "Türkiye'de **yeşil zeminli** yönlendirme levhaları **otoyol** yön bilgisi verir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Mavi zeminli yönlendirme levhaları genellikle neyi gösterir?",
+  "c": [
+   "Otoyol dışındaki şehirlerarası yolların yön bilgilerini",
+   "Yasakları ve kısıtlamaları",
+   "Tehlike uyarılarını",
+   "Hız sınırlarını ve radar bölgelerini"
+  ],
+  "a": "Mavi zeminli yönlendirme levhaları **devlet ve il yollarındaki** yön bilgisini gösterir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Kahverengi zeminli levhalar genellikle neyi gösterir?",
+  "c": [
+   "Turistik ve kültürel yerleri",
+   "Otoyol yönlerini",
+   "Yasakları",
+   "Mecburiyetleri"
+  ],
+  "a": "**Kahverengi** levhalar **turistik ve kültürel** yerleri gösterir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Ağır taşıtla dar ve virajlı bir dağ yolunda karşılaşma olduğunda hangisi doğrudur?",
+  "c": [
+   "Manevrası daha kolay olan araç uygun yerde durarak geçiş sağlar; yokuş çıkana kolaylık gösterilir",
+   "Büyük araç her zaman yol hakkına sahiptir, diğeri geri çekilir",
+   "İki araç da durmadan, yavaşça yan yana geçmeye çalışır",
+   "Önce korna çalan araç geçiş hakkı kazanır"
+  ],
+  "a": "Dar yolda **uygun yerde durup** geçiş sağlanır; genellikle **yokuş çıkan** araca kolaylık gösterilir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Yol çizgilerinde devamlı (düz) çizgi neyi ifade eder?",
+  "c": [
+   "Çizginin geçilmemesini, şerit değiştirilmemesini",
+   "Serbestçe sollama yapılabileceğini",
+   "Park yapılabileceğini",
+   "Yolun bittiğini"
+  ],
+  "a": "Devamlı çizgi **geçilmez**; o kesimde sollama ve şerit değiştirme yapılmaz."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Yol çizgilerinde kesik çizgi neyi ifade eder?",
+  "c": [
+   "Güvenli olduğunda şerit değiştirilebileceğini",
+   "Hiçbir şekilde geçilemeyeceğini",
+   "Durmanın zorunlu olduğunu",
+   "Yalnızca ağır taşıtların geçebileceğini"
+  ],
+  "a": "Kesik çizgi, **güvenli olduğunda** şerit değiştirilebileceğini gösterir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Trafik görevlisinin işareti ile trafik ışığı birbirine aykırıysa hangisine uyulur?",
+  "c": [
+   "Trafik görevlisinin işaretine",
+   "Trafik ışığına",
+   "Levhaya",
+   "Yol çizgisine"
+  ],
+  "a": "Öncelik sırası: **görevli işareti** > ışıklar > levhalar > çizgiler."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Sarı yanıp sönen trafik ışığı neyi ifade eder?",
+  "c": [
+   "Dikkatli ve yavaş geçilmesi gerektiğini",
+   "Mutlaka durulması gerektiğini",
+   "Hızlanılması gerektiğini",
+   "Yolun kapalı olduğunu"
+  ],
+  "a": "Yanıp sönen sarı ışık **dikkatli ve yavaş geçilmesi** gerektiğini bildirir."
+ },
+ {
+  "k": "mev-isaret",
+  "s": "Kırmızı yanıp sönen ışık (ör. hemzemin geçitte) neyi ifade eder?",
+  "c": [
+   "Durulması gerektiğini",
+   "Yavaşça geçilebileceğini",
+   "Hızlanılması gerektiğini",
+   "Yalnızca ağır taşıtların durması gerektiğini"
+  ],
+  "a": "Yanıp sönen kırmızı ışıkta **durulur**; hemzemin geçitte tren yaklaşıyor demektir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtın yokuş yukarı seyrinde hızının çok düştüğü durumlarda hangisi doğrudur?",
+  "c": [
+   "Varsa tırmanma şeridini kullanarak diğer araçlara yol vermek",
+   "Yolun ortasından gitmek",
+   "Arkadaki araçları korna ile uyarmak",
+   "Dörtlüleri yakmadan yavaş gitmek her zaman yeterlidir"
+  ],
+  "a": "Yavaş ağır taşıtlar **tırmanma şeridini** kullanır; arkadaki trafiğe yol verir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Yerleşim yeri içinde ağır taşıtla seyrederken özellikle neye dikkat edilmelidir?",
+  "c": [
+   "Yayalara, bisikletlilere ve okul bölgelerine",
+   "Yalnızca reklam panoları ve tabelalara",
+   "Yalnızca yol kenarındaki park yerlerine",
+   "Yalnızca yakıt istasyonlarının yerine"
+  ],
+  "a": "Şehir içinde **yaya, bisikletli ve okul bölgelerine** özel dikkat gerekir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Okul taşıtı ya da okul geçidi yakınında hangisi doğrudur?",
+  "c": [
+   "Hız düşürülüp çocukların ani hareketlerine karşı dikkatli olunur",
+   "Bölgeden hızlanarak çabuk çıkılır",
+   "Çocuklar korna çalınarak uyarılır",
+   "Okul saatleri dışında bölge önemsenmez"
+  ],
+  "a": "Okul bölgelerinde **hız düşürülür**, çocukların ani hareketlerine hazırlıklı olunur."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Yaya geçidinde karşıya geçmek için bekleyen yaya varsa ağır taşıt sürücüsü ne yapmalıdır?",
+  "c": [
+   "Durup yayaya yol vermelidir",
+   "Korna çalıp geçmelidir",
+   "Hızlanmalıdır",
+   "Yayanın beklemesini sağlamalıdır"
+  ],
+  "a": "Yaya geçidinde **yayaya yol verilir**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Gece yolda ışıksız duran bir araç ya da engel fark eden sürücü ne yapmalıdır?",
+  "c": [
+   "Hızını düşürüp dikkatli şekilde geçmeli, gerekiyorsa yetkililere bildirmelidir",
+   "Hızını koruyup uzun farla geçmelidir",
+   "Engelin hemen yanında durup beklemelidir",
+   "Farları söndürüp yavaşça geçmelidir"
+  ],
+  "a": "Işıksız engel çok tehlikelidir; **hız düşürülür**, gerekirse bildirilir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Kavşakta sağa dönerken ağır taşıt sürücüsü yaya ve bisikletlilere karşı hangi riski göz önünde tutmalıdır?",
+  "c": [
+   "Sağ kör noktada kalabilecekleri",
+   "Sol şeritten gelebilecekleri",
+   "Kavşağın üstünden geçebilecekleri",
+   "Hiçbir risk yoktur"
+  ],
+  "a": "Sağa dönüşte **sağ kör nokta** en büyük risktir."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Gece sürüşünde hangi durumda uzun far kullanılabilir?",
+  "c": [
+   "Karşıdan ve önden yakın araç yokken, aydınlatılmamış yollarda",
+   "Şehir içinde aydınlatma yetersiz olduğunda her zaman",
+   "Karşıdan araç gelirken onu uyarmak için",
+   "Öndeki aracı yakın takip ederken yolu görmek için"
+  ],
+  "a": "Uzun far **karşıdan ve önden yakın araç yokken** aydınlatılmamış yollarda kullanılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Uzun yolda monotonluktan kaynaklanan dikkat dağınıklığını azaltmak için hangisi doğrudur?",
+  "c": [
+   "Düzenli mola vermek ve yeterli uyumak",
+   "Hızı artırarak yolculuğu kısaltmak",
+   "Telefonla uzun konuşarak uyanık kalmak",
+   "Molaları erteleyip bir kerede uzun mola vermek"
+  ],
+  "a": "**Düzenli mola** ve **yeterli uyku** dikkat dağınıklığını azaltır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Sürüş sırasında cep telefonunu elde tutarak kullanmak hakkında hangisi doğrudur?",
+  "c": [
+   "Yasaktır ve dikkati ciddi biçimde dağıtır",
+   "Kısa konuşmalarda serbesttir",
+   "Trafikte durunca serbesttir",
+   "Yalnızca otoyolda serbesttir"
+  ],
+  "a": "Sürüşte elde telefon kullanmak **yasaktır** ve kaza riskini artırır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Emniyet kemeri ağır taşıt sürücüsü için hangi durumda takılmalıdır?",
+  "c": [
+   "Araç hareket hâlindeyken her zaman",
+   "Yalnızca otoyolda",
+   "Yalnızca şehir içinde",
+   "Hiçbir zaman; büyük araçta gerek yoktur"
+  ],
+  "a": "Emniyet kemeri araç hareket hâlindeyken **her zaman** takılır."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Görüşün kısıtlı olduğu bir virajda ağır taşıtla sollama yapmak hakkında hangisi doğrudur?",
+  "c": [
+   "Yasaktır ve çok tehlikelidir",
+   "Hızlı yapılırsa güvenlidir",
+   "Korna çalınarak yapılabilir",
+   "Gece yapılabilir"
+  ],
+  "a": "Görüşün kısıtlı olduğu yerlerde **sollama yasaktır**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Ağır taşıtla yokuş aşağı inerken öndeki araca karşı takip mesafesi nasıl olmalıdır?",
+  "c": [
+   "Normalden daha uzun",
+   "Normalden daha kısa",
+   "Fark etmez",
+   "Sıfır"
+  ],
+  "a": "İnişte fren mesafesi uzar; **takip mesafesi artırılır**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Uzun ve geniş bir aracı park ederken hangisi doğrudur?",
+  "c": [
+   "Trafiği, kavşak ve yaya geçitlerinin görüşünü engellemeyecek uygun yere park edilmelidir",
+   "Kavşak köşesine, dönüşleri engellemeyecek şekilde",
+   "Yaya geçidinin üzerine, kısa süreli olmak şartıyla",
+   "Otobüs durağına, otobüs gelmiyorsa"
+  ],
+  "a": "Ağır taşıt **görüşü ve trafiği engellemeyecek** uygun yerlere park edilir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Aşırı yük nedeniyle tartıda tespit edilen aracın sürücüsü için ne olabilir?",
+  "c": [
+   "İdari para cezası ve fazla yükün indirilmesi istenebilir",
+   "Yalnızca sözlü uyarı yapılıp yola devam ettirilir",
+   "Fazla yük indirilmeden yalnızca not alınır",
+   "Hiçbir işlem yapılmaz, yalnızca kayda geçer"
+  ],
+  "a": "Aşırı yükte **idari para cezası** uygulanır ve fazla yükün indirilmesi istenebilir."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Ticari aracın periyodik muayenesi yapılmamışsa ne olur?",
+  "c": [
+   "Araç trafikten men edilebilir ve ceza uygulanabilir",
+   "Hiçbir sorun olmaz, yalnızca satışta gerekir",
+   "Yalnızca yakıt tüketimi artar",
+   "Yalnızca sigorta primi artar, başka sonucu yoktur"
+  ],
+  "a": "Muayenesiz araç **trafikten men** edilebilir ve ceza uygulanır."
+ },
+ {
+  "k": "mev-sorumluluk",
+  "s": "Taşıma sırasında yükün kaybolması hâlinde taşıyıcının sorumluluğu genel olarak hangisidir?",
+  "c": [
+   "Yükü teslim aldığı andan teslim edinceye kadar kayıptan sorumludur",
+   "Yalnızca yükleme sırasında oluşan kayıplardan sorumludur",
+   "Yalnızca gümrükte oluşan kayıplardan sorumludur",
+   "Yükün kaybından hiçbir şekilde sorumlu değildir"
+  ],
+  "a": "Taşıyıcı yükü **teslim aldığı andan teslime kadar** sorumludur."
+ },
+ {
+  "k": "mev-src",
+  "s": "Ticari taşımacılık yapan sürücünün SRC belgesini yanında bulundurmaması hâlinde ne olabilir?",
+  "c": [
+   "Denetimde idari yaptırımla karşılaşabilir",
+   "Hiçbir sorun olmaz",
+   "Ödül alır",
+   "Yalnızca yolcular sorumlu olur"
+  ],
+  "a": "SRC belgesi **araçta bulundurulur**; bulunmazsa yaptırım uygulanabilir."
+ },
+ {
+  "k": "mev-src",
+  "s": "SRC belgesi almak için temel adımlar hangileridir?",
+  "c": [
+   "İlgili kursa katılmak ve MEB'in yaptığı sınavda başarılı olmak",
+   "Yalnızca dilekçeyle başvurup belge almak",
+   "Yalnızca ehliyet sahibi olmak yeterlidir",
+   "Yalnızca sağlık raporu almak yeterlidir"
+  ],
+  "a": "SRC için **kurs** ve **MEB sınavında başarı** gerekir."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Sürücünün araç içinde ve yolculara karşı kullandığı dilin özelliği nasıl olmalıdır?",
+  "c": [
+   "Kibar, açık ve saygılı",
+   "Sert ve emredici",
+   "Alaycı",
+   "Argo ağırlıklı"
+  ],
+  "a": "Sürücü **kibar, açık ve saygılı** bir dil kullanır."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Farklı dil konuşan bir yolcu ya da müşteriyle iletişimde hangisi doğrudur?",
+  "c": [
+   "Sabırlı olup basit ifadeler, işaretler veya çeviri araçları kullanmak",
+   "Sesini yükselterek anlaşılmayı sağlamak",
+   "Anlaşamayacağını söyleyip iletişimi kesmek",
+   "Yalnızca kendi dilinde hızlı konuşmak"
+  ],
+  "a": "Farklı dil konuşanlarla **sabırlı** olunur; basit ifade ve araçlardan yararlanılır."
+ },
+ {
+  "k": "mev-meslek",
+  "s": "Sürücü işiyle ilgili bir hata yaptığında doğru tutum hangisidir?",
+  "c": [
+   "Hatayı firmaya dürüstçe bildirip çözüm aramak",
+   "Hatayı gizleyip fark edilmemesini ummak",
+   "Suçu başka bir çalışana yüklemek",
+   "Kayıtları değiştirerek hatayı örtmek"
+  ],
+  "a": "Hata **dürüstçe bildirilir**; gizlemek sorunu büyütür."
+ }
+]

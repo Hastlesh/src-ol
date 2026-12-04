@@ -1,0 +1,71 @@
+{"id": "emn", "ad": "Yük ve Yolcu Güvenliği", "bolum": "ortak", "konular": [
+ {"id": "emn-yuk", "ad": "Yükleme ve Yük Bağlama",
+  "hap": [
+   {"b": "Doğru yükleme", "m": "• **Ağır yükler alta ve ortaya**, hafifler üste konur; ağırlık merkezi **alçak** olmalı.\n• Yük, dingillere dengeli dağıtılmalı; tek tarafa yığılmamalı.\n• Yüksek ağırlık merkezi virajda **devrilme** riskini artırır."},
+   {"b": "Yük bağlama", "m": "• Yük, frende **öne**, virajda **yana** kayma eğilimindedir; bu yüzden bağlanır.\n• **Spanzet/kayış, zincir, takoz, kaymaz paspas** kullanılır.\n• Yolculukta, özellikle ilk kilometrelerden sonra bağlar **kontrol edilip** gerekiyorsa sıkılır."}
+  ],
+  "kart": [
+   {"o": "Ağır yükler nereye yüklenir?", "a": "**Alta ve ortaya**"},
+   {"o": "Ağırlık merkezi yüksekse?", "a": "Virajda **devrilme** riski artar"},
+   {"o": "Ani frende yük hangi yöne kayar?", "a": "**Öne**"}
+  ]},
+ {"id": "emn-yolcu", "ad": "Yolcu Güvenliği",
+  "hap": [
+   {"b": "Yolcu taşırken", "m": "• Kapılar yalnızca araç **tamamen durunca** açılır.\n• Yolcuların **emniyet kemeri** takması sağlanır; anons yapılır.\n• Ayakta yolcu taşınmayan araçlarda kapasite aşılmaz.\n• Yaşlı, engelli ve çocuk yolculara iniş-binişte yardım edilir."},
+   {"b": "Acil durumlar", "m": "• Sürücü, **acil çıkışların** ve **cam kırma çekiçlerinin** yerini bilir ve yolculara gösterir.\n• Yangın tüpü dolu ve kolay ulaşılır olmalı.\n• Kazada önce yolcular güvenli bir yere tahliye edilir."}
+  ],
+  "kart": [
+   {"o": "Otobüs kapıları ne zaman açılır?", "a": "Araç **tamamen durduğunda**"},
+   {"o": "Sürücü yolcuya neleri göstermeli?", "a": "**Acil çıkışlar, cam kırma çekici**, emniyet kemeri"}
+  ]},
+ {"id": "emn-ozel", "ad": "Özel Yükler ve Yük İşaretleme",
+  "hap": [
+   {"b": "Sıvı ve askılı yük", "m": "• **Tankerde** sıvı, frende ve virajda **dalgalanır (çalkantı)**; aracı ileri ya da yana iter. Yumuşak fren, düşük viraj hızı gerekir.\n• **Askılı yük** (ör. karkas et) virajda **sallanarak** ağırlık merkezini kaydırır; devrilme riski artar."},
+   {"b": "Soğuk zincir ve hassas yük", "m": "• **Frigorifik** taşımada istenen sıcaklık yolculuk boyunca korunur ve **izlenir**; kapı gereksiz açılmaz.\n• Kırılacak yükler sabitlenir ve **istif işaretlerine** (bu taraf yukarı, kırılır vb.) uyulur."},
+   {"b": "Taşan yük", "m": "• Araçtan **arkaya taşan yükün** ucuna gündüz **kırmızı flama/bez**, gece **kırmızı ışık veya reflektör** konur.\n• Yük; plakayı, ışıkları ve sürücünün görüşünü **kapatmamalıdır**.\n• Gevşek yükler (kum, mıcır) **branda** ile örtülür ki yola dökülmesin."}
+  ],
+  "kart": [
+   {"o": "Tankerde sıvının frende itmesine ne denir?", "a": "**Çalkantı (dalgalanma)**"},
+   {"o": "Arkaya taşan yüke gündüz ne konur?", "a": "**Kırmızı flama / bez**"},
+   {"o": "Kum, mıcır gibi yüklerin üstü?", "a": "**Branda ile örtülür**"}
+  ]},
+ {"id": "emn-istif", "ad": "Ağırlık Dağılımı ve İstif",
+  "hap": [
+   {"b": "Dingil yükü", "m": "• Her dingilin taşıyabileceği **azami ağırlık** vardır; toplam ağırlık sınır içinde olsa bile tek bir dingil aşırı yüklenebilir.\n• Yük, **öne-arkaya ve sağa-sola dengeli** dağıtılır.\n• Ön dingil fazla hafifse **direksiyon hâkimiyeti** azalır; arka çok yüklenirse arka dingil sınırı aşılır."},
+   {"b": "Kısmi boşaltma", "m": "• Teslimat yaptıkça kalan yükün dağılımı değişir; **ağırlık merkezi** ve dingil yükleri yeniden kontrol edilir.\n• Boşalan yerler takoz, hava yastığı ya da ara bağlamayla doldurulur ki yük kaymasın.\n• Boşaltma sırası düşünülerek yükleme yapılır: **ilk teslim edilecek yük kapıya yakın**."}
+  ],
+  "kart": [
+   {"o": "Toplam ağırlık uygunsa dingil aşımı olabilir mi?", "a": "**Evet** — yük dengesizse tek dingil aşılabilir"},
+   {"o": "İlk teslim edilecek yük nereye?", "a": "**Kapıya yakın**"},
+   {"o": "Ön dingil fazla hafifse?", "a": "**Direksiyon hâkimiyeti** azalır"}
+  ]},
+ {"id": "emn-guvenlik", "ad": "Araç ve Yük Güvenliği",
+  "hap": [
+   {"b": "Hırsızlığa karşı", "m": "• Mola ve park için **aydınlık, güvenlikli, kalabalık** yerler seçilir.\n• Araç terk edilirken **kilitlenir**, anahtar kontakta bırakılmaz.\n• Rota, yük ve teslim bilgileri **yabancılarla paylaşılmaz**.\n• Yolda yardım isteyen ya da trafiği yapay olarak durduran şüpheli durumlarda dikkatli olunur; firma ve kolluk bilgilendirilir."},
+   {"b": "Mühür ve kontrol", "m": "• Her moladan sonra **kapılar, brandalar ve mühürler** kontrol edilir.\n• Şüpheli bir durum (kesik branda, kırık mühür) fark edilirse **dokunmadan** yetkililere bildirilir."}
+  ],
+  "kart": [
+   {"o": "Mola için uygun yer?", "a": "**Aydınlık, güvenlikli, kalabalık**"},
+   {"o": "Molalardan sonra neler kontrol edilir?", "a": "**Kapı, branda ve mühürler**"}
+  ]},
+ {"id": "emn-hizmet", "ad": "Yolcu Hizmetleri ve Bagaj",
+  "hap": [
+   {"b": "Bagaj", "m": "• Bagajlar **bagaj bölümüne** düzgün yerleştirilir; koridor ve acil çıkışlar **boş** tutulur.\n• Raflara yalnızca hafif el bagajı konur; ağır eşya düşerek yaralayabilir.\n• Bagaj fişi/etiketi yolcu ile bagajın eşleşmesini sağlar."},
+   {"b": "Güvenli yolcu taşıma", "m": "• Yolcular yalnızca **güvenli ve izin verilen** yerlerde indirilip bindirilir.\n• Hareket etmeden önce yolcuların **oturduğundan** ve kapıların kapandığından emin olunur.\n• Ani hızlanma ve frenler ayaktaki/kemersiz yolcuları yaralayabilir; **yumuşak sürüş** yolcu güvenliğidir.\n• Çocuk yolcular ve refakatsizler gözetilir; yolcunun sağlık sorunu olursa durulup 112 aranır."}
+  ],
+  "kart": [
+   {"o": "Koridora bagaj konabilir mi?", "a": "**Hayır** — koridor ve çıkışlar boş tutulur"},
+   {"o": "Raflara ne konur?", "a": "Yalnızca **hafif el bagajı**"},
+   {"o": "Hareketten önce neye emin olunur?", "a": "Yolcuların **oturduğuna**, kapıların **kapandığına**"}
+  ]},
+ {"id": "emn-adr", "ad": "Tehlikeli Madde İşaretlerini Tanıma",
+  "hap": [
+   {"b": "Turuncu plaka", "m": "• Tehlikeli madde taşıyan araçlarda **turuncu renkli plaka** bulunur.\n• Numaralı turuncu plakada **üstteki sayı tehlike tanımlama numarası**, **alttaki sayı UN numarası** (maddenin kimliği) dır.\n• Tehlike etiketleri (baklava biçimli) maddenin türünü gösterir: yanıcı, zehirli, aşındırıcı vb."},
+   {"b": "Kazada", "m": "• Tehlikeli madde taşıyan araç kazasında **rüzgârın estiği yönün tersinden** (rüzgârı arkaya alarak) yaklaşılır.\n• Sızıntıya dokunulmaz, sigara içilmez, yetkililere **UN numarası** bildirilir.\n• Tehlikeli madde taşımak için sürücünün **ayrı ADR eğitimi ve belgesi** olmalıdır."}
+  ],
+  "kart": [
+   {"o": "Turuncu plakada alttaki sayı?", "a": "**UN numarası** (madde kimliği)"},
+   {"o": "Turuncu plakada üstteki sayı?", "a": "**Tehlike tanımlama numarası**"},
+   {"o": "Tehlikeli madde kazasına nasıl yaklaşılır?", "a": "**Rüzgârı arkaya alarak**"}
+  ]}
+]}

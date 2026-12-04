@@ -1,0 +1,277 @@
+[
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 20 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "32 km/sa",
+   "12 km/sa",
+   "20 km/sa",
+   "45 km/sa"
+  ],
+  "a": "20 × 1,6 ≈ **32 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 30 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "48 km/sa",
+   "30 km/sa",
+   "65 km/sa",
+   "68 km/sa"
+  ],
+  "a": "30 × 1,6 ≈ **48 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 40 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "64 km/sa",
+   "84 km/sa",
+   "85 km/sa",
+   "25 km/sa"
+  ],
+  "a": "40 × 1,6 ≈ **64 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 50 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "80 km/sa",
+   "100 km/sa",
+   "50 km/sa",
+   "65 km/sa"
+  ],
+  "a": "50 × 1,6 ≈ **80 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 60 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "96 km/sa",
+   "125 km/sa",
+   "38 km/sa",
+   "116 km/sa"
+  ],
+  "a": "60 × 1,6 ≈ **96 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "Hızın mil/saat ile gösterildiği bir ülkede 70 mil/saat hız sınırı yaklaşık kaç km/sa'tir? (1 mil ≈ 1,6 km)",
+  "c": [
+   "112 km/sa",
+   "132 km/sa",
+   "145 km/sa",
+   "44 km/sa"
+  ],
+  "a": "70 × 1,6 ≈ **112 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 30 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "15 metre",
+   "5 metre",
+   "7 metre",
+   "35 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 30 ÷ 2 = **15 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 40 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "20 metre",
+   "80 metre",
+   "40 metre",
+   "5 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 40 ÷ 2 = **20 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 50 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "25 metre",
+   "50 metre",
+   "100 metre",
+   "12 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 50 ÷ 2 = **25 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 60 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "30 metre",
+   "50 metre",
+   "120 metre",
+   "15 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 60 ÷ 2 = **30 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 70 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "35 metre",
+   "140 metre",
+   "17 metre",
+   "55 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 70 ÷ 2 = **35 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 80 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "40 metre",
+   "25 metre",
+   "160 metre",
+   "60 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 80 ÷ 2 = **40 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 90 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "45 metre",
+   "22 metre",
+   "65 metre",
+   "90 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 90 ÷ 2 = **45 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 100 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "50 metre",
+   "25 metre",
+   "70 metre",
+   "100 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 100 ÷ 2 = **50 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 110 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "55 metre",
+   "75 metre",
+   "220 metre",
+   "40 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 110 ÷ 2 = **55 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi hava ve yol koşullarında 120 km/sa hızla giden bir sürücü öndeki araçla arasında en az kaç metre bırakmalıdır?",
+  "c": [
+   "60 metre",
+   "240 metre",
+   "120 metre",
+   "30 metre"
+  ],
+  "a": "Takip mesafesi en az **hızın yarısı kadar metre**: 120 ÷ 2 = **60 metre**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 20 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "40 km/sa",
+   "60 km/sa",
+   "30 km/sa",
+   "20 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 20 × 2 = **40 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 25 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "50 km/sa",
+   "75 km/sa",
+   "30 km/sa",
+   "35 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 25 × 2 = **50 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 30 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "60 km/sa",
+   "80 km/sa",
+   "30 km/sa",
+   "100 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 30 × 2 = **60 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 35 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "70 km/sa",
+   "105 km/sa",
+   "110 km/sa",
+   "45 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 35 × 2 = **70 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 40 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "80 km/sa",
+   "120 km/sa",
+   "60 km/sa",
+   "50 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 40 × 2 = **80 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 45 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "90 km/sa",
+   "70 km/sa",
+   "130 km/sa",
+   "110 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 45 × 2 = **90 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 50 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "100 km/sa",
+   "80 km/sa",
+   "60 km/sa",
+   "150 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 50 × 2 = **100 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 55 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "110 km/sa",
+   "65 km/sa",
+   "130 km/sa",
+   "150 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 55 × 2 = **110 km/sa**."
+ },
+ {
+  "k": "mev-trafik",
+  "s": "İyi koşullarda öndeki araçla arasında 60 metre mesafe bırakan bir sürücü bu kurala göre en fazla kaç km/sa hızla gidebilir?",
+  "c": [
+   "120 km/sa",
+   "70 km/sa",
+   "180 km/sa",
+   "160 km/sa"
+  ],
+  "a": "Takip mesafesi = hız ÷ 2 → hız = mesafe × 2 = 60 × 2 = **120 km/sa**."
+ }
+]

@@ -1,0 +1,299 @@
+[
+ {
+  "k": "emn-yuk",
+  "s": "Yükleme yapılırken ağır yükler nereye konulmalıdır?",
+  "c": [
+   "Alta ve ortaya",
+   "Üste",
+   "Arka kapıya yakın",
+   "Tek tarafa"
+  ],
+  "a": "Ağır yükler **alta ve ortaya** konur; böylece ağırlık merkezi alçak ve dengeli olur."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükün ağırlık merkezinin yüksek olması aşağıdakilerden hangisine neden olur?",
+  "c": [
+   "Virajlarda devrilme riskinin artmasına",
+   "Fren mesafesinin belirgin kısalmasına",
+   "Lastiklerin yola daha iyi tutunmasına",
+   "Yakıt tüketiminin belirgin azalmasına"
+  ],
+  "a": "Ağırlık merkezi yükseldikçe araç virajda **devrilmeye** daha yatkın olur."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Ani fren yapıldığında bağlanmamış yük hangi yöne hareket etme eğilimindedir?",
+  "c": [
+   "Öne",
+   "Arkaya",
+   "Yukarıya",
+   "Hareket etmez"
+  ],
+  "a": "Eylemsizlik nedeniyle yük frende **öne** kayar; virajda ise yana savrulur."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yük bağlama kayışları (spanzet) için aşağıdakilerden hangisi doğrudur?",
+  "c": [
+   "Yola çıktıktan kısa süre sonra kontrol edilip gerekirse sıkılmalıdır",
+   "Bir kez sıkıca bağlandıysa yolculuk boyunca kontrol gerekmez",
+   "Yalnızca varış noktasında boşaltmadan önce kontrol edilmelidir",
+   "Yük kaymasın diye yolculuk boyunca gevşek bırakılmalıdır"
+  ],
+  "a": "Yük oturdukça bağlar gevşeyebilir; **yola çıktıktan kısa süre sonra kontrol edilip** sıkılmalıdır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolcu taşıyan aracın kapıları ne zaman açılmalıdır?",
+  "c": [
+   "Araç tamamen durduğunda",
+   "Durağa yaklaşırken",
+   "Trafik ışığında yavaşlarken",
+   "Yolcu istediği anda"
+  ],
+  "a": "Kapılar yalnızca araç **tamamen durduğunda** açılır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Sefere başlamadan önce sürücünün yolculara göstermesi gereken şeylerden biri hangisidir?",
+  "c": [
+   "Acil çıkışlar ve cam kırma çekiçlerinin yeri",
+   "Takograf cihazının nasıl çalıştığı",
+   "Aracın yakıt deposunun yeri",
+   "Sürücü koltuğunun ayar düğmeleri"
+  ],
+  "a": "Yolcular **acil çıkışları, cam kırma çekiçlerini** ve emniyet kemerini kullanmayı bilmelidir."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Kaza sonrası araçta yangın riski varsa sürücünün öncelikli görevi nedir?",
+  "c": [
+   "Yolcuları güvenli bir yere tahliye etmek",
+   "Önce aracın hasarını fotoğraflamak",
+   "Bagajları boşaltmak",
+   "Firmayı arayıp talimat beklemek"
+  ],
+  "a": "Önce **insan hayatı**: yolcular hızla ve güvenle araçtan tahliye edilir, sonra 112 aranır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükün dingillere dengesiz dağıtılmasının sonucu hangisidir?",
+  "c": [
+   "Araç dengesizleşir, fren ve direksiyon performansı bozulur",
+   "Yük tek tarafta toplandığı için yakıt tüketimi azalır",
+   "Arka lastikler daha az yüklendiği için geç aşınır",
+   "Ağırlık öne kaydığı için fren mesafesi kısalır"
+  ],
+  "a": "Dengesiz yük, aracın **dengesini, frenlemesini ve yönlendirilmesini** olumsuz etkiler."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Virajda bağlanmamış yük hangi yöne kayma eğilimindedir?",
+  "c": [
+   "Virajın dış tarafına",
+   "Virajın iç tarafına",
+   "Yukarı",
+   "Hareket etmez"
+  ],
+  "a": "Merkezkaç etkisiyle yük virajın **dış tarafına** kayar; bu da devrilme riskini artırır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yük bağlamada aşağıdakilerden hangisi kullanılmaz?",
+  "c": [
+   "Gevşek ip yığını",
+   "Spanzet (kayış)",
+   "Zincir",
+   "Kaymaz paspas"
+  ],
+  "a": "Yük **spanzet, zincir, takoz ve kaymaz paspas** ile sabitlenir; gevşek bağlama yükü korumaz."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Kaymaz paspasın yük güvenliğindeki görevi nedir?",
+  "c": [
+   "Yük ile kasa tabanı arasındaki sürtünmeyi artırmak",
+   "Yükün ağırlığını dingillere eşit dağıtmak",
+   "Kasa tabanını sıcaklık değişiminden korumak",
+   "Yük bağlama kayışlarının yerine geçmek"
+  ],
+  "a": "Kaymaz paspas **sürtünmeyi artırarak** yükün kaymasını azaltır; bağlamanın yerine geçmez, ona yardımcıdır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükleme bittikten sonra kim yükün güvenli biçimde bağlandığını kontrol etmelidir?",
+  "c": [
+   "Sürücü",
+   "Yalnızca yolcular",
+   "Yalnızca alıcı",
+   "Kimse"
+  ],
+  "a": "Yükleyen kim olursa olsun, aracı kullanacak **sürücü** yükün güvenli bağlandığını kontrol etmekle sorumludur."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Paletli yüklerin kasaya yerleştirilmesinde hangisi doğrudur?",
+  "c": [
+   "Paletler sıkı yerleştirilmeli, kalan boşluklar doldurulmalıdır",
+   "Havalandırma için paletler arasında geniş boşluk bırakılmalıdır",
+   "Ağır paletler devrilmesin diye en üste konmalıdır",
+   "Sıkı yerleştirilen paletlerin ayrıca bağlanmasına gerek yoktur"
+  ],
+  "a": "Boşluklar yükün hareket etmesine izin verir; paletler **sıkı yerleştirilir** ya da boşluklar takozla doldurulur."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Tanker ile sıvı taşırken frende sıvının aracı ileri itmesine ne ad verilir?",
+  "c": [
+   "Çalkantı (dalgalanma)",
+   "Makaslama",
+   "Suda kızaklama",
+   "Patinaj"
+  ],
+  "a": "Sıvının hareketle dalgalanıp aracı itmesine **çalkantı** denir; yumuşak fren ve düşük viraj hızı gerekir."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Askılı yük (ör. karkas et) taşıyan araçta virajda hangi risk artar?",
+  "c": [
+   "Yükün sallanmasıyla devrilme riski",
+   "Soğutma ünitesinin aşırı yüklenmesi",
+   "Fren hava basıncının düşmesi",
+   "Ön lastiklerin hızla aşınması"
+  ],
+  "a": "Askılı yük virajda **sallanarak** ağırlık merkezini kaydırır; devrilme riski artar."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Soğuk zincir (frigorifik) taşımacılığında sürücünün dikkat etmesi gereken en önemli konu hangisidir?",
+  "c": [
+   "İstenen sıcaklığın yolculuk boyunca korunması ve izlenmesi",
+   "Soğutucunun yakıt için geceleri kapatılması",
+   "Kapının havalandırma için ara sıra açılması",
+   "Yükün yalnızca yükleme sırasında soğutulması"
+  ],
+  "a": "Soğuk zincirde **sıcaklık sürekli korunur ve izlenir**; kapı gereksiz açılmaz."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Araçtan arkaya taşan yükün ucuna gündüz ne konulmalıdır?",
+  "c": [
+   "Kırmızı flama veya bez",
+   "Sarı yanıp sönen lamba",
+   "Beyaz reflektörlü bant",
+   "Yeşil flama veya bez"
+  ],
+  "a": "Arkaya taşan yük, gündüz **kırmızı flama/bez**, gece **kırmızı ışık veya reflektörle** işaretlenir."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Kum, mıcır gibi dökülebilen yükler taşınırken ne yapılmalıdır?",
+  "c": [
+   "Yükün üstü branda ile örtülmelidir",
+   "Kasa kapağı açık bırakılmalıdır",
+   "Yük kasadan taşacak şekilde yüklenmelidir",
+   "Yük ıslatılmadan taşınamaz"
+  ],
+  "a": "Dökülebilen yükler yola saçılıp kazaya yol açmasın diye **branda ile örtülür**."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Yük nasıl yerleştirilmemelidir?",
+  "c": [
+   "Plakayı ve ışıkları kapatacak şekilde",
+   "Ağırlığı dingillere dağıtacak şekilde",
+   "Ağır parçalar altta kalacak şekilde",
+   "Kayışlarla sabitlenmiş şekilde"
+  ],
+  "a": "Yük **plakayı, ışıkları ve sürücünün görüşünü** kapatmamalıdır."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Kolilerin üzerindeki 'bu taraf yukarı' ve 'kırılabilir' işaretleri için hangisi doğrudur?",
+  "c": [
+   "Yükleme ve istiflemede bu işaretlere uyulmalıdır",
+   "Bu işaretler yalnızca depodaki istif için geçerlidir",
+   "Yük bağlandıysa bu işaretlere uymak gerekmez",
+   "Bu işaretler yalnızca alıcının sorumluluğundadır"
+  ],
+  "a": "İstif işaretleri yükün **hasarsız** taşınması içindir; yükleme ve istiflemede uyulur."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolcu taşıyan araçta yolcuların emniyet kemeri takmasıyla ilgili hangisi doğrudur?",
+  "c": [
+   "Kemer bulunan koltuklarda yolcuların kemer takması sağlanmalıdır",
+   "Otobüslerde yalnızca sürücünün kemer takması zorunludur",
+   "Şehirlerarası yolculukta yolcuların kemer takması gerekmez",
+   "Yolcuların kemer takıp takmaması yalnızca kendi sorumluluğudur"
+  ],
+  "a": "Kemer bulunan koltuklarda **yolcuların kemer takması** sağlanır; sürücü bunu anons eder."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Bagaj bölmesine yolcu bindirilmesi hakkında hangisi doğrudur?",
+  "c": [
+   "Kesinlikle yapılmaz",
+   "Kalabalık seferlerde yapılabilir",
+   "Kısa mesafede serbesttir",
+   "Yolcu isterse yapılabilir"
+  ],
+  "a": "Bagaj bölmesi insan taşımak için değildir; **kesinlikle yolcu bindirilmez**."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Engelli bir yolcunun araca binmesi sırasında sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli biniş için yardım etmeli, varsa rampayı kullanmalıdır",
+   "Yolcunun yalnızca refakatçiyle binmesine izin vermelidir",
+   "Yolcuyu en arka koltuğa oturtmalı ve hızla hareket etmelidir",
+   "Yardım etmeden yolcunun kendi başına binmesini beklemelidir"
+  ],
+  "a": "Sürücü engelli, yaşlı ve çocuk yolculara **iniş-binişte yardım eder**; varsa rampayı kullanır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolculuk sırasında bir yolcu fenalaşırsa sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli bir yerde durup 112'yi aramalı ve ilk yardım sağlanmalıdır",
+   "Yolculuğa devam edip ilk molada yolcunun durumuna bakmalıdır",
+   "Yolcuya ağrı kesici verip yolculuğa devam etmelidir",
+   "Yolcuyu en yakın benzin istasyonunda bırakıp devam etmelidir"
+  ],
+  "a": "Sürücü **güvenli bir yerde durur**, 112'yi arar ve ilk yardım sağlanır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yangın söndürme tüpü için hangisi doğrudur?",
+  "c": [
+   "Dolu, süresi geçmemiş ve kolay ulaşılır olmalıdır",
+   "Çalınmaması için bagajın en altında saklanmalıdır",
+   "Yalnızca ilk kullanımdan sonra kontrol edilmelidir",
+   "Yalnızca yük taşıyan araçlarda bulunmalıdır"
+  ],
+  "a": "Yangın tüpü **dolu, süresi geçmemiş ve kolay ulaşılır** olmalıdır; sürücü kullanmayı bilmelidir."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Otobüste yangın çıktığında yolcular hangi sırayla tahliye edilir?",
+  "c": [
+   "Panik yaratmadan, en yakın kapı ve acil çıkışlardan hızla",
+   "Yolcular önce eşyalarını alarak, sırayla ön kapıdan",
+   "Yangın söndürülene kadar yolcular yerlerinde bekletilerek",
+   "Yalnızca arka kapıdan, önce yaşlılar çıkarılarak"
+  ],
+  "a": "Tahliye **panik yaratmadan, en yakın kapı ve acil çıkışlardan** yapılır; eşyalar için zaman kaybedilmez."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Ayakta yolcu taşınmasına izin verilmeyen araçta koltuklar dolduğunda ne yapılmalıdır?",
+  "c": [
+   "Kapasitenin üzerinde yolcu alınmamalıdır",
+   "Koridorda yolcu taşınabilir",
+   "Yolcular kucakta oturabilir",
+   "Kısa mesafede ayakta taşınabilir"
+  ],
+  "a": "Araç **ruhsattaki kapasitenin** üzerinde yolcu alamaz."
+ }
+]

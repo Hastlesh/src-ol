@@ -1,0 +1,62 @@
+{"id": "ilk", "ad": "İlk Yardım ve Sürücü Sağlığı", "bolum": "ortak", "konular": [
+ {"id": "ilk-kaza", "ad": "Kaza Yerinde İlk Yardım",
+  "hap": [
+   {"b": "Önce güvenlik", "m": "• Önce **kendi güvenliğini** ve olay yerinin güvenliğini sağla: dörtlüleri yak, **reflektör** koy, motoru durdur.\n• **112**'yi ara; yeri, yaralı sayısını ve durumunu bildir.\n• Yaralıyı **gereksiz yere hareket ettirme** (omurga yaralanması olabilir)."},
+   {"b": "Temel yaşam desteği", "m": "• Bilinci kontrol et; solunum yoksa **kalp masajına** başla.\n• Yetişkinde: göğüs ortasına **30 bası + 2 soluk**; dakikada **100–120** bası, yaklaşık **5 cm** derinlik.\n• Dış kanamada yaraya **doğrudan baskı** uygula."},
+   {"b": "Araçtan çıkarma ve yanık", "m": "• Araç içindeki yaralı, ancak hayati tehlike varsa (yangın vb.) **Rautek manevrası** ile çıkarılır.\n• Yanığı en az **10–20 dakika** temiz, ılık-soğuk suyla soğut; yanığa yağ, diş macunu sürme."}
+  ],
+  "kart": [
+   {"o": "Kaza yerinde ilk iş?", "a": "**Kendi ve olay yerinin güvenliği**"},
+   {"o": "Yetişkinde bası/soluk oranı?", "a": "**30:2**"},
+   {"o": "Araç içinden yaralı çıkarma tekniği?", "a": "**Rautek manevrası**"},
+   {"o": "Yanık kaç dakika soğutulur?", "a": "**10–20 dakika**"}
+  ]},
+ {"id": "ilk-saglik", "ad": "Sürücü Sağlığı ve Yorgunluk",
+  "hap": [
+   {"b": "Yorgunluk", "m": "• Yorgunluk ve uykusuzluk, **mikro uyku**ya (birkaç saniyelik uyuklama) yol açar.\n• Esneme, göz kapaklarında ağırlık, şerit dışına kayma **uyarı işaretleridir**.\n• Tek çözüm **dinlenmek/uyumaktır**; kahve, cam açmak kısa süreli etkilidir."},
+   {"b": "Sağlıklı yaşam", "m": "• Ağır, yağlı yemek uyku hâli yapar; **hafif ve düzenli** beslen.\n• Bol su iç; molalarda yürü, esneme hareketleri yap.\n• Alkol ve uyuşturucu etkisinde **asla** araç kullanılmaz; bazı ilaçlar da dikkati azaltır."}
+  ],
+  "kart": [
+   {"o": "Birkaç saniyelik uyuklamaya ne denir?", "a": "**Mikro uyku**"},
+   {"o": "Yorgunluğun kesin çözümü?", "a": "**Dinlenmek / uyumak**"}
+  ]},
+ {"id": "ilk-durum", "ad": "Kanama, Kırık, Şok ve Tıkanma",
+  "hap": [
+   {"b": "Bilinç ve pozisyon", "m": "• Bilinç kontrolü: omuzlara hafifçe dokunup **\"İyi misiniz?\"** diye seslenilir.\n• Solunum **10 saniye** boyunca **bak–dinle–hisset** ile kontrol edilir.\n• Bilinci kapalı ama **solunumu olan** kazazede, travma şüphesi yoksa **koma (yan yatış) pozisyonuna** alınır."},
+   {"b": "Kanama ve kırık", "m": "• Dış kanamada yaraya **doğrudan baskı**; gerekirse ikinci sargı üstten eklenir, ilki kaldırılmaz.\n• **Turnike** yalnızca kopmalarda ya da baskıyla durmayan uzuv kanamalarında, son çare olarak.\n• Burun kanamasında baş **hafif öne** eğilir, burun kanatlarına bastırılır.\n• Kırıkta bölge **hareket ettirilmeden** tespit edilir."},
+   {"b": "Şok ve tıkanma", "m": "• **Şok** belirtileri: soluk-soğuk-nemli cilt, hızlı ve zayıf nabız. Kazazede ısıtılır; uygunsa bacaklar yükseltilir.\n• Yetişkinde **soluk yolu tıkanması**nda öksürük yetersizse **Heimlich manevrası** yapılır.\n• **Elektrik çarpmasında** önce akım kesilir, sonra kazazedeye dokunulur."}
+  ],
+  "kart": [
+   {"o": "Bilinçsiz, solunumu olan kazazede?", "a": "**Koma (yan yatış) pozisyonu**"},
+   {"o": "Solunum kaç saniye kontrol edilir?", "a": "**10 saniye** (bak–dinle–hisset)"},
+   {"o": "Burun kanamasında baş?", "a": "**Hafif öne** eğilir"},
+   {"o": "Soluk yolu tıkanmasında manevra?", "a": "**Heimlich**"},
+   {"o": "Elektrik çarpmasında ilk iş?", "a": "**Akımı kesmek**"}
+  ]},
+ {"id": "ilk-temel", "ad": "İlk Yardımın Temelleri",
+  "hap": [
+   {"b": "İlk yardım nedir?", "m": "• Kaza ya da ani hastalıkta, sağlık ekibi gelene kadar **ilaçsız** yapılan, hayat kurtarmaya ve durumun kötüleşmesini önlemeye yönelik uygulamalardır.\n• Temel uygulamalar: **Koruma – Bildirme – Kurtarma (KBK)**.\n• İlk yardımcı sakin olur, önce **kendi güvenliğini** sağlar, yapamayacağı müdahaleyi yapmaz."},
+   {"b": "112'yi aramak", "m": "• Sakin ve anlaşılır konuşulur: **açık adres, ne olduğu, yaralı sayısı ve durumu**, arayanın telefon numarası.\n• Görevli **söyleyene kadar telefon kapatılmaz**.\n• Zehirlenmelerde **114 Ulusal Zehir Danışma Merkezi** de aranabilir."},
+   {"b": "Yaşam bulguları ve çanta", "m": "• Yetişkinde normal **nabız dakikada 60–100**, normal **solunum dakikada 12–20**'dir.\n• Yetişkinde nabız en iyi **şah damarından (boyun)** alınır.\n• Araçta bulunan **ilk yardım çantası** eksiksiz ve kullanıma hazır tutulur (eldiven, sargı bezi, gazlı bez, üçgen sargı, makas, battaniye vb.)."}
+  ],
+  "kart": [
+   {"o": "İlk yardımın temel uygulamaları?", "a": "**Koruma – Bildirme – Kurtarma**"},
+   {"o": "Zehir danışma hattı?", "a": "**114**"},
+   {"o": "Yetişkinde normal nabız?", "a": "Dakikada **60–100**"},
+   {"o": "Yetişkinde normal solunum?", "a": "Dakikada **12–20**"},
+   {"o": "Yetişkinde nabız nereden alınır?", "a": "**Şah damarı** (boyun)"}
+  ]},
+ {"id": "ilk-ozel", "ad": "Ani Hastalıklar ve Çevresel Acil Durumlar",
+  "hap": [
+   {"b": "Kalp krizi ve inme", "m": "• **Kalp krizi**: göğüste baskı/sıkışma, sol kola-çeneye yayılan ağrı, soğuk terleme. Kişi dinlendirilir (yarı oturur), **112** aranır.\n• **İnme**: yüzde kayma, kolda güçsüzlük, konuşma bozukluğu. **Zaman çok önemlidir**, hemen 112."},
+   {"b": "Bayılma, nöbet, şeker", "m": "• **Bayılma**: sırtüstü yatırılır, bacaklar yaklaşık **30 cm** yükseltilir, sıkan giysiler gevşetilir.\n• **Havale/nöbet**: çevre güvenli hâle getirilir, kişi **zorla tutulmaz**, ağzına bir şey sokulmaz; nöbet bitince koma pozisyonu.\n• **Kan şekeri düşmesi**: bilinç açıksa **şekerli içecek** verilir."},
+   {"b": "Zehirlenme ve çevresel durumlar", "m": "• **Zehirlenmede kusturulmaz** (özellikle bilinç bulanıksa ya da yakıcı madde içildiyse); 112/114 aranır.\n• **Karbonmonoksit**: kapalı alanda çalışan motor ya da sobadan; kişi hemen **temiz havaya** çıkarılır.\n• **Sıcak çarpması**: serin yere alınır, giysiler gevşetilir, ıslak bezle serinletilir.\n• **Donma**: ılık ortama alınır, ıslak giysiler çıkarılır, donmuş bölge **ovulmaz**.\n• **Göze yabancı cisim**: göz ovulmaz, bol temiz suyla yıkanır; **batmış cisim çıkarılmaz**."}
+  ],
+  "kart": [
+   {"o": "Bayılan kişide bacaklar?", "a": "**30 cm** kadar yükseltilir"},
+   {"o": "Zehirlenmede kusturulur mu?", "a": "**Hayır**"},
+   {"o": "Nöbet geçiren kişi?", "a": "**Zorla tutulmaz**, ağzına bir şey konmaz"},
+   {"o": "Donmuş bölge ovulur mu?", "a": "**Hayır**"},
+   {"o": "Vücuda batmış cisim?", "a": "**Çıkarılmaz**, sabitlenir"}
+  ]}
+]}

@@ -1,0 +1,398 @@
+[
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü aralıksız en fazla kaç saat araç kullanabilir?",
+  "c": [
+   "4,5 saat",
+   "3 saat",
+   "6 saat",
+   "9 saat"
+  ],
+  "a": "Kesintisiz sürüş süresi en fazla **4,5 saattir**; sonra en az 45 dakika mola verilir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "4,5 saatlik kesintisiz sürüşten sonra verilmesi gereken mola en az ne kadardır?",
+  "c": [
+   "45 dakika",
+   "15 dakika",
+   "30 dakika",
+   "1 saat 30 dakika"
+  ],
+  "a": "En az **45 dakika** mola gerekir. Bu mola önce en az 15, sonra en az 30 dakika olarak bölünebilir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "45 dakikalık mola bölünerek kullanılacaksa hangi sıra doğrudur?",
+  "c": [
+   "Önce en az 15 dakika, sonra en az 30 dakika",
+   "Önce en az 30 dakika, sonra en az 15 dakika",
+   "Üç kez en az 15 dakika",
+   "Önce en az 10 dakika, sonra en az 35 dakika"
+  ],
+  "a": "Bölünmüş molada sıra **önce en az 15, sonra en az 30 dakika** olmalıdır."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Günlük sürüş süresi normalde en fazla kaç saattir?",
+  "c": [
+   "9 saat",
+   "8 saat",
+   "11 saat",
+   "12 saat"
+  ],
+  "a": "Günlük sürüş en fazla **9 saattir**; haftada en fazla iki kez 10 saate uzatılabilir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Haftalık sürüş süresi en fazla kaç saat olabilir?",
+  "c": [
+   "56 saat",
+   "45 saat",
+   "60 saat",
+   "90 saat"
+  ],
+  "a": "Haftalık sürüş en fazla **56 saattir**. Art arda iki haftada toplam 90 saati geçemez."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Art arda iki haftada toplam sürüş süresi en fazla kaç saattir?",
+  "c": [
+   "90 saat",
+   "56 saat",
+   "100 saat",
+   "112 saat"
+  ],
+  "a": "İki haftalık toplam sürüş **90 saati** geçemez."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Normal günlük dinlenme süresi en az kaç saattir?",
+  "c": [
+   "11 saat",
+   "8 saat",
+   "9 saat",
+   "24 saat"
+  ],
+  "a": "Normal günlük dinlenme en az **11 saattir**; belirli koşullarda 9 saate indirilebilir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Normal haftalık dinlenme süresi en az kaç saattir?",
+  "c": [
+   "45 saat",
+   "24 saat",
+   "11 saat",
+   "36 saat"
+  ],
+  "a": "Normal haftalık dinlenme en az **45 saattir**; indirilmiş haftalık dinlenme en az 24 saattir."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takografın temel görevi aşağıdakilerden hangisidir?",
+  "c": [
+   "Aracın hızını ve sürücünün sürüş-dinlenme sürelerini kaydetmek",
+   "Aracın yakıt tüketimini ve motor arızalarını kaydetmek",
+   "Aracın konumunu firmaya anlık olarak göndermek",
+   "Fren ve lastik basıncını sürekli denetlemek"
+  ],
+  "a": "Takograf aracın **hızını, yolunu** ve sürücünün **sürüş, diğer iş ve dinlenme** sürelerini kaydeder."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Dijital takograf sürücü kartı için aşağıdakilerden hangisi doğrudur?",
+  "c": [
+   "Kişiye özeldir, başkasına kullandırılamaz",
+   "Araca aittir, araçla birlikte devredilir",
+   "Aynı firmadaki tüm sürücüler ortak kullanır",
+   "Yalnızca uluslararası taşımada gerekir"
+  ],
+  "a": "Sürücü kartı **kişiye özeldir**; başkasının kartını kullanmak ya da kartını vermek yasaktır."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Günlük sürüş süresi haftada en fazla kaç kez 10 saate uzatılabilir?",
+  "c": [
+   "2 kez",
+   "1 kez",
+   "3 kez",
+   "5 kez"
+  ],
+  "a": "Günlük 9 saatlik sürüş, haftada en fazla **2 kez** 10 saate uzatılabilir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü 3 saat sürdükten sonra 15 dakika mola veriyor. 4,5 saatlik sürenin sonunda en az kaç dakika daha mola vermelidir?",
+  "c": [
+   "30 dakika",
+   "15 dakika",
+   "45 dakika",
+   "Hiç mola gerekmez"
+  ],
+  "a": "45 dakikalık mola **15 + 30** olarak bölünebilir. İlk 15 dakikayı kullandığı için sonunda en az **30 dakika** mola verir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Bir sürücü bu hafta 56 saat araç kullandı. Gelecek hafta en fazla kaç saat sürebilir?",
+  "c": [
+   "34 saat",
+   "56 saat",
+   "45 saat",
+   "90 saat"
+  ],
+  "a": "İki haftalık toplam **90 saati** geçemez: 90 − 56 = **34 saat**."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Aşağıdakilerden hangisi mola sayılmaz?",
+  "c": [
+   "Araç kullanırken yavaş gitmek",
+   "Aracı park edip dinlenmek",
+   "Mola yerinde yemek yemek",
+   "Araçtan inip yürümek"
+  ],
+  "a": "Mola, sürücünün **araç kullanmadığı ve iş yapmadığı** süredir; yavaş sürmek sürüş süresidir."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Mola süresince sürücünün yükleme-boşaltma yapması için hangisi doğrudur?",
+  "c": [
+   "Mola sayılmaz, diğer iş olarak kaydedilir",
+   "Araç durduğu için mola olarak kaydedilir",
+   "Dinlenme süresine eklenerek kaydedilir",
+   "Hazır bulunma olarak mola yerine geçer"
+  ],
+  "a": "Yükleme-boşaltma **diğer iş**tir; mola süresinde iş yapılırsa mola yerine geçmez."
+ },
+ {
+  "k": "sur-surus",
+  "s": "Çalışma ve dinlenme sürelerinin sınırlandırılmasının temel amacı nedir?",
+  "c": [
+   "Yorgunluğa bağlı kazaları önlemek",
+   "Yakıt tasarrufu sağlamak",
+   "Araç bakım maliyetini azaltmak",
+   "Teslimat süresini kısaltmak"
+  ],
+  "a": "Süre sınırları, **yorgunluğa bağlı kazaları** önlemek ve sürücü sağlığını korumak içindir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "İndirilmiş günlük dinlenme süresi en az kaç saattir?",
+  "c": [
+   "9 saat",
+   "11 saat",
+   "7 saat",
+   "6 saat"
+  ],
+  "a": "Günlük dinlenme, iki haftalık dinlenme arasında en fazla 3 kez **9 saate** indirilebilir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Günlük dinlenme iki parçaya bölünürse hangi düzen doğrudur?",
+  "c": [
+   "Önce en az 3 saat, sonra en az 9 saat",
+   "Önce en az 9 saat, sonra en az 2 saat",
+   "İki kez en az 5 saat",
+   "Önce en az 1 saat, sonra en az 10 saat"
+  ],
+  "a": "Bölünmüş günlük dinlenme **önce en az 3, sonra en az 9 saat** olmak üzere toplam 12 saattir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "İndirilmiş haftalık dinlenme en az kaç saattir?",
+  "c": [
+   "24 saat",
+   "45 saat",
+   "11 saat",
+   "36 saat"
+  ],
+  "a": "İndirilmiş haftalık dinlenme en az **24 saattir**; eksik kalan süre sonradan telafi edilir."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Haftalık dinlenmenin indirilmesi durumunda eksik kalan süre için ne yapılır?",
+  "c": [
+   "Belirli süre içinde ek dinlenmeyle telafi edilir",
+   "Eksik süre bir sonraki günlük dinlenmeden düşülür",
+   "Eksik süre fazla mesai ücreti olarak ödenir",
+   "Eksik süre telafi edilmez, kayıtlara işlenir"
+  ],
+  "a": "İndirilen haftalık dinlenmenin eksik kısmı, **sonradan ek dinlenmeyle telafi edilir**."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Bir haftalık dinlenmeden sonra yeni haftalık dinlenme en geç ne zaman başlamalıdır?",
+  "c": [
+   "6 adet 24 saatlik dönem sonunda",
+   "10 adet 24 saatlik dönem sonunda",
+   "14 adet 24 saatlik dönem sonunda",
+   "Sürücünün kendi belirlediği gün"
+  ],
+  "a": "Haftalık dinlenme, öncekinin bitiminden itibaren en geç **6 adet 24 saatlik dönem** sonunda başlamalıdır."
+ },
+ {
+  "k": "sur-dinlenme",
+  "s": "Dinlenme süresi için aşağıdakilerden hangisi doğrudur?",
+  "c": [
+   "Sürücü bu sürede zamanını serbestçe kullanır",
+   "Sürücü bu sürede yükleme yapabilir",
+   "Sürücü bu sürede araç kullanabilir",
+   "Dinlenme süresi sürüş süresine eklenir"
+  ],
+  "a": "Dinlenme, sürücünün **zamanını serbestçe kullandığı**, iş yapmadığı kesintisiz süredir."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Analog takografta sürücünün kayıtları nereye yapılır?",
+  "c": [
+   "Takograf diskine (kayıt kâğıdına)",
+   "Sürücünün takograf kartına",
+   "Cihazın dahili hafızasına",
+   "Aracın seyir defterine"
+  ],
+  "a": "Analog takografta kayıtlar **takograf diskine** yapılır; dijitalde sürücü kartına."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takografa mıknatıs koymak gibi müdahalelerle ilgili hangisi doğrudur?",
+  "c": [
+   "Yasaktır ve ağır yaptırımı vardır",
+   "Uzun yolda serbesttir",
+   "Sürücünün tercihine bağlıdır",
+   "Yalnızca gece serbesttir"
+  ],
+  "a": "Takografa müdahale ve kayıtları değiştirmek **yasaktır**; ağır para cezası ve başka yaptırımlar gerektirir."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Sürücü kartı kaybolursa ne yapılmalıdır?",
+  "c": [
+   "Yetkili makama bildirilir ve yeni kart istenir",
+   "Yeni kart gelene kadar firma kartı kullanılır",
+   "Yeni kart gelene kadar takograf kapatılır",
+   "Aynı firmadaki sürücünün kartı kullanılır"
+  ],
+  "a": "Kayıp, çalıntı ya da bozuk kart **yetkili makama bildirilir**; başkasının kartı asla kullanılmaz."
+ },
+ {
+  "k": "sur-takograf",
+  "s": "Takograf neleri KAYDETMEZ?",
+  "c": [
+   "Sürücünün yol boyunca harcadığı paraları",
+   "Aracın hızını",
+   "Sürüş süresini",
+   "Dinlenme süresini"
+  ],
+  "a": "Takograf hız, mesafe ve sürücünün sürüş/iş/dinlenme sürelerini kaydeder; kişisel ayrıntıları kaydetmez."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Dijital takografta direksiyon simidi simgesi hangi etkinliği gösterir?",
+  "c": [
+   "Sürüş",
+   "Dinlenme",
+   "Diğer iş",
+   "Hazır bulunma"
+  ],
+  "a": "Direksiyon simidi **sürüş** etkinliğidir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Dijital takografta yatak simgesi hangi etkinliği gösterir?",
+  "c": [
+   "Dinlenme / mola",
+   "Sürüş",
+   "Diğer iş",
+   "Hazır bulunma"
+  ],
+  "a": "Yatak simgesi **dinlenme ve mola** içindir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Dijital takografta çapraz çekiç simgesi hangi etkinliği gösterir?",
+  "c": [
+   "Diğer iş",
+   "Sürüş",
+   "Dinlenme",
+   "Hazır bulunma"
+  ],
+  "a": "Çapraz çekiç **diğer iş**tir: yükleme-boşaltma, bakım, evrak işleri gibi."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Sürücünün yükleme yapılırken aracın başında işe çağrılmayı beklemesi hangi etkinliktir?",
+  "c": [
+   "Hazır bulunma",
+   "Dinlenme",
+   "Sürüş",
+   "Mola"
+  ],
+  "a": "İşe çağrılmayı beklemek **hazır bulunma**dır (çizgili kare simgesi)."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Dijital takograf sürücü kartı kaç yıl geçerlidir?",
+  "c": [
+   "5 yıl",
+   "1 yıl",
+   "10 yıl",
+   "Süresiz"
+  ],
+  "a": "Sürücü kartı **5 yıl** geçerlidir."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Takograf kartlarından hangisi denetim görevlilerine verilir?",
+  "c": [
+   "Denetim kartı (mavi)",
+   "Sürücü kartı (beyaz)",
+   "İşletme kartı (sarı)",
+   "Atölye kartı (kırmızı)"
+  ],
+  "a": "Polis ve denetim görevlileri **denetim kartını (mavi)** kullanır."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Firmanın takograftaki verileri indirmesi için kullandığı kart hangisidir?",
+  "c": [
+   "İşletme (şirket) kartı",
+   "Denetim kartı",
+   "Atölye kartı",
+   "Sürücü kartı"
+  ],
+  "a": "Firma verileri **işletme (şirket) kartı** ile indirir; rengi sarıdır."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Takografın ayarı (kalibrasyonu) hangi kartla yapılır?",
+  "c": [
+   "Atölye kartı",
+   "Sürücü kartı",
+   "İşletme kartı",
+   "Denetim kartı"
+  ],
+  "a": "Kalibrasyon yetkili servisin **atölye kartı (kırmızı)** ile yapılır."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Çift sürücülü çalışmada her sürücü günlük dinlenmesini hangi süre içinde yapmalıdır?",
+  "c": [
+   "30 saat içinde en az 9 saat",
+   "24 saat içinde en az 11 saat",
+   "48 saat içinde en az 6 saat",
+   "Haftada bir kez"
+  ],
+  "a": "Ekip çalışmasında her sürücü **30 saat içinde en az 9 saat** günlük dinlenme yapar."
+ },
+ {
+  "k": "sur-ozel",
+  "s": "Yolculuk sırasında takograf arızalanırsa sürücü ne yapmalıdır?",
+  "c": [
+   "Sürelerini elle kaydeder, cihazı en kısa sürede onartır",
+   "Kayıt tutmadan seferi tamamlar, dönüşte bildirir",
+   "Sürelerini cep telefonuna not edip cihazı onartmaz",
+   "Takograf onarılana kadar aracı hiç kullanmaz"
+  ],
+  "a": "Arızada sürücü sürelerini **elle kaydeder**; cihaz en kısa sürede yetkili serviste onarılır."
+ }
+]

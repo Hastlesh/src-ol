@@ -1,0 +1,651 @@
+[
+ {
+  "k": "emn-istif",
+  "s": "Aracın toplam ağırlığı sınır içinde olduğu hâlde bir dingilin aşırı yüklenmesi mümkün müdür?",
+  "c": [
+   "Evet, yük dengesiz dağıtılırsa mümkündür",
+   "Hayır, toplam ağırlık uygunsa dingiller de uygundur",
+   "Yalnızca boş araçta mümkündür",
+   "Yalnızca yolcu otobüslerinde mümkündür"
+  ],
+  "a": "Toplam ağırlık uygun olsa bile **dengesiz yük** tek bir dingili aşırı yükleyebilir."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Ön dingilin çok hafif kalacağı şekilde yükleme yapılırsa ne olur?",
+  "c": [
+   "Direksiyon hâkimiyeti azalır",
+   "Fren mesafesi kısalır",
+   "Yakıt tüketimi azalır",
+   "Araç daha dengeli olur"
+  ],
+  "a": "Ön tekerlekler yola yeterince basmazsa **direksiyon hâkimiyeti azalır**."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Birden fazla noktaya teslimat yapılacaksa yükleme nasıl planlanmalıdır?",
+  "c": [
+   "İlk teslim edilecek yük kapıya yakın olacak şekilde",
+   "İlk teslim edilecek yük en arkaya, kabin tarafına",
+   "Teslim sırası dikkate alınmadan",
+   "En ağır yük kapıya yakın olacak şekilde"
+  ],
+  "a": "Boşaltma sırası düşünülerek **ilk teslim edilecek yük kapıya yakın** yüklenir; dengeye de dikkat edilir."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Kısmi boşaltmadan sonra sürücünün yapması gereken hangisidir?",
+  "c": [
+   "Kalan yükün dağılımını ve bağlamasını yeniden kontrol etmek",
+   "Kalan yük azaldığı için bağlamaları gevşetip devam etmek",
+   "Boşalan alanı doldurmadan hızını normale çıkarmak",
+   "Yük hafiflediği için lastik basıncını düşürmek"
+  ],
+  "a": "Boşaltma sonrası **ağırlık dağılımı değişir**; kalan yük yeniden dengelenir ve bağlanır."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Kasa içinde boşalan alanlar neden doldurulmalı ya da yük ara bağlamayla sabitlenmelidir?",
+  "c": [
+   "Yükün kaymasını önlemek için",
+   "Aracı ağırlaştırmak için",
+   "Yakıt tasarrufu için",
+   "Kasa görünümü için"
+  ],
+  "a": "Boşluklar yükün **kaymasına** izin verir; takoz, hava yastığı ya da ara bağlama kullanılır."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Yükün sağa ya da sola yığılmasının sonucu hangisidir?",
+  "c": [
+   "Araç o tarafa yatar, virajda devrilme riski artar",
+   "Ağırlık merkezi alçaldığı için araç daha dengeli olur",
+   "Yük tarafındaki lastikler daha iyi tutunur ve fren kısalır",
+   "Araç yalnızca boşken dengesizleşir, yüklüyken etkilenmez"
+  ],
+  "a": "Yanlara dengesiz yük aracın **yatmasına** ve **devrilme** riskine yol açar."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Ağır ve hafif yüklerin birlikte taşınmasında doğru istif hangisidir?",
+  "c": [
+   "Ağır yükler altta, hafif yükler üstte",
+   "Hafif yükler altta, ağır yükler üstte",
+   "Ağır yükler kapıya yakın ve yüksekte",
+   "Fark etmez"
+  ],
+  "a": "**Ağırlar altta**, hafifler üstte istiflenir; ağırlık merkezi düşük kalır."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Kasa ön duvarına (kabin tarafına) dayalı yükleme neden avantajlıdır?",
+  "c": [
+   "Ani frende yükün öne kaymasını önler",
+   "Arka kapının açılmasını kolaylaştırır",
+   "Aracı hafifletir",
+   "Takograf kaydını iyileştirir"
+  ],
+  "a": "Yükün **ön duvara dayanması**, frende öne kaymayı sınırlar."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Yükün ağırlık merkezi ile ilgili hangisi doğrudur?",
+  "c": [
+   "Ne kadar alçak ve ortada olursa araç o kadar dengeli olur",
+   "Ne kadar yüksekse araç o kadar dengeli olur",
+   "Ağırlık merkezinin dengeye etkisi yoktur",
+   "Arkada olması her zaman en iyisidir"
+  ],
+  "a": "**Alçak ve ortada** ağırlık merkezi aracı dengeli tutar."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Uzun ve ağır bir parçanın (ör. çelik profil) taşınmasında hangisi doğrudur?",
+  "c": [
+   "Kaymaması için birden çok noktadan bağlanmalı, gerekirse takozlanmalıdır",
+   "Tek bir kayışla ortasından bağlamak yeterlidir",
+   "Bağlamaya gerek yoktur",
+   "Yalnızca arka kapıya yaslanmalıdır"
+  ],
+  "a": "Uzun ve ağır yükler **birden çok noktadan** bağlanır, kayma ve yuvarlanma takozla önlenir."
+ },
+ {
+  "k": "emn-istif",
+  "s": "Yuvarlanabilen yükler (varil, bobin, boru) için hangisi doğrudur?",
+  "c": [
+   "Takozlarla yuvarlanması engellenip bağlanmalıdır",
+   "Yuvarlanma yönüne boş alan bırakılıp serbest konmalıdır",
+   "Üst üste dizilip yalnızca branda ile örtülmelidir",
+   "Kapı tarafına dizilip kapı kapağıyla tutulmalıdır"
+  ],
+  "a": "Yuvarlanabilen yükler **takozlanır** ve bağlanır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yük bağlamada kullanılan kayışların (spanzet) kontrolünde hangisine dikkat edilir?",
+  "c": [
+   "Kesik, yıpranma ve hasar olup olmadığına",
+   "Renklerinin uyumuna",
+   "Markasına",
+   "Uzunluklarının aynı olmasına"
+  ],
+  "a": "Kesik ya da yıpranmış kayış **koparak** yükü serbest bırakabilir; hasarlılar kullanılmaz."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Keskin kenarlı yüklerde bağlama kayışı nasıl korunur?",
+  "c": [
+   "Kenar koruyucu kullanılarak",
+   "Kayış daha gevşek bağlanarak",
+   "Kayış ıslatılarak",
+   "Korunmasına gerek yoktur"
+  ],
+  "a": "Keskin kenarlar kayışı keser; **kenar koruyucu** kullanılır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükün bağlanmasında 'üstten bastırma' (yükü kasa tabanına bastıran bağlama) yönteminin amacı nedir?",
+  "c": [
+   "Sürtünmeyi artırarak yükün kaymasını önlemek",
+   "Yükü kasa tabanından yükselterek havalandırmak",
+   "Yükün ağırlığını kasa duvarlarına aktarmak",
+   "Bağlama kayışlarının sayısını azaltmayı sağlamak"
+  ],
+  "a": "Üstten bastırma yükü tabana **bastırarak sürtünmeyi** artırır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yolculuk sırasında yükün kaydığından şüphelenen sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli bir yerde durup yükü kontrol etmeli ve yeniden sabitlemelidir",
+   "Varışa kadar devam edip boşaltmada kontrol etmeli",
+   "Virajlarda hızlanarak yükü yerine oturtmaya çalışmalı",
+   "Sert fren yaparak yükü öne dayatıp devam etmeli"
+  ],
+  "a": "Kayan yük devrilmeye yol açabilir; **güvenli yerde durup** yük yeniden sabitlenir."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükü bağlanmamış bir aracın kaza riskini artıran temel neden hangisidir?",
+  "c": [
+   "Yükün frende ve virajda hareket ederek aracın dengesini bozması",
+   "Bağlanmamış yükün yakıt tüketimini belirgin artırması",
+   "Bağlanmamış yükün takograf kayıtlarını bozması",
+   "Bağlanmamış yükün lastikleri hızla soğutması"
+  ],
+  "a": "Hareket eden yük aracın **dengesini bozar**, devrilmeye ya da yükün yola düşmesine yol açar."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Brandalı araçta brandanın tek başına yük güvenliği için yeterli olmamasının nedeni nedir?",
+  "c": [
+   "Branda yükü tutmaz, yalnızca hava ve yağmurdan korur",
+   "Branda sıkı gerilirse yükü kayışlar kadar iyi tutar",
+   "Branda aracın ağırlığını artırarak dengeyi bozar",
+   "Branda yükü yağmurdan koruyamadığı için yetersizdir"
+  ],
+  "a": "Branda **yük tutucu değildir**; yük ayrıca bağlanmalıdır."
+ },
+ {
+  "k": "emn-yuk",
+  "s": "Yükleme sırasında sürücünün kendi güvenliği için hangisi doğrudur?",
+  "c": [
+   "Forklift ve yük hareket alanından uzak durmalı, koruyucu donanım kullanmalıdır",
+   "Forkliftin önünde durup operatörü el işaretiyle yönlendirmeli",
+   "Yüklemeyi hızlandırmak için askıdaki yükün altında çalışmalı",
+   "Kısa süreli işlerde kask ve eldivene gerek olmadığını bilmeli"
+  ],
+  "a": "Sürücü **forklift ve askıdaki yükün** alanından uzak durur, **koruyucu donanım** kullanır."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Kısmen dolu bir tankerin tam dolu tankere göre daha tehlikeli olmasının nedeni nedir?",
+  "c": [
+   "Boşlukta sıvı daha fazla dalgalanır",
+   "Daha ağır olması",
+   "Lastiklerin daha çok ezilmesi",
+   "Takografın çalışmaması"
+  ],
+  "a": "Kısmen dolu tankta sıvı **daha fazla dalgalanır**; çalkantı etkisi artar."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Tankerle virajlara girerken hangisi doğrudur?",
+  "c": [
+   "Virajdan önce yavaşlayıp virajda sabit ve düşük hızla geçmek",
+   "Virajda frene basarak hızı virajın ortasında düşürmek",
+   "Virajı kesip daha kısa yoldan dönerek çalkantıyı azaltmak",
+   "Virajda hafifçe hızlanarak sıvıyı geriye itmek"
+  ],
+  "a": "Sıvı yükte virajdan **önce yavaşlanır**, virajda ani hareketten kaçınılır."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Canlı hayvan taşımacılığında sürücünün dikkat etmesi gereken hangisidir?",
+  "c": [
+   "Yumuşak sürüş ile ani fren ve ani manevralardan kaçınmak",
+   "Hayvanların sıkışık durması için aşırı yükleme",
+   "Havalandırmayı kapatmak",
+   "Molalarda hayvanları kontrol etmemek"
+  ],
+  "a": "Canlı hayvanlar hareketle dengesini kaybeder; **yumuşak sürüş**, havalandırma ve kontrol önemlidir."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Dökme yüklerde (kum, tahıl) aşırı doldurmanın tehlikesi nedir?",
+  "c": [
+   "Yükün yola saçılması ve ağırlık sınırlarının aşılması",
+   "Yükün sıkışarak daha iyi korunması ve kaymaması",
+   "Aracın yere daha iyi basarak fren mesafesinin kısalması",
+   "Daha az sefer yapılarak yakıt tasarrufu sağlanması"
+  ],
+  "a": "Aşırı doldurulan dökme yük **saçılır** ve **ağırlık sınırlarını** aşar."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Frigorifik araçta yükleme öncesinde ne yapılmalıdır?",
+  "c": [
+   "Kasa yük için istenen sıcaklığa önceden soğutulmalıdır",
+   "Soğutucu yükleme bitince çalıştırılmalıdır",
+   "Kapılar uzun süre açık bırakılmalıdır",
+   "Soğutucu kapalı yüklenmelidir"
+  ],
+  "a": "Kasa **önceden soğutulur**; soğuk zincirin kırılmaması gerekir."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Frigorifik araçta yükün etrafında hava dolaşımı neden önemlidir?",
+  "c": [
+   "Soğuk havanın yükün her yerine eşit ulaşması için",
+   "Yükün daha hızlı donarak ağırlaşmasını sağlamak için",
+   "Soğutucunun daha az çalışıp yakıt tasarrufu yapması için",
+   "Kapı açıldığında soğuk havanın kaçmasını önlemek için"
+  ],
+  "a": "Soğuk hava **her yere ulaşmalı**; yük duvarlara ve tavana tamamen yapıştırılmaz."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Gece arkaya taşan yük nasıl işaretlenir?",
+  "c": [
+   "Kırmızı ışık veya kırmızı reflektörle",
+   "Beyaz ışık veya beyaz reflektörle",
+   "Sarı yanıp sönen ışık veya sarı bantla",
+   "Gece taşan yük işaretlenmez, gündüz işaretlenir"
+  ],
+  "a": "Arkaya taşan yük gece **kırmızı ışık veya reflektörle**, gündüz kırmızı flamayla işaretlenir."
+ },
+ {
+  "k": "emn-ozel",
+  "s": "Genişliği nedeniyle normal sınırları aşan (gabari dışı) yük taşımacılığı için hangisi doğrudur?",
+  "c": [
+   "Özel izin, işaretleme ve gerekirse refakat aracı gerekir",
+   "Hiçbir izin gerekmez",
+   "Yalnızca gece yapılır, izin gerekmez",
+   "Sürücünün isteğine bağlıdır"
+  ],
+  "a": "Gabari dışı yükler **özel izin** ve **işaretleme** gerektirir; bazen refakat aracı istenir."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Uzun yolda gece molası için en uygun yer hangisidir?",
+  "c": [
+   "Aydınlık, güvenlikli ve kalabalık dinlenme tesisi",
+   "Trafiğin az olduğu ıssız ve karanlık bir yol kenarı",
+   "Otoyolun emniyet şeridinde dörtlüler yakılarak",
+   "Şehir dışında kimsenin görmediği orman yolu"
+  ],
+  "a": "Hırsızlık ve güvenlik riskine karşı **aydınlık, güvenlikli, kalabalık** yerler seçilir."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Araçtan kısa süreliğine inilirken bile ne yapılmalıdır?",
+  "c": [
+   "Araç kilitlenmeli, anahtar alınmalıdır",
+   "Motor çalışır bırakılmalıdır",
+   "Kapılar açık bırakılmalıdır",
+   "Anahtar kontakta bırakılmalıdır"
+  ],
+  "a": "Kısa süre bile olsa araç **kilitlenir**, anahtar kontakta bırakılmaz."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Taşıdığınız yükün değerini ve rotanızı soran yabancılara karşı doğru tutum hangisidir?",
+  "c": [
+   "Bilgi vermemek",
+   "Ayrıntılı bilgi vermek",
+   "Rotayı yazılı olarak vermek",
+   "Teslim saatini paylaşmak"
+  ],
+  "a": "Yük ve rota bilgisi **hırsızlık** için kullanılabilir; yabancılarla paylaşılmaz."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Molada brandanın kesildiğini fark eden sürücü ne yapmalıdır?",
+  "c": [
+   "Dokunmadan durumu yetkililere ve firmaya bildirmelidir",
+   "Brandayı dikip yola devam etmelidir",
+   "Hiçbir şey yapmamalıdır",
+   "Yükü başka araca aktarmalıdır"
+  ],
+  "a": "Kesik branda hırsızlık ya da kaçak yolcu belirtisi olabilir; **yetkililere ve firmaya bildirilir**."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Gece ıssız yolda sizi durdurmaya çalışan şüpheli bir araç karşısında en doğru davranış hangisidir?",
+  "c": [
+   "Durmadan güvenli bir noktaya ilerleyip kolluğa haber vermek",
+   "Hemen durup araçtan inerek ne istediklerini sormak",
+   "Yavaşlayıp camı açarak kim olduklarını öğrenmek",
+   "Durup yükün belgelerini göstererek şüpheyi gidermek"
+  ],
+  "a": "Şüpheli durumlarda **güvenli bir yere** ilerlenir ve **kolluk aranır**."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Her moladan sonra sürücünün kontrol etmesi gerekenler hangileridir?",
+  "c": [
+   "Kapılar, brandalar, mühürler ve yükün durumu",
+   "Yalnızca kabin içi ve kişisel eşyalar",
+   "Yalnızca lastik basınçları ve yakıt seviyesi",
+   "Yalnızca takograf ekranındaki süre bilgisi"
+  ],
+  "a": "Molalardan sonra **kapı, branda, mühür ve yük** kontrol edilir."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Yük teslim edilirken alıcının kimliği ve yetkisi neden kontrol edilir?",
+  "c": [
+   "Yükün doğru kişiye teslim edildiğinden emin olmak için",
+   "Teslim belgesinin hızlı imzalanmasını sağlamak için",
+   "Alıcının yük bedelini ödeyip ödemediğini anlamak için",
+   "Teslimatın kaç dakika sürdüğünü kayda geçirmek için"
+  ],
+  "a": "Dolandırıcılığa karşı yük **yetkili kişiye** teslim edilmelidir."
+ },
+ {
+  "k": "emn-guvenlik",
+  "s": "Değerli yük taşıyan sürücünün planlanan rotadan habersiz sapması neden risklidir?",
+  "c": [
+   "Firmanın aracı izleyememesine ve güvenlik riskine yol açar",
+   "Yakıt tüketimini azaltır ama teslim süresini uzatır",
+   "Kısa yollar kullanıldığı için güvenliği artırır",
+   "Firmaya bilgi vermek yalnızca kaza olursa gerekir"
+  ],
+  "a": "Rota değişikliği **firmaya bildirilir**; habersiz sapma güvenlik açığı yaratır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolcuların araca binip inmesi için uygun yer hangisidir?",
+  "c": [
+   "Güvenli ve izin verilen duraklar ya da terminaller",
+   "Yolcunun istediği her noktada, yol kenarında",
+   "Trafik ışığında beklerken şerit üzerinde",
+   "Otoyol emniyet şeridinde dörtlüler yakılarak"
+  ],
+  "a": "Yolcular yalnızca **güvenli ve izin verilen** yerlerde indirilip bindirilir."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Hareket etmeden önce sürücünün yolcularla ilgili emin olması gereken hangisidir?",
+  "c": [
+   "Yolcuların oturduğundan ve kapıların kapandığından",
+   "Yolcuların biletlerini kontrol ettiğinden ve uyuduklarından",
+   "Bagaj kapaklarının havalandırma için açık olduğundan",
+   "Ayaktaki yolcuların tutamaklara tutunduğundan"
+  ],
+  "a": "Hareketten önce **yolcuların oturduğu** ve **kapıların kapandığı** kontrol edilir."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Ani fren ve sert hızlanmaların yolcular üzerindeki etkisi nedir?",
+  "c": [
+   "Ayakta ya da kemersiz yolcuların düşüp yaralanmasına yol açabilir",
+   "Yolcuların koltuklara daha sıkı oturup güvende olmasına",
+   "Yolcuların yolculuk süresinin kısalmasına",
+   "Yalnızca sürücünün yorulmasına, yolcuları etkilemez"
+  ],
+  "a": "Yumuşak sürüş **yolcu güvenliğidir**; ani hareketler yaralanmalara yol açar."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolcu taşıyan araçta acil çıkışların önü için hangisi doğrudur?",
+  "c": [
+   "Her zaman boş tutulmalıdır",
+   "Bagaj konabilir",
+   "Ek koltuk konabilir",
+   "Kilitlenebilir"
+  ],
+  "a": "Acil çıkışlar ve koridor **her zaman boş** tutulur."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Otobüste cam kırma çekiçleri neden yerinde ve görünür olmalıdır?",
+  "c": [
+   "Kaza ya da yangında camı kırıp tahliye için",
+   "Bagaj bölmesinin kilidini açmak için",
+   "Koltuk ve rafların ayarını yapmak için",
+   "Sürücü kabinine izinsiz girişi önlemek için"
+  ],
+  "a": "Cam kırma çekiçleri **acil tahliye** içindir; yerinde ve ulaşılabilir olmalıdır."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Sefer sırasında alkollü ve saldırgan bir yolcu diğer yolcuları rahatsız ediyorsa sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli yerde durup gerekirse kolluk kuvvetlerinden yardım istemek",
+   "Aracı kullanmaya devam ederken yolcuyla tartışarak susturmak",
+   "Diğer yolcuların yolcuyu araçtan çıkarmasını istemek",
+   "Hızlanıp sert fren yaparak yolcuyu uyarmak"
+  ],
+  "a": "Sürücü tartışmaya girmez; **güvenli yerde durur**, gerekirse **kolluktan yardım** ister."
+ },
+ {
+  "k": "emn-yolcu",
+  "s": "Yolcu otobüsünde sürücünün yolculara sefer başında yapacağı güvenlik anonsunda hangisi yer almalıdır?",
+  "c": [
+   "Emniyet kemeri, acil çıkışlar ve cam kırma çekiçleri",
+   "Güzergâh, varış saati ve mola yerlerinin listesi",
+   "Sürücünün kendini tanıtması ve firma bilgileri",
+   "Bilet iade koşulları ve bagaj ücretleri"
+  ],
+  "a": "Güvenlik anonsunda **kemer, acil çıkışlar ve çekiçler** anlatılır."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Ağır bagajlar otobüste nereye konulmalıdır?",
+  "c": [
+   "Bagaj bölümüne",
+   "Üst raflara",
+   "Koridora",
+   "Acil çıkış önüne"
+  ],
+  "a": "Ağır bagaj **bagaj bölümüne** konur; raflardan düşerek yaralayabilir."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Otobüsün üst raflarına konulabilecek eşya hangisidir?",
+  "c": [
+   "Hafif el bagajı",
+   "Ağır valiz",
+   "Cam şişe kasası",
+   "Keskin aletler"
+  ],
+  "a": "Raflara yalnızca **hafif el bagajı** konur."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Bagaj fişi (etiketi) uygulamasının amacı nedir?",
+  "c": [
+   "Bagajın doğru yolcuya teslim edilmesini sağlamak",
+   "Bagajın ağırlığına göre ek ücret hesaplanması",
+   "Bagajların araç içinde doğru rafa konması",
+   "Yolcunun bilet numarasının saklanması"
+  ],
+  "a": "Bagaj fişi **bagaj ile yolcuyu eşleştirir**; karışma ve kaybı önler."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Yolcunun bagajında tehlikeli madde (ör. tüp, yanıcı sıvı) olduğu anlaşılırsa ne yapılmalıdır?",
+  "c": [
+   "Araca alınmamalı, gerekirse firmaya ve yetkililere bildirilmelidir",
+   "Yolcunun koltuğunun altına sıkıca yerleştirilmelidir",
+   "Bagaj bölümünün en arkasına konup üstü örtülmelidir",
+   "Yolcunun kucağında, kapağı kapalı olarak taşınmalıdır"
+  ],
+  "a": "Tehlikeli eşya **yolcu aracına alınmaz**; durum firmaya bildirilir."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Refakatsiz çocuk yolcu taşınırken sürücünün sorumluluğu hangisidir?",
+  "c": [
+   "Çocuğu gözetmek ve yalnızca belirlenen kişiye teslim etmek",
+   "Çocuğu ilk durakta indirmek",
+   "Çocukla ilgilenmemek",
+   "Çocuğu en arka koltuğa yalnız oturtmak"
+  ],
+  "a": "Refakatsiz çocuk **gözetilir** ve yalnızca **belirlenen kişiye** teslim edilir."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Yolculardan biri sefer sırasında ilacını almak için kısa mola istiyorsa sürücü ne yapmalıdır?",
+  "c": [
+   "Güvenli bir yerde ve kurallara uygun şekilde durarak yardımcı olmak",
+   "Yolcunun bulunduğu yerde, şerit üzerinde hemen durmak",
+   "İsteği ilk planlı molaya kadar hiç dikkate almamak",
+   "Yolcuyu en yakın yerleşim yerinde indirip devam etmek"
+  ],
+  "a": "Sağlıkla ilgili istekler **güvenli yerde durularak** karşılanır."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Yolculara karşı nazik ve saygılı davranmanın firmaya etkisi nedir?",
+  "c": [
+   "Müşteri memnuniyetini ve firmanın itibarını artırır",
+   "Sefer sürelerini uzattığı için firmaya zarar verir",
+   "Yalnızca yolcuları ilgilendirir, firmaya etkisi yoktur",
+   "Bilet fiyatlarının düşmesine yol açar"
+  ],
+  "a": "Nazik ve saygılı hizmet **müşteri memnuniyetini ve itibarı** artırır."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Engelli yolcunun tekerlekli sandalyesi araçta nasıl taşınmalıdır?",
+  "c": [
+   "Yerinde sabitlenerek ya da bagajda güvenli şekilde",
+   "Koridorda tekerlekleri kilitlenmeden bırakılarak",
+   "Acil çıkış kapısının önüne yaslanarak",
+   "Yolcunun kucağına katlanmış olarak verilerek"
+  ],
+  "a": "Tekerlekli sandalye **sabitlenir** ya da bagajda güvenli şekilde taşınır; koridoru kapatmaz."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Yolcu sayısının ve isimlerinin listede doğru olmasının bir faydası hangisidir?",
+  "c": [
+   "Kaza ya da acil durumda araçtakilerin hızla belirlenmesi",
+   "Yolcuların bilet ücretlerinin hesaplanması",
+   "Sürücünün çalışma sürelerinin kayda geçmesi",
+   "Aracın yakıt tüketiminin hesaplanması"
+  ],
+  "a": "Doğru yolcu listesi **kaza ve acil durumda** kimlerin araçta olduğunu gösterir."
+ },
+ {
+  "k": "emn-hizmet",
+  "s": "Uzun seferde molaların yolcular için önemi nedir?",
+  "c": [
+   "Yolcuların dinlenmesi, ihtiyaçlarını gidermesi ve sürücünün dinç kalması",
+   "Seferi uzatarak varış saatini esnetmek",
+   "Yolcuların ek harcama yapmasını sağlamak",
+   "Yalnızca aracın yakıt alması için zaman kazanmak"
+  ],
+  "a": "Molalar hem **yolcuların** hem **sürücünün** dinlenmesi içindir."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Tehlikeli madde taşıyan araçlarda bulunan plaka hangi renktedir?",
+  "c": [
+   "Turuncu",
+   "Mavi",
+   "Yeşil",
+   "Mor"
+  ],
+  "a": "Tehlikeli madde taşıyan araçlarda **turuncu plaka** bulunur."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Numaralı turuncu plakada alttaki sayı neyi gösterir?",
+  "c": [
+   "Maddenin UN numarasını",
+   "Aracın plakasını",
+   "Tehlike tanımlama numarasını",
+   "Yükün ağırlığını"
+  ],
+  "a": "Alttaki sayı **UN numarası**dır ve maddenin kimliğini gösterir."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Numaralı turuncu plakada üstteki sayı neyi gösterir?",
+  "c": [
+   "Tehlike tanımlama numarasını",
+   "UN numarasını",
+   "Yükün tonajını",
+   "Firmanın numarasını"
+  ],
+  "a": "Üstteki sayı **tehlike tanımlama numarası**dır (tehlikenin türünü gösterir)."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Baklava biçimli tehlike etiketleri neyi gösterir?",
+  "c": [
+   "Taşınan maddenin tehlike türünü (yanıcı, zehirli, aşındırıcı vb.)",
+   "Taşınan maddenin miktarını (ton veya litre)",
+   "Taşınan maddenin üretildiği ülkeyi",
+   "Aracın taşıyabileceği en yüksek ağırlığı"
+  ],
+  "a": "Tehlike etiketleri maddenin **tehlike sınıfını** gösterir."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Tehlikeli madde taşıyan bir araç kazasına nasıl yaklaşılmalıdır?",
+  "c": [
+   "Rüzgârı arkaya alarak ve güvenli mesafede kalarak",
+   "Rüzgârı karşıdan alarak, dumanın içinden geçerek",
+   "Sızıntıya en yakın noktadan, en kısa yoldan",
+   "Rüzgâr yönüne bakılmaksızın hızla, koşarak"
+  ],
+  "a": "Zehirli gaz ve dumandan korunmak için **rüzgârı arkaya alarak** yaklaşılır."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Tehlikeli madde sızıntısı olan kazada 112'ye bildirilmesi en yararlı bilgi hangisidir?",
+  "c": [
+   "Turuncu plakadaki numaralar (UN numarası)",
+   "Aracın plakası ve rengi",
+   "Sürücünün adı ve yaşı",
+   "Aracın markası ve modeli"
+  ],
+  "a": "**UN numarası** ekiplere maddenin ne olduğunu ve nasıl müdahale edileceğini söyler."
+ },
+ {
+  "k": "emn-adr",
+  "s": "SRC 4 belgesi olan ama ADR belgesi olmayan bir sürücü tehlikeli madde taşıyabilir mi?",
+  "c": [
+   "Hayır, ayrıca ADR eğitimi ve belgesi gerekir",
+   "Evet, SRC 4 tehlikeli maddeyi de kapsar",
+   "Evet, yalnızca kısa mesafeli taşımalarda",
+   "Evet, firma yazılı izin verirse"
+  ],
+  "a": "Tehlikeli madde taşımacılığı **ayrı ADR eğitimi ve belgesi** gerektirir."
+ },
+ {
+  "k": "emn-adr",
+  "s": "Tehlikeli madde sızıntısı olan bir kazada aşağıdakilerden hangisi kesinlikle yapılmamalıdır?",
+  "c": [
+   "Sızıntıya dokunmak ve sigara içmek",
+   "112'yi aramak",
+   "Bölgeden uzaklaşmak",
+   "Diğer sürücüleri uyarmak"
+  ],
+  "a": "Sızıntıya **dokunulmaz**, **ateş/sigara** kullanılmaz."
+ }
+]
