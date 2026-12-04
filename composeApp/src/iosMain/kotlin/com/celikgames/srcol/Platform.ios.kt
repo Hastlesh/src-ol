@@ -1,6 +1,12 @@
 package com.celikgames.srcol
 
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.UIKitView
+import kotlinx.cinterop.ExperimentalForeignApi
 import platform.Foundation.NSCalendar
 import platform.Foundation.NSCalendarUnitDay
 import platform.Foundation.NSCalendarUnitHour
@@ -22,7 +28,7 @@ import platform.UIKit.UINotificationFeedbackType
 import platform.UIKit.UIView
 
 /**
- * iPhone'a özgü kütüphaneler (StoreKit) Swift tarafında.
+ * iPhone'a özgü kütüphaneler (Google Mobile Ads, StoreKit) Swift tarafında.
  * Swift (iosApp/Sources/Kopru.swift) bu arayüzü uygular ve açılışta IosAyar.kopru'ya verir.
  */
 interface IosKopru {
@@ -58,11 +64,24 @@ actual fun titret(dogru: Boolean) {
 /** Gösterim modu (yalnız simülatör testi, CI): reklam alanı hiç yer kaplamaz */
 internal fun gosterimModu(): Boolean = NSProcessInfo.processInfo.environment["SRC_GOSTERIM"] == "1"
 
-/** SRC Ol ücretli bir uygulamadır: reklam YOK */
+@OptIn(ExperimentalForeignApi::class)
 @Composable
-actual fun ReklamSeridi() {}
+actual fun ReklamSeridi() {
+    val k = IosAyar.kopru ?: return
+    if (gosterimModu()) return
+    UIKitView(factory = { k.seritGorunum() }, modifier = Modifier.fillMaxWidth().height(50.dp))
+}
 
-actual object GecisReklami { actual fun goster(): Boolean = false }
+actual object GecisReklami {
+    private var son = 0L
+    /** Deneme bitince: en fazla 10 dakikada bir */
+    actual fun goster(): Boolean {
+        if (simdiMs() - son < 10 * 60 * 1000L) return false
+        val ok = IosAyar.kopru?.gecisGoster() ?: false
+        if (ok) son = simdiMs()
+        return ok
+    }
+}
 
 actual fun magazaSayfasiAc() { IosAyar.kopru?.puanIste() }
 

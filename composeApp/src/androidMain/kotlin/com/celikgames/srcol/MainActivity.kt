@@ -16,6 +16,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         AndroidBaglam.ctx = applicationContext
         AndroidBaglam.etkinlik = WeakReference(this)
+        AdMob.baslat(this)
         durum = UygulamaDurum(lifecycleScope)
         // Geri tuşu: uygulama içi ekran yığını; en baştaysa uygulamadan çık
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {

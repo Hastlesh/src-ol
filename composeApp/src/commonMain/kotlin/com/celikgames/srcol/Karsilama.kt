@@ -91,7 +91,7 @@ fun KarsilamaEkrani(d: UygulamaDurum) {
                             "🎯" to "Her sorunun açıklamalı çözümü",
                             "⏱️" to "Gerçek gibi süreli sınav provası",
                             "🃏" to "Takograf, süre ve belge bilgi kartları",
-                            "📶" to "İnternetsiz çalışır, üyelik yok, reklam yok",
+                            "🆓" to "Ücretsiz · internetsiz · üyelik yok",
                         ).forEach { (e, m) ->
                             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp).clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.16f)).padding(14.dp),
                                 verticalAlignment = Alignment.CenterVertically) {

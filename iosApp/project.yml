@@ -1,16 +1,22 @@
 # iPhone uygulaması — Xcode projesi bu dosyadan üretilir (Mac'te / bulut Mac'te: xcodegen generate)
-# Kotlin kodu composeApp içindeki ComposeApp.framework olarak bağlanır. SRC Ol: reklamsız, takip izni yok.
+# Kotlin kodu composeApp içindeki ComposeApp.framework olarak bağlanır.
 name: SrcOl
 options:
   bundleIdPrefix: com.celikgames
   deploymentTarget:
     iOS: "16.4"
+packages:
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads
+    majorVersion: 11.0.0
 targets:
   SrcOl:
     type: application
     platform: iOS
     sources:
       - Sources
+    dependencies:
+      - package: GoogleMobileAds
     info:
       path: Sources/Info.plist
       properties:
@@ -21,6 +27,12 @@ targets:
         ITSAppUsesNonExemptEncryption: false
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         CADisableMinimumFrameDurationOnPhone: true
+        # Apple takip izni penceresindeki açıklama (reklam için zorunlu)
+        NSUserTrackingUsageDescription: "Reklamların sana daha uygun olması için kullanılır. İzin vermesen de uygulamanın tamamı ücretsiz çalışır."
+        # Google Mobile Ads: AdMob "SRC Ol iOS" uygulama kimliği (birimler Kopru.swift'te; Debug'da test birimleri)
+        GADApplicationIdentifier: ca-app-pub-6396011409934303~5322272456
+        SKAdNetworkItems:
+          - SKAdNetworkIdentifier: cstr6suwn9.skadnetwork
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.celikgames.srcol

@@ -165,7 +165,7 @@ fun ProfilEkrani(d: UygulamaDurum) {
             Kart {
                 MenuSatiri(Icons.Rounded.Bookmark, "Kaydettiğim sorular", "${il.kayitli.size}") { d.git(Ekran.Kayitli) }
                 MenuSatiri(Icons.Rounded.Settings, "Ayarlar") { d.git(Ekran.Ayarlar) }
-                MenuSatiri(Icons.Rounded.Share, "Arkadaşına öner") { paylas("SRC sınavına hazırlanıyorsan SRC Ol'a bak: soru, açıklama ve sınav provası, internetsiz ve reklamsız.") }
+                MenuSatiri(Icons.Rounded.Share, "Arkadaşına öner") { paylas("SRC sınavına hazırlanıyorsan SRC Ol'a bak: 1000'den fazla açıklamalı soru ve sınav provası, ücretsiz ve internetsiz. https://hastlesh.github.io/src-ol/") }
                 MenuSatiri(Icons.Rounded.Star, "Uygulamayı değerlendir") { magazaSayfasiAc() }
             }
         }
@@ -295,7 +295,8 @@ fun AyarlarEkrani(d: UygulamaDurum) {
             item {
                 Kart {
                     Text("Gizlilik", fontWeight = FontWeight.Bold)
-                    Soluk("Üyelik yok, reklam yok. İlerlemen yalnızca bu telefonda saklanır, bize gönderilmez. Uygulama silinirse ilerleme de silinir.", boyut = 13.sp)
+                    Soluk("Üyelik yok. İlerlemen yalnızca bu telefonda saklanır, bize gönderilmez. Uygulama silinirse ilerleme de silinir. " +
+                        "Ana ekranlarda Google AdMob reklamları gösterilir; testlerde ve kart çalışırken reklam yoktur.", boyut = 13.sp)
                     Soluk("Sorular ve konu özetleri Celik Games tarafından hazırlanmıştır. SRC Ol resmî bir Millî Eğitim Bakanlığı uygulaması değildir; güncel mevzuat için resmî kaynakları esas al.", boyut = 13.sp)
                 }
             }

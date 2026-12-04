@@ -1,7 +1,7 @@
 """SRC Ol — App Store Connect kaydını API ile doldurur (tarayıcı gerekmez). Tekrar çalıştırılabilir.
 Çalıştır: python iosApp\\asc_doldur.py [--ekran] [--video yol.mp4]
 App Privacy (gizlilik etiketleri: "Veri toplanmıyor") API'de yok → ASC web sayfasından/iris ile girilir.
-Fiyat: ÜCRETLİ olacak; Paid Apps sözleşmesi imzalanınca ayarlanır (bu araç fiyata dokunmaz).
+Fiyat: ÜCRETSİZ (AdMob reklamlı; kullanıcı kararı 2026-12-04, şirket yok).
 """
 import argparse, glob, json, os, sys, uuid
 sys.path.insert(0, r"C:\Users\GAMEPOWER\Desktop\Uygulamalar")
@@ -15,8 +15,8 @@ DESTEK = "https://hastlesh.github.io/src-ol/#destek"
 ALT_BASLIK = "SRC 1-2-3-4 soru ve deneme"
 ANAHTAR = "src,src4,src2,src belgesi,takograf,şoför,tır,kamyon,otobüs,mesleki yeterlilik,sınav,cmr,adr"
 TANITIM = ("SRC belgeni ilk sınavda al: 1000'den fazla açıklamalı soru, süreli sınav provası, takograf ve süre "
-           "kuralları. Reklamsız, üyeliksiz, internetsiz.")
-ACIKLAMA = """SRC Ol, SRC (mesleki yeterlilik) sınavına hazırlanan kamyon, tır, otobüs ve servis şoförleri için hazırlandı. Reklam yok, üyelik yok, internet gerekmez.
+           "kuralları. Ücretsiz, üyeliksiz, internetsiz.")
+ACIKLAMA = """SRC Ol, SRC (mesleki yeterlilik) sınavına hazırlanan kamyon, tır, otobüs ve servis şoförleri için hazırlandı. Ücretsiz, üyelik yok, internet gerekmez.
 
 • 1000'den fazla özgün soru: Taşımacılık Mevzuatı, Çalışma Süreleri ve Takograf, Araç Tekniği ve Ekonomik Sürüş, Yük ve Yolcu Güvenliği, İlk Yardım ve Sürücü Sağlığı, Uluslararası Taşımacılık.
 • SRC 1, SRC 2, SRC 3 ve SRC 4: kendi belgeni seç; uluslararası türlerde CMR, TIR karnesi, gümrük ve kabotaj konuları da gelir.
@@ -28,7 +28,7 @@ ACIKLAMA = """SRC Ol, SRC (mesleki yeterlilik) sınavına hazırlanan kamyon, t�
 • Günlük hedef, seri, seviye ve rozetlerle her gün biraz çalış.
 • Koyu tema, sınava kalan gün sayacı.
 
-İlerlemen yalnızca telefonunda saklanır; hiçbir kişisel veri toplanmaz.
+Soru çözerken ve kart çalışırken reklam gösterilmez. İlerlemen yalnızca telefonunda saklanır.
 
 SRC Ol resmî bir uygulama değildir; Millî Eğitim Bakanlığı ile bağlantısı yoktur. Sorular ve konu özetleri tarafımızdan yazılmıştır; güncel mevzuat için resmî kaynakları esas alın."""
 
@@ -36,15 +36,16 @@ NOT = """{video}1. PURPOSE & AUDIENCE
 SRC Ol is a study app for professional drivers in Turkey preparing for the SRC exam (Mesleki Yeterlilik / Certificate of Professional Competence for commercial truck, bus and coach drivers; the exam is held by the Turkish Ministry of National Education). It contains 1,000+ practice questions written by us in 6 subjects (transport regulations, driving and rest times and tachograph, vehicle technology and eco-driving, cargo and passenger safety, first aid and driver health, international transport), topic summaries, flashcards, timed practice exams and a mistakes review.
 
 2. HOW TO USE
-- No account, no login, no registration, no in-app purchases. The app is a one-time paid download.
+- No account, no login, no registration, no in-app purchases. The app is free.
 - On first launch a short welcome screen asks for an optional first name, SRC type (1-4), exam date and daily goal; tap "Hadi baslayalim!" (Let's start).
 - Home ("Ana Sayfa"): "Hizli 10" = 10 mixed questions, "Mini Deneme" = 20-question timed exam, "Yanlislarim" = mistakes, "Bilgi Kartlari" = flashcards.
 - "Dersler" tab: pick a subject, then a topic summary or a topic test; "Sinav Provasi" = 40-question timed exam. "Kartlar" tab: flashcards. "Profil" tab: statistics and settings.
 - All content is bundled in the app; it works offline.
 
 3. EXTERNAL SERVICES
-- None. No ads, no tracking, no analytics SDK, no AI services, no payment processors, no authentication, no user-generated content, no network access needed.
-- Only Apple StoreKit rating prompt (SKStoreReviewController). Progress is stored only on the device.
+- Google AdMob only: a banner on the main tabs and at most one interstitial every 10 minutes after finishing a practice exam. The App Tracking Transparency prompt is shown before ads start; if the user declines, non-personalized ads are shown. Ads are NOT shown while solving questions or studying flashcards.
+- Apple StoreKit rating prompt (SKStoreReviewController).
+- No analytics SDK, no AI services, no payment processors, no authentication services, no user-generated content. Progress is stored only on the device.
 
 4. REGIONAL DIFFERENCES
 The app is in Turkish, is about a Turkish professional driver exam and is distributed only in Turkey. It works the same everywhere.
@@ -52,7 +53,7 @@ The app is in Turkish, is about a Turkish professional driver exam and is distri
 5. REGULATED CONTENT
 SRC Ol is NOT a government app and is not affiliated with the Ministry of National Education; this is stated in the app, the store description and the privacy page. All questions, summaries and flashcards were written by us. The app does not issue certificates or register anyone for exams."""
 
-YAS = {"advertising": False, "alcoholTobaccoOrDrugUseOrReferences": "NONE", "contests": "NONE",
+YAS = {"advertising": True, "alcoholTobaccoOrDrugUseOrReferences": "NONE", "contests": "NONE",
        "datingAndRelationships": False, "gambling": False, "gamblingSimulated": "NONE", "gunsOrOtherWeapons": "NONE",
        "healthOrWellnessTopics": False, "lootBox": False, "medicalOrTreatmentInformation": "NONE",
        "messagingAndChat": False, "parentalControls": False, "profanityOrCrudeHumor": "NONE", "ageAssurance": False,
@@ -90,7 +91,7 @@ def main():
     adim("kategori Eğitim / Başvuru Kaynakları", lambda: a.patch("appInfos", info, iliski={
         "primaryCategory": {"data": {"type": "appCategories", "id": "EDUCATION"}},
         "secondaryCategory": {"data": {"type": "appCategories", "id": "REFERENCE"}}}))
-    adim("yaş derecelendirmesi (4+, reklam yok)", lambda: a.patch("ageRatingDeclarations", info, YAS))
+    adim("yaş derecelendirmesi (4+, reklam var)", lambda: a.patch("ageRatingDeclarations", info, YAS))
     adim("içerik hakları (üçüncü taraf içerik yok)", lambda: a.patch("apps", APP,
          {"contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT"}))
 
@@ -108,7 +109,7 @@ def main():
             "manualPrices": {"data": [{"type": "appPrices", "id": g}]}}},
             "included": [{"type": "appPrices", "id": g, "attributes": {"startDate": None},
                           "relationships": {"appPricePoint": {"data": {"type": "appPricePoints", "id": pp["id"]}}}}]})
-    # fiyat: SRC Ol ücretli olacak; Paid Apps sözleşmesinden sonra ayarlanır (bu araç fiyata dokunmaz)
+    adim("fiyat: ücretsiz", fiyat)
 
     def bolge():
         try:

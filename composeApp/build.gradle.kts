@@ -32,6 +32,8 @@ kotlin {
         androidMain.dependencies {
             implementation("androidx.activity:activity-compose:1.10.1")
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+            // Reklam: AdMob (ana sekmelerde alt şerit; tam ekran yalnız deneme sonunda, 10 dk'da bir)
+            implementation("com.google.android.gms:play-services-ads:23.6.0")
         }
     }
 }
@@ -61,8 +63,14 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+        // AdMob "SRC Ol" (Android, Celik Games): şerit "Ana ekran serit", geçiş "Deneme sonu gecis".
+        // Deneme (debug) derlemesinde Google'ın TEST birimleri — kendi reklamına tıklamak hesabı kapattırır.
+        buildConfigField("boolean", "REKLAM_TEST", "false")
+        buildConfigField("String", "SERIT_BIRIMI", "\"ca-app-pub-6396011409934303/2136484729\"")
+        buildConfigField("String", "GECIS_BIRIMI", "\"ca-app-pub-6396011409934303/3385328071\"")
+        manifestPlaceholders["admobUygulama"] = "ca-app-pub-6396011409934303~2838533160"
     }
-    buildFeatures { buildConfig = true }  // SRC Ol: reklam yok, ücretli uygulama
+    buildFeatures { buildConfig = true }
     signingConfigs {
         create("yayin") {
             storeFile = rootProject.file("imza/imza.jks")
@@ -80,6 +88,8 @@ android {
         }
         getByName("debug") {
             applicationIdSuffix = ".deneme"; versionNameSuffix = "-deneme"; manifestPlaceholders["uygAd"] = "SRC Ol K"
+            buildConfigField("boolean", "REKLAM_TEST", "true")
+            manifestPlaceholders["admobUygulama"] = "ca-app-pub-3940256099942544~3347511713"
         }
     }
     compileOptions {

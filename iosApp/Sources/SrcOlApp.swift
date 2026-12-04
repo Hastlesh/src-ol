@@ -3,9 +3,12 @@ import ComposeApp
 
 @main
 struct SrcOlApp: App {
+    @Environment(\.scenePhase) private var evre
+
     var body: some Scene {
         WindowGroup {
             KotlinEkran().ignoresSafeArea()
+                .onChange(of: evre) { yeni in if yeni == .active { Kopru.paylasilan.reklamlariBaslat() } }
         }
     }
 }
