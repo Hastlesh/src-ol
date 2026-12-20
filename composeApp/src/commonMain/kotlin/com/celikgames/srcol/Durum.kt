@@ -120,7 +120,30 @@ class UygulamaDurum(private val kapsam: CoroutineScope) {
     fun guncelle(f: (Ilerleme) -> Ilerleme) {
         il = f(il)
         kayitIsi?.cancel()
-        kayitIsi = kapsam.launch { delay(400); Depo.yaz("ilerleme", JSON.encodeToString(Ilerleme.serializer(), il)) }
+        kayitIsi = kapsam.launch { delay(400); Depo.yaz("ilerleme", JSON.encodeToString(Ilerleme.serializer(), il)); bildirimKur() }
+    }
+
+    /* ---------------- günlük hatırlatma ---------------- */
+
+    private var sonPlan: String? = null
+
+    /** Plan değiştiyse telefondaki hatırlatmaları yeniden kurar */
+    fun bildirimKur() {
+        val t = yerelTarih(simdiMs())
+        val p = hatirlatmaPlani(il, bugunKayit.soru, t[3] * 60 + t[4])
+        val imza = p.joinToString("|") { "${it.yil}-${it.ay}-${it.gun}-${it.dakika}-${it.metin}" }
+        if (imza == sonPlan) return
+        sonPlan = imza
+        runCatching { Bildirim.kur(p) }
+    }
+
+    /** Hatırlatmayı aç/kapat; açarken bildirim izni istenir */
+    fun hatirlatmaAyarla(ac: Boolean, dakika: Int = il.hatirlatmaDakika) {
+        if (!ac) { guncelle { it.copy(hatirlatma = false, hatirlatmaSoruldu = true) }; mesaj = "Hatırlatma kapatıldı"; return }
+        Bildirim.izinIste { ok ->
+            if (ok) { guncelle { it.copy(hatirlatma = true, hatirlatmaDakika = dakika, hatirlatmaSoruldu = true) }; mesaj = "🔔 Her gün ${saatEki(dakika)} hatırlatacağım" }
+            else { guncelle { it.copy(hatirlatma = false, hatirlatmaSoruldu = true) }; mesaj = "Bildirim izni kapalı: telefon ayarlarından açabilirsin" }
+        }
     }
 
     fun hemenKaydet() { Depo.yaz("ilerleme", JSON.encodeToString(Ilerleme.serializer(), il)) }

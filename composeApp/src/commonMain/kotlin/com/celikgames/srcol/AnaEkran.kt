@@ -78,6 +78,17 @@ fun AnaEkran(d: UygulamaDurum) {
                 }
             }
         }
+        // ---- hatırlatma teklifi (bir kez) ----
+        if (!il.hatirlatma && !il.hatirlatmaSoruldu && il.toplamDogru + il.toplamYanlis >= 5) item {
+            Kart {
+                Text("🔔 Her gün hatırlatayım mı?", fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                Soluk("Akşam 20.00'de kısa bir bildirim: o gün hedefini tamamladıysan gelmez. Saati Ayarlar'dan değiştirebilirsin.", boyut = 13.sp)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(top = 10.dp)) {
+                    BuyukDugme("Evet, hatırlat", modifier = Modifier.weight(1f)) { d.hatirlatmaAyarla(true, 20 * 60) }
+                    IkinciDugme("Hayır", Modifier.weight(1f)) { d.ayarla { it.copy(hatirlatmaSoruldu = true) } }
+                }
+            }
+        }
         // ---- günlük hedef ----
         item {
             val oran = bugun.soru.toFloat() / il.gunlukHedef

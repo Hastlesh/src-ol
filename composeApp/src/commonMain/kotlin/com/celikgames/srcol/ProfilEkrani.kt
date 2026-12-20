@@ -284,6 +284,26 @@ fun AyarlarEkrani(d: UygulamaDurum) {
             }
             item {
                 Kart {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text("Günlük hatırlatma", fontWeight = FontWeight.Bold)
+                            Soluk(if (il.hatirlatma) "Her gün ${saatEki(il.hatirlatmaDakika)}; hedefini tamamladığın gün gelmez" else "Kapalı", boyut = 13.sp)
+                        }
+                        Switch(il.hatirlatma, { v -> d.hatirlatmaAyarla(v) })
+                    }
+                    if (il.hatirlatma) Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.padding(top = 8.dp)) {
+                        HATIRLATMA_SAATLERI.forEach { dk ->
+                            val sec = il.hatirlatmaDakika == dk
+                            Box(Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(if (sec) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceVariant)
+                                .clickable { d.ayarla { it.copy(hatirlatmaDakika = dk) } }.padding(vertical = 10.dp), contentAlignment = Alignment.Center) {
+                                Text(saatYazi(dk), fontWeight = FontWeight.Bold, fontSize = 13.sp, color = if (sec) Color.White else MaterialTheme.colorScheme.onSurface)
+                            }
+                        }
+                    }
+                }
+            }
+            item {
+                Kart {
                     Text("Görünüm", fontWeight = FontWeight.Bold)
                     listOf("" to "Telefona uy", "acik" to "Açık", "koyu" to "Koyu").forEach { (k, a) -> SecimHap(a, il.tema == k) { d.ayarla { it.copy(tema = k) } } }
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {

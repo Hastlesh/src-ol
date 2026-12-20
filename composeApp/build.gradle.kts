@@ -61,8 +61,8 @@ android {
         applicationId = "com.celikgames.srcol"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
         // AdMob "SRC Ol" (Android, Celik Games): şerit "Ana ekran serit", geçiş "Deneme sonu gecis".
         // Deneme (debug) derlemesinde Google'ın TEST birimleri — kendi reklamına tıklamak hesabı kapattırır.
         buildConfigField("boolean", "REKLAM_TEST", "false")

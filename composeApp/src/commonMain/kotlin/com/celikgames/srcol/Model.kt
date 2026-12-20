@@ -107,6 +107,11 @@ data class Ilerleme(
     val rozetler: Set<String> = emptySet(),
     val tema: String = "",
     val titresim: Boolean = true,
+    /** günlük çalışma hatırlatması (yerel bildirim) */
+    val hatirlatma: Boolean = false,
+    val hatirlatmaDakika: Int = 20 * 60,
+    /** ana ekrandaki "hatırlatayım mı?" kartı cevaplandı */
+    val hatirlatmaSoruldu: Boolean = false,
     /** matematik üretecinden çözülen soru sayısı (rozet ve istatistik için) */
     val uretilenCozulen: Int = 0,
     val toplamDogru: Int = 0,

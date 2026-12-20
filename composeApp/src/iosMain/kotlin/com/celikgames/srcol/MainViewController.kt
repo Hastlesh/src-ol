@@ -12,6 +12,7 @@ fun MainViewController(kopru: IosKopru?) = ComposeUIViewController {
     val durum = remember {
         gosterimHazirla()
         UygulamaDurum(kapsam).also { d ->
+            if (ortam("SRC_ORNEK") != "1") d.bildirimKur()
             when (ortam("SRC_EKRAN")) {
                 "dersler" -> d.sekme = Sekme.Dersler
                 "kartlar" -> d.sekme = Sekme.Kartlar

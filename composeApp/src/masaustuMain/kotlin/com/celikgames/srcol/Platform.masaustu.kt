@@ -28,3 +28,10 @@ actual object GecisReklami { actual fun goster(): Boolean = false }
 actual fun magazaSayfasiAc() {}
 
 actual fun paylas(metin: String) {}
+
+/** Masaüstünde (yalnız ekran görüntüsü) bildirim yok; son plan test için saklanır */
+actual object Bildirim {
+    var son: List<Planli> = emptyList()
+    actual fun izinIste(sonuc: (Boolean) -> Unit) { sonuc(true) }
+    actual fun kur(liste: List<Planli>) { son = liste }
+}

@@ -33,8 +33,18 @@ fun main(args: Array<String>) {
         "15_rozetler" to { d -> ornekIlerleme(d); d.git(Ekran.Rozetler) },
         "16_ana_koyu" to { d -> ornekIlerleme(d, "koyu") },
         "17_ayarlar" to { d -> ornekIlerleme(d); d.git(Ekran.Ayarlar) },
+        "18_hatirlatma_teklif" to { d -> ornekIlerleme(d); d.ayarla { it.copy(hatirlatma = false, hatirlatmaSoruldu = false) } },
+        "19_ayarlar_hatirlatma" to { d -> ornekIlerleme(d); d.hatirlatmaAyarla(true, 20 * 60); d.git(Ekran.Ayarlar) },
     )
     val sec = args.firstOrNull() ?: "hepsi"
+    if (sec == "bildirim") {
+        Depo.harita.clear()
+        Depo.yaz("ilerleme", JSON.encodeToString(Ilerleme.serializer(), Ilerleme(karsilamaGoruldu = true, seri = 4, sinavGunu = Oyun.bugun() + 9, gunlukHedef = 30)))
+        val d = UygulamaDurum(CoroutineScope(Dispatchers.Unconfined)); d.icerik = icerik
+        d.hatirlatmaAyarla(true, 21 * 60 + 30); d.bildirimKur()
+        Bildirim.son.forEach { println("BILDIRIM ${it.no} ${it.yil}-${it.ay}-${it.gun} ${saatYazi(it.dakika)} | ${it.baslik} | ${it.metin}") }
+        kotlin.system.exitProcess(0)
+    }
     senaryolar.filterKeys { sec == "hepsi" || it.contains(sec) }.forEach { (ad, kur) ->
         Depo.harita.clear()
         Depo.yaz("ilerleme", JSON.encodeToString(Ilerleme.serializer(), Ilerleme(karsilamaGoruldu = true)))
